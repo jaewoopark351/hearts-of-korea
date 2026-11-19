@@ -8,8 +8,36 @@
 - **Diagnostic**: 로그와 데이터를 비교해 원인을 진단한다. 프로덕션 동작은 바꾸지 않으며, 사용자가 별도로 허가한 경우에만 가설을 구분하기 위한 최소·한정 instrumentation을 사용한다.
 - **Implementation**: 사용자가 승인한 범위만 수정하고 검증한다.
 
+## 프로젝트 구조와 다이어그램
+
+[코드 구조·다이어그램 목차](docs/architecture/README.md)에서 폴더·객체 관계·호출과 처리 순서·지도·현지화/이미지·로드 구성을 볼 수 있다. Mermaid 텍스트를 각 문서 안에서 직접 수정하므로 별도 그림 원본을 중복 관리하지 않는다. 현행 소스 설명과 설계·과거 실행 증거를 구분한다.
+
+| 먼저 볼 내용 | 문서 |
+|---|---|
+| 프로젝트 전체 구성 | [구성도와 대표 소스](docs/architecture/overview.md) |
+| State 상세 구조·한국 주 분할·영토 이전·건설 슬롯 | [State 전용 도표 12개](docs/architecture/states/README.md) |
+| 객체·호출·중점 연결 | [도메인과 scope](docs/architecture/domain-model.md) · [콘텐츠 흐름](docs/architecture/content-flow.md) |
+| 실제 기능의 여러 도표 | [산둥 자유 공화국 출범·지도자](docs/architecture/shandong-government.md) |
+| 코드 수정 시 도표 갱신 | [변경 경로별 갱신 안내](docs/architecture/maintenance.md) |
+
+**[State 그림 12개를 한 번에 보기 · 다크 고정](docs/architecture/states/images/index.html)** · [PNG/SVG 목록](docs/architecture/states/README.md#image-render-followup)
+
+모든 문서 도표와 갤러리는 항상 다크로 표시한다. 예전 갤러리를 열어 둔 탭은 새로고침한다. 아래 State 객체 관계도를 누르면 SVG로 확대할 수 있다.
+
+[![State 데이터의 객체 관계도](docs/architecture/states/images/S01.dark.png)](docs/architecture/states/images/S01.dark.svg)
+
 ## 문서 목록
 
+- [민슈 잇키의 인간 일본 허용](docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md#24-minshu-ikki-player-japan): 이 중점의 대상·가용 조건을 다룰 때 먼저 읽는다. 한국 중점의 일본 AI 전용 조건을 제거했고 기존 비민주주의·선행·35일·보상은 유지한다. **소스 확인 / 실제 인간 일본 UI·내전·저장·멀티플레이 미검증**이다.
+
+- [중국 독재자 축출의 중국 지지도·70일 조건](docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md#23-shandong-focus-chi-support-and-duration): 중점 시작·취소·생성 guard나 기간을 다룰 때 먼저 읽는다. **실존 CHI 민주주의 지지도 50% 이상·기본 70일**로 변경했고 자치령과 기존 보상은 유지한다. 소스/독립 읽기 확인이며 실제 새 UI·기간 진행·취소·저장은 미검증이다.
+
+- [산둥 자유 공화국의 한국 자치령 출범](docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md#22-shandong-dominion-implementation): 종속 단계·DLC 조건·출범 안내를 다룰 때 먼저 읽는다. `autonomy_dominion`·Together for Victory로 변경했으며 영토·전력·지도자·중점 기타·전쟁/세력·인정은 유지한다. **코드 적용·소스 확인 / 실제 자치령 UI·효과·저장은 미실행**이다. 아래 피감독국 실행 결과는 전환 전 이력이며 이미 출범한 저장의 자동 전환은 추가하지 않았다.
+
+- [산둥 전용 웡원하오 지도자](docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md#21-shandong-weng-wenhao-leader-implementation): 이 지도자 기능을 변경하거나 검증할 때 먼저 읽는다. **구현·DLC 양분기 지연 출범·한국어 UI·새 저장 왕복 확인**이며 전용 캐릭터의 모집·승격으로 원본 이름·본체 초상화·예전 민주주의 역할을 재사용한다. 중국 원본 인물과 나머지 출범 규칙은 유지한다. [이번 기록](docs/incidents/2026-11-19-shandong-weng-wenhao.md), [초기 문서화 20절](docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md#20-shandong-weng-wenhao-leader-design), 이전 출범 실행은 단계별로 구분한다.
+- [산둥 자유 공화국 출범·SND 영토 기본 편입](docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md#19-shandong-warlord-integration-implementation): 중국 독재자 축출의 기본/추가 영토·지지도에 따른 육해공군/비축 귀순·한국 피감독국 출범을 변경하거나 검증할 때 먼저 읽는다. SND 적격 본토 전체 기본 선택은 **구현·핵심 엔진·실제 중점 UI·새 저장 왕복 확인** 상태다. [이번 기록](docs/incidents/2026-11-19-shandong-full-integration.md)과 [지리·출처](docs/data/HOK_KOREAN_CHINESE_GOVERNMENT_STATE_GROUPS.json)를 따르며, [전면 편입 전 출범 검증](docs/incidents/2026-11-19-shandong-democratic-government.md)의 6개 native·UI·저장 결과를 이번 통과로 재사용하지 않는다.
+- [한국 민주인사 지원과 비밀 정보국 확장 계획·구현](docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md): 지원 선행·배타, 정치력 25·180일 지원 결정, 민슈 지지도 연동과 정보국을 변경하거나 검증할 때 먼저 읽는다. **2026-11-19 후속: 정보국 선행을 재무장 시작으로 이관**, 상대 (8,1)·기본 (62,1)은 모든 SHOW/HIDE 정치 완료 상태에서 고정이고 LaR만 요구한다. 35일·보상·이미지는 유지하며 AI 항목도 재무장 직후로 옮겼다. 이번은 **소스 비교 27확인·미해결 0 / 게임·UI 미실행**이다. [현재 부분 좌표](docs/data/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_LAYOUT.json), [자산 출처](docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_ASSET_CREDITS.md), [이전 독립당 단계의 실행 기록](docs/incidents/2026-11-18-korean-democratic-support-intelligence.md)을 구분해 읽는다. 이전 B8/762d·c212 검증을 이번 선행의 런타임 통과로 재사용하지 않는다.
+- [중국 군벌 대상 16태그 확장](docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md#14-2026-11-19-최신-중국-군벌-대상-16태그-확장): 중국 지원·축출을 16태그로 정렬하고, 원본 소멸 사례의 실패 뒤 `is_dynamic_country = no`를 보완했다. **최종 소스 39확인/0·독립 소스 34/0·최종 native 69/0·독립 저장 판독 34/0**은 범위가 달라 합산하지 않는다. 비용 25·180일·성장 +0.10·기존 타이머를 유지했다. 최소/원래 구성의 진단 없는 로드와 두 설정·기존 저장 109개 보존을 확인했으나, 실제 UI·구 저장 재로드는 미검증이고 `continue_game.temp` 원본 미복원 예외가 남는다. 이전 소스의 장기 기간 결과·실패와 최초 문서화 단계도 같은 절에 구분한다.
 - [변경 영향 범위와 누락 방지 절차](docs/HOK_CHANGE_COVERAGE_REVIEW.md): 현지화·표식/변수 표시·주/프로빈스 참조를 검토하거나 변경할 때 먼저 읽는다. 전용 스킬의 호출 조건, 사용처·분기별 처리 대장과 소스/화면/효과/저장 검증을 구분하는 완료 기준을 따른다. 이 지침은 게임 실행이나 코드 수정 권한을 추가하지 않는다.
 - [계속개발 내부 표식·변수 현지화 표시 검토](docs/audits/2026-11-08-continuation-localisation-display-review.md): 툴팁에 내부 ID가 보이거나 해당 표시를 수리할 때 먼저 읽는다. 고유 키 8개를 조사한 당시 기록과 [표시 수리 구현·검증 기록](docs/incidents/2026-11-08-localisation-display-implementation.md)을 구분한다. 원문 노출, 수치 조건·효과의 표시 누락, 엔진에서 이미 숨겨진 내부 집계를 별도로 기록한다.
 - [현행 지도 기준 주·프로빈스 참조 코드 정렬 계획](docs/HOK_STATE_REFERENCE_ALIGNMENT_PLAN.md): 현재 주·프로빈스를 유지하고 영토 조건·이전·코어·건설 부모·설명을 수리할 때 먼저 읽는다. 최신 9→15주 분할 누락, 기존 결함, 바닐라 공유 불일치와 미확인 후보를 구분한다. 최초 문서화 이후 승인된 수리의 적용 내용·실제 실행·한계는 [정렬 구현 기록](docs/incidents/2026-11-08-state-reference-alignment.md)을 따른다. 중국 도시 함락 뉴스를 검토·수정할 때는 [11월 12일 최초 조사](docs/HOK_STATE_REFERENCE_ALIGNMENT_PLAN.md#city-fall-news-20261112)와 [후속 구현·검증](docs/HOK_STATE_REFERENCE_ALIGNMENT_PLAN.md#city-fall-news-implementation-20261112)을 읽는다. 베이핑·난징·충칭의 프로빈스 통제 및 소유국별 전쟁 조건을 적용했고, 실제 뉴스 UI·대안 소유국 발화·원본 대조와 차단 시험의 한계·설정 복구를 기록한다.
@@ -20,7 +48,7 @@
 - [한미 조약·주한미군 방위비 협상 명세](docs/HOK_KOREAN_US_DEFENSE_COST_SHARING_SPEC.md): 조약·주둔의 미국 선택과 양국 방위비·자치령·사단·후속·표시를 변경할 때 먼저 읽는다. 조약 한국 +5%/미국 −5%, 주둔 협정 최종 +35%/−15%, 자치령은 기존 정신·3사단·KATUSA 허용, AI 주둔 10/0/0을 구현했다. 최신 정적 144 PASS·0 FAIL, run4에서 두 35일 중점의 정상 진행과 미국 AI 수락·한국 +35% UI를 확인했다. 영어·콜론 수정 후 재시작 UI·구저장은 미검증이다.
 - [한미 방위비 구현·검증 기록](docs/incidents/2026-11-11-korean-us-defense-sharing.md): 초기 130 PASS, scope 오류를 놓친 수정 전 144 PASS와 수정 뒤 검사를 구분한다. 정상 run4의 AI 협정·helper 재호출·보유 상위 정신의 전쟁 해제·실제 재로드와 최종 저장 필드 대조를 확인했고 설정·파일 복원을 마쳤다. 다른 분기의 강제 준비와 남은 UI·구저장·조건별 검증 범위는 기록에서 분리한다.
 - [한미 방위비 사진·아이콘 출처](docs/HOK_KOREAN_US_DEFENSE_ASSET_CREDITS.md) · [통합 자산 manifest](docs/data/HOK_KOREAN_US_DEFENSE_ASSET_MANIFEST.json): HOI4풍 AI 사진 원본 2개·국민정신 원본 4개와 런타임 텍스처 8개, 두 국기 참조·생성/편집 프롬프트·가공·해시·작은 크기 정적 확인을 기록한다. 실제 게임 표시 검증과 구분한다.
-- [한국 민간 핵 연구 중점 2개 구현 명세](docs/HOK_KOREAN_CIVIL_NUCLEAR_RESEARCH_SPEC.md): 현재474개. 첫35일·핵 혁신100%·핵 기술 선행 연구 불이익2년 감소1회, 둘째는 감산 없는245일. 후속 변경은 정적 대조만 수행하며 기완료 저장에 새 보상을 자동 소급하지 않음
+- [한국 민간 핵 연구 중점 2개 구현 명세](docs/HOK_KOREAN_CIVIL_NUCLEAR_RESEARCH_SPEC.md): 핵 연구 추가 당시474개. 첫35일·핵 혁신100%·핵 기술 선행 연구 불이익2년 감소1회, 둘째는 감산 없는245일. 후속 변경은 정적 대조만 수행하며 기완료 저장에 새 보상을 자동 소급하지 않음
 - [민간 핵 연구 구현·검증 기록](docs/incidents/2026-10-31-korean-civil-nuclear-research.md): 감산 제거 전의 소스506/0·정상240회14/0·건설 대기열17/0·재로드24/0·기보유 통과 각19/0 등은 이력으로 보존. 감산 없는245일의 새 실행·정상 진행은 미검증
 - [민간 핵 연구 아이콘 출처](docs/HOK_KOREAN_CIVIL_NUCLEAR_ICON_CREDITS.md): 전용 AI 그림2개·100×88 DDS·내부 광택, 원본·프롬프트·현재1.19.4.1 광택 자산 출처와 해시
 - [한국 기능 연동 수리·후속 개발 명세](docs/HOK_KOREAN_FEATURE_INTEGRATION_SPEC.md): 훈장·교리·비전 1950 수리와 수문 조절·MIO 15개 전문화·연구망·해군 습격·세력 템플릿 소스 통합. [구현·검증 기록](docs/incidents/2026-10-31-korean-feature-integration.md)의 실제 검증 범위·제한 참조

@@ -5,6 +5,7 @@
 Apply these rules at the start of every task and consult the detailed sections below for the relevant work:
 
 - Establish the authorized mode first. Review-only means reading and reporting; documentation-only means editing only the requested documentation. Neither authorizes gameplay changes, tests, packaging, cleanup, or uploads.
+- HOK documentation diagrams must always use dark mode in Mermaid sources/previews, README/Markdown SVG/PNG, HTML galleries, and exports. Explicitly set `theme: dark` regardless of OS/viewer settings; theme controls or a saved light preference must not override it. Apply the diagram skill below before this work.
 - Before creating test or diagnostic files, select `C:\hoi\test\<task-or-run-id>\` and configure all helper outputs and backups there. Do not create them in this repository, `.local-artifacts`, or an upload package. Game-generated originals remain in the actual HOI4 user-data directory; evidence copies go to the external test directory.
 - Report existing test artifacts found in the repository as outstanding cleanup. Move or delete them only within an explicitly authorized cleanup scope; honor an existing authorization without asking again. Finding old files or reading this rule does not authorize cleanup.
 - For authorized release preparation, build a separate clean staging directory from an explicit public/runtime allowlist. Exclude Git data, agent instructions, test artifacts, private records, and development intermediates; preserve required public credits and licence notices. Check the actual staged file list before upload. `.gitignore` does not define the Workshop package contents.
@@ -26,6 +27,8 @@ Before reviewing HOK runtime logs or attributing an error to HOK, read the proje
 
 | Read before this work | Required project document or skill |
 |---|---|
+| Reviewing project structure or changing cross-file calls, scope, initialization, presentation/data references, or architecture diagrams | [Architecture diagram index](docs/architecture/README.md) and [diagram maintenance guide](docs/architecture/maintenance.md); update only diagrams whose relationships change, and record intentional retention when the relationships remain the same |
+| Creating, updating, previewing, rendering, or exporting HOK documentation diagrams, including README/Markdown images and HTML galleries | [Always-dark architecture diagram skill](.agents/skills/hok-architecture-diagrams/SKILL.md); apply its dark-mode requirement to the editable source and every displayed/exported form |
 | Adding or changing player-facing content/localisation, flag/variable display paths, or reviewing missing or incorrect tooltip text | [Localisation coverage review skill](.agents/skills/hok-localisation-review/SKILL.md) |
 | Adding or changing state/province references, migrating content after a split, or reviewing geographic targets, including code-only changes that leave the map intact | [State-reference coverage review skill](.agents/skills/hok-state-reference-review/SKILL.md) |
 | Reviewing or repairing raw internal flag/variable names in continuation-content tooltips | [Continuation localisation display review](docs/audits/2026-11-08-continuation-localisation-display-review.md) |
