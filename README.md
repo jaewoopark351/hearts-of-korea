@@ -28,6 +28,8 @@
 
 ## 문서 목록
 
+- [한국 도시와 승점 위치 정렬 계획](docs/HOK_KOREAN_CITY_POSITION_ALIGNMENT_PLAN.md): 서울·인천·수원 등 도시와 승점 표시 위치를 검토·보정할 때 먼저 읽는다. 설치 원본 1.20.1.0과 원작 좌표를 대조해 **도시 표식·부대 배치 190행을 수정**했다. 정적 대조, 대표 도시 UI, 30일 정상 진행과 새 저장의 재시작 재로드를 확인했고 기존 주·ID·승점 배정·수치는 유지한다. 도시별 처리, 저장 경로의 이름 변경 오류와 설정 복원·미검증 범위는 [구현 기록](docs/incidents/2026-12-03-korean-city-position-alignment.md)을 따른다. 1.19 업데이트가 최초 원인인지는 미확인이다.
+
 - [민슈 잇키의 인간 일본 허용](docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md#24-minshu-ikki-player-japan): 이 중점의 대상·가용 조건을 다룰 때 먼저 읽는다. 한국 중점의 일본 AI 전용 조건을 제거했고 기존 비민주주의·선행·35일·보상은 유지한다. **소스 확인 / 실제 인간 일본 UI·내전·저장·멀티플레이 미검증**이다.
 
 - [중국 독재자 축출의 중국 지지도·70일 조건](docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md#23-shandong-focus-chi-support-and-duration): 중점 시작·취소·생성 guard나 기간을 다룰 때 먼저 읽는다. **실존 CHI 민주주의 지지도 50% 이상·기본 70일**로 변경했고 자치령과 기존 보상은 유지한다. 소스/독립 읽기 확인이며 실제 새 UI·기간 진행·취소·저장은 미검증이다.

@@ -14,6 +14,8 @@
 
 2026-11-07 후속 분할: 한국 여섯 도의 남북 분할이나 산업 건설 공간을 다룰 때는 [한국 주 분할과 산업 건설 공간 설계](HOK_KOREAN_STATE_SPLIT_PLAN.md)와 그 안의 최신 구현 기록·대응표를 먼저 읽는다. 사용자가 별도로 승인한 9주→15주 구현은 현재 문서의 역사적 ID 배정·검증과 구분한다. 새 1086~1091은 과거 제거된 만주 주를 복구한 것이 아니다.
 
+2026-12-03 도시 위치 후속: 서울·인천·수원 등 도시와 승점 표시 위치를 검토·보정할 때는 [한국 도시와 승점 위치 정렬 계획](HOK_KOREAN_CITY_POSITION_ALIGNMENT_PLAN.md)과 [후속 구현 기록](incidents/2026-12-03-korean-city-position-alignment.md)을 먼저 읽는다. 최초 문서화 뒤 별도로 승인된 구현에서 설치 원본 1.20.1.0과 원작 좌표를 대조해 배치 190행을 수정했으며, 주 구획·승점 배정과 수치는 유지했다. 아래 1.19.2 복구·실행 기록을 현재 도시 위치의 런타임 검증으로 사용하지 않는다.
+
 이 문서는 시작 크래시 복구 당시의 구현 기준과 적용 상태를 보존하는 역사적 설계다. 이후 승인된 중국·만주·일본 정렬에서는 [중국·일본 1.19.2 바닐라 정렬 정책](CHINA_JAPAN_VANILLA_ALIGNMENT_POLICY.md)이 우선하며, 만주의 간도·안둥·헤이허 state `1085–1087`과 관련 delta는 제거되어 target source states로 복귀했다. 최초 후속 정렬이 쓰시마 `1088`만 남겨 만든 ID 구멍은 첫 `D-CJ-POST` map load 실패로 확인됐고, 다시 승인된 쓰시마 `1088 → 1085` 마이그레이션이 적용됐다. 아래 `1085–1088` 표는 당시 target-native 복구의 역사적 매핑이지 현재 active ID 표가 아니다. KOR 기능 disposition과 실제 후속 변경은 [중국·만주·일본 바닐라 정렬 구현 기록](incidents/2026-09-01-china-japan-vanilla-alignment-implementation.md)에 기록한다. scanner v12 targeted static 검증과 post-fix `D-CJ-POST-FIX`의 map 진입·1/7/30일 진행·정상 종료는 `PASS`이며, `C-CJ-POST`와 save/reload는 `NOT RUN`이다.
 
 관련 문서:
