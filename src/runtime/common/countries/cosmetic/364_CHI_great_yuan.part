@@ -1,0 +1,6 @@
+
+
+CHI_great_yuan = {
+	color = rgb { 45 80 10 }
+	color_ui = rgb { 13 26 0 }
+}

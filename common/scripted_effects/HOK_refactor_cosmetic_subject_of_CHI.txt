@@ -1,0 +1,12 @@
+#20261203_kpopmodder: Separate cosmetic subject of CHI without changing caller scope or effect order.
+HOK_refactor_cosmetic_subject_of_CHI = {
+	if = {
+		limit = { 
+			AND = { 
+				TAG = KOR
+				is_subject_of = CHI
+			}
+		}
+		set_cosmetic_tag = KOR_CHI
+	}
+}

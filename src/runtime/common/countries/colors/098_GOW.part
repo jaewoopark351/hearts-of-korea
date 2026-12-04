@@ -1,0 +1,6 @@
+
+
+GOW = {
+	color = rgb { 177 232 67 }
+	color_ui = rgb { 177 232 67 }
+}

@@ -1,0 +1,6 @@
+
+
+TRN_fascism = {
+	color = rgb { 213 253 255 }
+	color_ui = rgb { 213 253 255 }
+}

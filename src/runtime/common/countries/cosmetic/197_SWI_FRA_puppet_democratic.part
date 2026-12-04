@@ -1,0 +1,6 @@
+
+
+SWI_FRA_puppet_democratic = {
+	color = rgb { 247 200 15}
+	color_ui = rgb {247 200 15 }
+}

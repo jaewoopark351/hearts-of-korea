@@ -1,0 +1,17 @@
+
+INC = {
+	male = {
+		names = {
+			Kinu Inti Amaru Katari Tunupa Illapa Willka Tupaq Jhordy Achachic Champi Chaicu Katari Llallaua Llarico Ollanta Tunupa Pachacuti Huayna Atahualpa Manco Sayri Titu
+		}
+	}
+	female = {
+		names = {
+			Amank’ay Iianah Pilpintu Panqara Nina Nayra “Rina Aymara” Sartaña Kantuta Warm Huayra Aruma Jallu Cura
+		}
+	}
+	surnames = {
+		Tupaq Quispe Paucar Huamán Huantar Katari Yupanqui Pachacutec Capac Guazcar Atahualpa Túpac Ocllo Cusi
+	}
+	callsigns = { “Sapa Inca” Aymara Cuzco }
+}

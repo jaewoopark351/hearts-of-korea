@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate event kor events 21 trigger without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_21_trigger = {
+	original_tag = KOR
+	KOR = { has_completed_focus = KOR_korea_reigns_above_the_world }
+	has_global_flag = MTG_flag_955
+}

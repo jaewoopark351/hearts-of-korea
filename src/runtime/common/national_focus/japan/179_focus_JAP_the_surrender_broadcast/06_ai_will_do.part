@@ -1,0 +1,22 @@
+
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0 
+				OR = {
+					1036 = {
+						is_controlled_by_ROOT_or_subject = yes
+					}
+					1037 = {
+						is_controlled_by_ROOT_or_subject = yes
+					}
+					327 = {
+						is_controlled_by_ROOT_or_subject = yes
+					}
+					285 = {
+						is_controlled_by_ROOT_or_subject = yes
+					}
+				}
+			}
+		}

@@ -1,0 +1,20 @@
+
+
+
+#Crimea
+CRI = {
+	male = {
+		names = {
+			Andrij Anton Artem Borys Denys Dmytro Fedir Havrylo Henadij Heorhij Hryhorij Ivan Josyp Kazymyr Kostyantyn Kuzma Leontij Maksym Musa Mykola Mykyta Oleh Oleksandr Sava Serhij Stanislav Svyatoslav Trokhym Volodymyr Yaroslav Vitalij Yehor Yukhym Aleksander Alexei Andrei Anton Boris Dmitry Fyodor Gennady Giorgi Grigoriy Igor Ilya Lev Maxim Mikhail Nikita Nikolai Oleg Pavel Pyotr Roman Semyon Sergei Valery Vasily Viktor Vladimir Vladislav Yegor Yevgeny Yuri Ablâziz Ahtem Amet Asan Bekir Fikret İbraim İlmi Memet Redvan Refat Refiyîk Remzi Seit Seitnebi Seitümer Server Sîdîyîk Sinaver Ümer Üsein Üzeir Vait
+		}
+	}
+	female = {
+		names = {
+						Anastasiya Ayshe Lyudmyla Nina Olha Olena Oleksandra Kseniya Rayisa Ruslana Tetyana Vladyslava Yevheniya Yuliya Zoya Adilye Alie Alime Anife Dzhemile Ediye Fatime Feruze Maiye Medine Melvade Pakize Rushena Şefiqa Sultanie Uriye Vaspie Zekie Zore
+ }
+	}
+	surnames = {
+		Antonenko Bilyk Blyznyuk Bondarchuk Borysenko Demchuk Dmytruk Dorosh Hajduk Havrylenko Havrylyuk Hlushko Holub Ishchuk Kolisnyk Kostyuchenko Lyashenko Makarenko Mykytyuk Nahornyj Novak Osadchuk Ostapchuk Pavlov Petruk Protsenko Prykhodko Prysyazhnyuk Pylypenko Ruban Shevchuk Stadnyk Taranenko Tkachuk Velychko Yakovenko Zaporozhets Zayets Alexseyev Antonov Azarov Badanov Brusilov Budyonny Chibisov Denikin Dragomirov Frolov Golivin Grishin Gurko Ivanov Ivannikov Konev Konstantinov Kuropatkin Lazarev Makarov Menshikov Nakhimov Nebogatov Ostrovsky Pavlov Putyatin Romanov Rozhestvensky Skobelev Shuvalov Surkov Tukhachevsky Yegorov Yudenich Vorontsov Zavoyko Abdullaev Abdurakhmanov Akhtemov Aliev Ametov Azizov Bahşış Bakhshish Bekirov Devletov Emirov Ibragimov Ibraimov Ilyasov Isaev Kadyrov Kamilov Khaybulaev Kyrbanov Mamutov Memetov Muratov Osmanov Rakhimov Ramazanov Refatov Serverov Sharipov Useinov Usmanov Vaitov Yosopov Yunusov Yusupov
+	}
+	callsigns = {  }
+}

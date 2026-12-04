@@ -1,0 +1,12 @@
+#20261203_kpopmodder: Separate event kor events 52 option 6 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_52_option_6_apply_1 = {
+	USA_douglas_macarthur = {
+		set_nationality = KOR
+		save_event_target_as = KOR_USA_general
+	}
+
+	KOR = {
+		country_event = { id = KOR_events.53 days = 1 }
+		set_global_flag = KOR_macarthur_send_to_korea
+	}
+}

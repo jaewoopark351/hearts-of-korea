@@ -1,0 +1,6 @@
+
+
+ETH_African_Union = {
+	color = rgb { 193 43 43}
+	color_ui = rgb { 193 43 43}
+}

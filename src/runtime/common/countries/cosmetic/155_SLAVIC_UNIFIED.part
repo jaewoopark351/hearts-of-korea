@@ -1,0 +1,6 @@
+
+
+SLAVIC_UNIFIED = {
+    color = rgb { 43 96 40 }
+    color_ui = rgb { 43 96 40 }
+}

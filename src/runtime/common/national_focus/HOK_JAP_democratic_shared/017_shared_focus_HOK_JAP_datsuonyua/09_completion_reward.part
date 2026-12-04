@@ -1,0 +1,5 @@
+
+	completion_reward = {
+		set_rule = { can_create_factions = yes }
+		create_faction = "HoK_faction_name_asian_union"
+	}

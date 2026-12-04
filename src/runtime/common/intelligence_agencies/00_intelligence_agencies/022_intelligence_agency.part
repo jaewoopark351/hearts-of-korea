@@ -1,0 +1,14 @@
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_sov
+	names = { "NKVD" }
+	
+	default = {
+		original_tag = SIK
+	}
+	available = { 
+		original_tag = SIK 
+	}
+}

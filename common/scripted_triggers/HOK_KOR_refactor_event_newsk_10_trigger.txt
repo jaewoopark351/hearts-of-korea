@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate event newsk 10 trigger without changing caller scope or effect order.
+HOK_KOR_refactor_event_newsk_10_trigger = {
+	KOR = {
+		has_defensive_war_with = JAP
+		NOT = { has_global_flag = second_KOR_JAP_war }
+	}
+}

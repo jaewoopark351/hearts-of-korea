@@ -1,0 +1,6 @@
+
+
+DEN_imperial = {
+	color = rgb { 200 210 220 }
+	color_ui = rgb { 230 255 255 }
+}

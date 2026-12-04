@@ -1,0 +1,33 @@
+
+
+MON_GAR_01 = 
+{
+	name = "Garrison Units"
+
+	for_countries = { MON }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { MON_INF_01 }
+
+	fallback_name = "%d-p Dugaar Angi"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%d-r Dugaar Angi" }
+		2 = { "%d-p Dugaar Angi" }
+		3 = { "%d-p Dugaar Angi" }
+		4 = { "%d-p Dugaar Angi" }
+		5 = { "%d-p Dugaar Angi" }
+		6 = { "%d-p Dugaar Angi" }
+		7 = { "%d-p Dugaar Angi" }
+		8 = { "%d-p Dugaar Angi" }
+		9 = { "%d-p Dugaar Angi" }
+		10 = { "%d-p Dugaar Angi" }
+	}
+}

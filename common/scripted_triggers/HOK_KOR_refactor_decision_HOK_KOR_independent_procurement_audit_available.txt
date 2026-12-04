@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision HOK KOR independent procurement audit available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_independent_procurement_audit_available = {
+	NOT = { has_country_flag = HOK_KOR_audit_active } NOT = { has_country_flag = HOK_KOR_audit_cooldown } 
+}

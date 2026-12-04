@@ -1,0 +1,11 @@
+
+	completion_reward = {
+		add_ideas = HOK_JAP_strength_civilian_control
+
+		custom_effect_tooltip = HOK_JAP_strength_civilian_control_tt
+		hidden_effect = {
+			every_army_leader = {
+				remove_trait = { trait = politically_connected }
+			}
+		}
+	}

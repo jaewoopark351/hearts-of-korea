@@ -1,0 +1,5 @@
+
+LAT_belarus = {
+	color = rgb { 141  2  31 }
+	color_ui = rgb { 141  2  31 }
+}

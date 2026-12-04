@@ -1,0 +1,6 @@
+
+
+FIN_grand_finnish_federation = {
+	color = rgb { 167 195 187 }
+	color_ui = rgb { 167 195 187 }
+}

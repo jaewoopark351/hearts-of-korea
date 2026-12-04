@@ -1,0 +1,21 @@
+
+
+#china accept our demand
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.26
+	title = kor_events.26.t
+	desc = kor_events.26.d
+	picture = GFX_report_event_001
+	
+	is_triggered_only = yes
+	
+	option = {	#good.
+		name = kor_events.26.a
+		ai_chance = {
+			factor = 10
+		}
+		HOK_KOR_refactor_event_kor_events_26_option_6_apply_1 = yes
+
+	}
+}

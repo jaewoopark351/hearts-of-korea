@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate decision HOK KOR mc local services project complete effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_mc_local_services_project_complete_effect_apply_1 = {
+	set_country_flag = HOK_KOR_mc_followup_active
+	328 = {
+		if = { limit = { NOT = { has_dynamic_modifier = { modifier = HOK_KOR_mc_local_services_2 } } } add_dynamic_modifier = { modifier = HOK_KOR_mc_local_services_2 } }
+		add_dynamic_modifier = { modifier = HOK_KOR_mc_local_services_concentrated days = 90 }
+	}
+}

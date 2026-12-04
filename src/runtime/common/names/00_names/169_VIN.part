@@ -1,0 +1,16 @@
+
+
+VIN = {
+	male = {
+		names = {
+			Lợi Ánh Thuyet Dũng Giáp Xuân Vinh Tuân Văn Toàn Quang Liêm Ngoc Trường Son Thuyet Quốc
+		}
+	}
+	female = {
+		names = { Trần Kim Thị Ánh Viên Liễu Ninh }
+	}
+	surnames = {
+		Nguyễn Trần Lê Pham Hoàng Huỳnh Vũ Võ Phan Trương Bùi Đang Đo Ngô Hồ Duong Đinh Lý Kieu Luc Đái Mao Khong Tôn Nu
+	}
+	callsigns = { }
+}

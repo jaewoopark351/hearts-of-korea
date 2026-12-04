@@ -1,0 +1,20 @@
+
+
+
+#North Ossetia-Alania
+NOA = {
+	male = {
+		names = {
+			Afako Akhsar Akhsarbek Akhsartag Alan Alibek Alimbeg Alyksandr Amurkhan Aslanbeg Asmat Atsamaz Bakhva Barysbi Batradz Baxva Bega Besik Dauyt Dimitr Dzhakot Dzambeg Dzantemir Dzaug Elbrus Fedyr Gaito Irbeg Irbek Isaq Kaurbek Kazbek Khazbi Khetag Makharbeg Mikhal Misost Nikala Nikhala Phaule Qambolat Sarmat Sauarmag Seqa Sozyr Tamerlan Torez Totraz Tsomak Tugan Vano Znaur
+		}
+	}
+	female = {
+		names = {
+			Veroniae Zalina Olgae Lira Dzerassa Atsyrukhs Agunda
+ }
+	}
+	surnames = {
+		Vano Ramonov Guriev Bagrayev Bibilov Karaev Gabulov Gergiev Alan Digorev Lazygesev Kubalov Terekilov Jassicov Takoyev Borukayev Pitkovsky Belotsky Demikhovsky Butayev Maurer Kokov Lemayev Ivanov Mazin Kulov Agkatsev Kabaloyev Odintsov Dzasokov Galazov
+	}
+	callsigns = {  }
+}

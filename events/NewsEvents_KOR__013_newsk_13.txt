@@ -1,0 +1,27 @@
+
+
+#Rise of Asian union
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+news_event = {
+	id = newsk.13
+	title = newsk.13.title
+	desc = newsk.13.desc
+	picture = GFX_newsk_event_003
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.13.a
+		trigger = {
+			HOK_KOR_refactor_event_newsk_13_option_7_option_gate = yes
+		}
+	}
+	option = {
+		name = newsk.13.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

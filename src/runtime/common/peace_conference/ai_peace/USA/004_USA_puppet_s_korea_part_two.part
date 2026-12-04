@@ -1,0 +1,37 @@
+
+
+
+    # Reduce desire to liberate if the Soviets are involved in order to establish control
+    USA_puppet_s_korea_part_two = {
+        peace_action_type = { liberate force_government }
+        enable = {
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 525
+                    state = 1029
+                    #20261107_kpopmodder: Preserve the old Korean region across its split successors.
+                    OR = { state = 1031 state = 1087 }
+                    #20261107_kpopmodder: Preserve the old Korean region across its split successors.
+                    OR = { state = 1030 state = 1086 }
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					OR = { state = 1082 state = 1088 } # HoK: Jeolla
+					state = 1084 # HoK: Jeju
+                }
+            }
+            FROM = {
+                original_tag = KOR
+            }
+            ROOT = {
+                original_tag = USA
+                has_government = democratic
+            }
+            SOV = {
+                OR = {
+                    has_war_with = JAP
+                    has_war_with = KOR
+                }
+            }
+
+        }
+        ai_desire = -75
+    }

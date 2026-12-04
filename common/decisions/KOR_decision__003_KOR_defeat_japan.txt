@@ -1,0 +1,52 @@
+
+
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+KOR_defeat_japan_category = {
+
+
+	KOR_defeat_japan = {
+
+		allowed = { tag = KOR }
+
+		icon = GFX_decision_generic_prepare_civil_war
+
+		available = {
+			HOK_KOR_refactor_decision_KOR_defeat_japan_available = yes
+		}
+		is_good = yes
+		fire_only_once = yes
+
+		visible = {
+			HOK_KOR_refactor_decision_KOR_defeat_japan_visible = yes
+		}
+		
+		cancel_effect = {
+		
+		}
+		
+		complete_effect = {
+			HOK_KOR_refactor_decision_KOR_defeat_japan_complete_effect_apply_1 = yes
+
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				transfer_state = 716
+				transfer_state = 745
+				transfer_state = 328
+				transfer_state = 717
+				transfer_state = 714
+				transfer_state = 761
+				transfer_state = 715
+				transfer_state = 610
+				white_peace = JAP
+			}
+		}
+
+		timeout_effect = {
+			
+		}
+
+		ai_will_do = {
+			factor = 20000
+		}
+	}
+}

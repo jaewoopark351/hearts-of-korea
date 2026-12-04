@@ -1,0 +1,37 @@
+
+
+# Stalemate at Lake Buir 
+country_event = { 
+	id = SEA_border_incidents_events.7
+	title = SEA_border_incidents_events.7.t
+	desc = SEA_border_incidents_events.7.desc
+	picture = GFX_report_event_japanese_army_parade
+
+	is_triggered_only = yes
+
+	option = {
+		name = SEA_border_incidents_events.7.a
+		trigger = {
+			OR = {
+				original_tag = JAP
+				original_tag = MAN
+			}
+		}
+		
+		army_experience = 15  
+
+		hidden_effect = {
+			set_global_flag = JAP_did_the_tauran_border_war_flag
+		}
+
+	}
+	option = {
+		name = SEA_border_incidents_events.7.b
+		trigger = {
+			original_tag = MON
+		}
+
+		army_experience = 15  
+		
+	}
+}

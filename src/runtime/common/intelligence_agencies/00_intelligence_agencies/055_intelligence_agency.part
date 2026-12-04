@@ -1,0 +1,16 @@
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_AFG_communism
+	names = { "KHAD" } 
+	
+	default = { 
+		tag = AFG 
+		has_government = communism
+	} 
+	available = { 
+		original_tag = AFG 
+		has_government = communism
+	}
+}

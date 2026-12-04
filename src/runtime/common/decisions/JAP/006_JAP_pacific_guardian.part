@@ -1,0 +1,363 @@
+
+
+#Category allowed for JAP
+#Visible when has completed JAP_pacific_guardian focus.
+#Visible if independent
+JAP_pacific_guardian = {
+
+	JAP_release_korea = {
+
+		icon = generic_independence
+
+		available = {
+			country_exists = KOR
+		}
+
+		days_mission_timeout = 180
+
+		fire_only_once = yes
+		is_good = no 
+		activation = {
+			has_completed_focus = JAP_the_korean_question
+			has_full_control_of_state = 525
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = { has_full_control_of_state = 527 has_full_control_of_state = 1089 }
+			KOR = { exists = no }
+		}
+
+		complete_effect = {
+			add_political_power = 50
+		}
+		timeout_effect = {
+			add_stability = -0.1 #naughty
+		}
+	}
+
+	JAP_guardian_of_INS = {
+
+		icon = jap_pacific_guardian
+
+		visible = {
+			has_completed_focus = JAP_pacific_guardian
+		}
+
+		available = {
+			HOL = {
+				#has_capitulated = yes
+				NOT =  { has_war_with = ROOT}
+			}
+			"INS" = {
+				is_puppet_of = HOL
+			}
+		}
+
+		fire_only_once = yes
+
+
+		modifier = {
+
+		}
+
+		days_remove = 0
+		days_re_enable = 0
+
+		cost = 50
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		complete_effect = {
+			HOL = { 
+				country_event = { 
+					id = wtt_japan.1 
+					hours = 6
+				} 
+			}
+		}
+	}
+
+	JAP_guardian_of_MAL = {
+
+		icon = jap_pacific_guardian
+
+		visible = {
+			has_completed_focus = JAP_pacific_guardian
+		}
+
+		available = {
+			ENG = {
+				#has_capitulated = yes
+				NOT =  { has_war_with = ROOT}
+			}
+			MAL = {
+				is_puppet_of = ENG
+			}
+		}
+
+		fire_only_once = yes
+
+
+		modifier = {
+
+		}
+
+		days_remove = 0
+		days_re_enable = 0
+
+		cost = 50
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		complete_effect = {
+			ENG = { 
+				country_event = { 
+					id = wtt_japan.1 
+					hours = 6
+				} 
+			}
+		}
+	}
+
+	JAP_guardian_of_indochina = {
+
+		icon = jap_pacific_guardian
+
+		visible = {
+			has_completed_focus = JAP_pacific_guardian
+		}
+
+		available = {
+			FRA = {
+				#has_capitulated = yes
+				NOT =  { has_war_with = ROOT}
+				OR = {
+					has_full_control_of_state = 670
+					has_full_control_of_state = 671
+					has_full_control_of_state = 286
+					has_full_control_of_state = 741
+					has_full_control_of_state = 1066 
+					has_full_control_of_state = 1067 
+					has_full_control_of_state = 1068 
+					has_full_control_of_state = 1069 
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+
+		modifier = {
+
+		}
+
+		days_remove = 0
+		days_re_enable = 0
+
+		cost = 50
+
+		ai_will_do = {
+			factor = 1
+		}
+
+		complete_effect = {
+			FRA = { 
+				country_event = { 
+					id = wtt_japan.1 
+					hours = 3
+				} 
+			}
+		}
+	}
+
+	# Assume Guardianship over §Y[FROM.GetNameDef]§! (SEA verison guardian decision)
+	JAP_assume_guardianship_over_asian_subject_decison = {
+		icon = GFX_decision_jap_pacific_guardian
+
+		priority = 50
+	
+		allowed = {
+		}
+
+		ai_will_do = {
+			base = 25
+		}
+		
+		visible = {
+			has_completed_focus = JAP_free_colonized_asian_countries
+		}
+		available = {
+			NOT = { has_country_flag = JAP_currently_trying_to_become_a_nations_guardian_flag }
+		}
+
+		target_array = global.asian_countries
+	    
+	    target_trigger = {
+	        FROM = {
+	        	is_subject = yes
+	        	NOT = {
+	        		# Shouldn't be doable on India 
+	        		original_tag = RAJ
+	        	}
+	        	OVERLORD = {
+	        		capital_scope = {
+	        			NOT = {
+	        				is_on_continent = asia
+	        			}
+	        		}
+	        	}
+	        	NOT = {
+	        		has_war_with = ROOT
+	        		is_subject_of = ROOT
+	        	}
+	        }
+	    }
+
+	    on_map_mode = decision_view_only 
+
+	    cost = 75		
+		fire_only_once = yes
+
+		days_remove = 30
+
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = { flag = JAP_currently_trying_to_become_a_nations_guardian_flag value = 1 days = 31 }
+			}
+		}
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_currently_trying_to_become_a_nations_guardian_flag
+			}
+			IF = {
+				limit = {
+					# This is only to avoid being spammed with errors for no particular reason when scoping to their overlord
+					FROM = {
+						is_subject = yes
+					}
+				}
+				FROM = {
+					OVERLORD = {
+						country_event = {
+							id = SEA_japan_foreign_policy.115
+							hours = 6
+							random_hours = 12
+						}	
+					}
+					set_country_flag = JAP_this_is_the_country_being_negotiated_at_the_moment
+				}
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				FROM = {
+					drop_cosmetic_tag = yes
+				}
+				puppet = {
+				    target = FROM
+				    end_wars = yes
+				}
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				OR = {
+					exists = no
+					is_subject = no
+					is_subject_of = ROOT
+					has_war_with = ROOT
+				}
+			}
+		}
+
+		cancel_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_currently_trying_to_become_a_nations_guardian_flag
+			}
+		}
+	}
+
+	# Invite Asian Nation to your faction decision 
+	JAP_invite_demo_or_na_asian_nation_to_faction_decison = {
+		icon = GFX_decision_hol_exchange_intelligence_data
+
+		priority = 30
+	
+		allowed = {
+		}
+
+		ai_will_do = {
+			base = 50
+		}
+		
+		visible = {
+			has_completed_focus = JAP_create_greater_east_asian_treaty_organization
+		}
+
+		available = {
+			is_subject = no 
+			OR = {
+				is_faction_leader = yes
+				AND = {
+					is_faction_leader = no
+					any_allied_country = {
+						is_faction_leader = yes
+						has_government = democratic 
+					}
+				}
+			}
+		}
+
+		target_array = global.asian_and_oceanian_countries
+	    
+	    target_trigger = {
+	        FROM = {
+	        	is_subject = no
+	        	is_in_faction = no
+	        	NOT = {
+	        		has_war_with = ROOT
+	        	}
+	        }
+	    }
+
+	    on_map_mode = decision_view_only 
+
+	    cost = 50		
+		fire_only_once = yes
+
+		#days_remove = 30
+
+		complete_effect = {
+
+			FROM = {
+				country_event = {
+					id = SEA_japan_foreign_policy.118
+					hours = 6
+					random_hours = 12
+				}	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				ROOT = {
+					add_to_faction = FROM
+				}
+			}
+			
+		}
+
+		remove_effect = {
+
+		}
+
+		cancel_trigger = {
+			
+		}
+
+		cancel_effect = {
+			
+		}
+	}
+
+}

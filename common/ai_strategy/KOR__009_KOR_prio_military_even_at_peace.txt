@@ -1,0 +1,17 @@
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+
+
+KOR_prio_military_even_at_peace = {
+	allowed = { original_tag = KOR }
+	enable = {
+		always = yes
+	}
+	abort = { always = no }
+	
+	ai_strategy = {
+		type = added_military_to_civilian_factory_ratio
+		value = 50
+	}
+	
+}

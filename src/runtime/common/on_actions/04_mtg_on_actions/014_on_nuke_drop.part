@@ -1,0 +1,15 @@
+
+
+	on_nuke_drop = {
+		effect = {			
+			if = {
+				limit = {
+					tag = USA
+					FROM = {
+						state = 16
+					}
+				}
+				set_country_flag = achievement_team_america
+			}
+		}
+	}

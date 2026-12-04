@@ -1,0 +1,14 @@
+
+		available = {
+			527 = { is_controlled_by = ROOT }
+			1089 = { is_controlled_by = ROOT }
+			1028 = { is_controlled_by = ROOT }
+			1090 = { is_controlled_by = ROOT }
+			525 = { is_controlled_by = ROOT }
+			1082 = { is_controlled_by = ROOT }
+			1088 = { is_controlled_by = ROOT }
+			1030 = { is_controlled_by = ROOT }
+			1086 = { is_controlled_by = ROOT }
+			1083 = { is_controlled_by = ROOT }
+			1091 = { is_controlled_by = ROOT }
+		}

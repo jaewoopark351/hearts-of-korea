@@ -1,0 +1,5 @@
+
+POL_ROM_UNION = {
+	color = rgb { 222 107 53 }
+	color_ui = rgb { 222 107 53 }
+}

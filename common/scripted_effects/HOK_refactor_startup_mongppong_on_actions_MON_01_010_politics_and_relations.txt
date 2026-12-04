@@ -1,0 +1,12 @@
+#20261203_kpopmodder: Separate startup mongppong on actions MON 01 010 politics and relations without changing caller scope or effect order.
+HOK_refactor_startup_mongppong_on_actions_MON_01_010_politics_and_relations = {
+	add_victory_points = { province = 4801 value = 20 }	#Ulaanbaatar
+	add_victory_points = { province = 10627 value = 12 } #Kyzyl
+	add_victory_points = { province = 11752 value = 16 } #Jangbei
+	add_victory_points = { province = 7799 value = 9 } #Uliastay
+	add_victory_points = { province = 7843 value = 9 } #Ulangom
+	add_victory_points = { province = 7717 value = 8 } #Darhan
+	add_victory_points = { province = 7676 value = 19 } #Erdenet
+	add_victory_points = { province = 12557 value = 9 } #Choybalsan
+	add_victory_points = { province = 12612 value = 9 }
+}

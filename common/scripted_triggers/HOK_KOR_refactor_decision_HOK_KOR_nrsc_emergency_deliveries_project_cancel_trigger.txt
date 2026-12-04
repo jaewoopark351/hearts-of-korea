@@ -1,0 +1,11 @@
+#20261203_kpopmodder: Separate decision HOK KOR nrsc emergency deliveries project cancel trigger without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_nrsc_emergency_deliveries_project_cancel_trigger = {
+	OR = {
+		NOT = { original_tag = KOR }
+		NOT = { has_government = fascism }
+		has_capitulated = yes
+		has_civil_war = yes
+		NOT = { has_completed_focus = KOR_establishment_of_the_national_salvation_army }
+		NOT = { has_completed_focus = HOK_KOR_nrsc_delivery_schedules }
+	}
+}

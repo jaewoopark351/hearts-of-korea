@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate decision KOR defeat japan visible without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_defeat_japan_visible = {
+	has_war_with = JAP
+	MAN = { is_subject_of = JAP }
+	NOT =  { has_global_flag = kor_defeat_japanese_army }
+}

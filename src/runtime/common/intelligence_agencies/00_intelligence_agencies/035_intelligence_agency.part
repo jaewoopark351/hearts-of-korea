@@ -1,0 +1,16 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_eth_smie
+	names = { smie }
+	
+	default = { 
+		tag = ETH 
+		is_subject_of = ITA
+	} 
+	available = { 
+		original_tag = ETH 
+		is_subject_of = ITA
+	}
+}

@@ -1,0 +1,22 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+KOR_jaebeol_category = {
+
+	
+	KOR_order_to_sk = {
+		icon = ger_mefo_bills
+		#20261012_kpopmodder: Transfer company orders to the new cooperation policy while retaining taming and registered prior-save access.
+		available = {
+			HOK_KOR_refactor_decision_KOR_order_to_sk_available = yes
+		}
+		visible = {
+			HOK_KOR_refactor_decision_KOR_order_to_sk_visible = yes
+		}
+		cost = 100
+		days_remove = 90
+		days_re_enable = 0
+		modifier = {
+			production_speed_synthetic_refinery_factor = 0.20 
+			production_oil_factor = 0.5
+		}
+	}
+}

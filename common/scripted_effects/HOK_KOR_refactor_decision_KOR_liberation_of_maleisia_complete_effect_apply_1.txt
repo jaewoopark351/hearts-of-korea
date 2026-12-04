@@ -1,0 +1,70 @@
+#20261203_kpopmodder: Separate decision KOR liberation of maleisia complete effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_liberation_of_maleisia_complete_effect_apply_1 = {
+	if = {
+		limit = {
+			country_exists = MAL
+			NOT = { MAL = { has_government = democratic } }
+		}
+		hidden_effect = {
+			MAL = {
+				set_state_controller = 336
+				set_state_controller = 333
+				set_state_controller = 1021
+				set_state_controller = 1023
+				set_state_controller = 1024
+				set_state_controller = 1059
+				set_state_controller = 1060
+				set_state_controller = 1061
+				set_state_controller = 1062
+				set_state_controller = 1063
+				set_state_controller = 1064
+				set_state_controller = 1065
+			}
+		}
+		MAL = {
+			start_civil_war = {
+				ideology = democratic
+				size = 1
+
+				transfer_state = 336
+				transfer_state = 333
+				transfer_state = 1021
+				transfer_state = 1023
+				transfer_state = 1024
+				transfer_state = 1059
+				transfer_state = 1060
+				transfer_state = 1061
+				transfer_state = 1062
+				transfer_state = 1063
+				transfer_state = 1064
+				transfer_state = 1065
+
+				set_cosmetic_tag = MAL_free
+
+				KOR = {
+					puppet = PREV
+					set_autonomy = { target = PREV autonomy_state = autonomy_dominion }
+				}
+			}
+		}
+	}
+	else = {
+		MAL = {
+			transfer_state = 336
+			transfer_state = 333
+			transfer_state = 1021
+			transfer_state = 1023
+			transfer_state = 1024
+			transfer_state = 1059
+			transfer_state = 1060
+			transfer_state = 1061
+			transfer_state = 1062
+			transfer_state = 1063
+			transfer_state = 1064
+			transfer_state = 1065
+
+			set_cosmetic_tag = MAL_free
+		}
+		set_autonomy = { target = MAL autonomy_state = autonomy_dominion }
+	}
+}

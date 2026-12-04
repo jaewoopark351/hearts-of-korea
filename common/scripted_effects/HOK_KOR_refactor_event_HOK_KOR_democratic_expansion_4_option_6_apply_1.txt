@@ -1,0 +1,15 @@
+#20261203_kpopmodder: Separate event HOK KOR democratic expansion 4 option 6 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_HOK_KOR_democratic_expansion_4_option_6_apply_1 = {
+	if = {
+		limit = {
+			has_dlc = "Death or Dishonor"
+			NOT = { tag = KOR }
+			FROM = { tag = KOR exists = yes is_faction_leader = yes has_government = democratic }
+			is_in_faction_with = FROM
+			NOT = { has_war_with = FROM }
+			NOT = { has_idea = HOK_KOR_license_participant_idea }
+		}
+		add_timed_idea = { idea = HOK_KOR_license_participant_idea days = 730 }
+		FROM = { country_event = { id = HOK_KOR_democratic_expansion.5 hours = 6 } }
+	}
+}

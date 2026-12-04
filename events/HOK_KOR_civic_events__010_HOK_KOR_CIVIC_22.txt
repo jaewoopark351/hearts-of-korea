@@ -1,0 +1,13 @@
+
+
+#20261011_kpopmodder: Report the distinct warned-crisis outcome without changing an existing leader or military political route.
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = HOK_KOR_CIVIC.22
+	title = HOK_KOR_CIVIC.22.t
+	desc = HOK_KOR_CIVIC.22.d
+	picture = GFX_HOK_KOR_civic_event_parliament
+	is_triggered_only = yes
+	trigger = { tag = KOR }
+	option = { name = HOK_KOR_CIVIC.22.a unlock_decision_tooltip = HOK_KOR_restore_civilian_mandate }
+}

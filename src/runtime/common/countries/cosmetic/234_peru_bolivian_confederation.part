@@ -1,0 +1,6 @@
+
+
+peru_bolivian_confederation = {
+	color = rgb { 179 0 0 }
+	color_ui = rgb { 77 0 0 }
+}

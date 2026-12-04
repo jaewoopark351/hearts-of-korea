@@ -1,0 +1,21 @@
+
+		available = {
+			FRA = {
+				NOT = { has_war_with = ROOT }
+				OR = {
+					VIN = { is_subject_of = FRA }
+					AND = {
+						has_full_control_of_state = 670
+						has_full_control_of_state = 671
+						has_full_control_of_state = 286
+						has_full_control_of_state = 741
+						#20261108_kpopmodder: Match the current nine-state Indochina release area while retaining the VIN-subject alternative.
+						has_full_control_of_state = 1017
+						has_full_control_of_state = 1066
+						has_full_control_of_state = 1067
+						has_full_control_of_state = 1068
+						has_full_control_of_state = 1069
+					}
+				}
+			}
+		}

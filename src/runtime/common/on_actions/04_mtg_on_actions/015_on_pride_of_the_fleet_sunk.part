@@ -1,0 +1,19 @@
+
+
+	# FROM is the sinker, ROOT is the owner of the ship being sunk
+	on_pride_of_the_fleet_sunk = {
+		effect = {
+			if = {
+				limit = {
+					tag = ENG
+				}
+				FROM = { set_country_flag = achievements_pride_and_extreme_prejudice }
+			}
+			if = {
+				limit = {
+					tag = SIA
+				}
+				FROM = { set_country_flag = achievement_thaitanic }
+			}
+		}
+	}

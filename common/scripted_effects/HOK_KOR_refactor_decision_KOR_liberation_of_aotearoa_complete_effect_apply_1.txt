@@ -1,0 +1,59 @@
+#20261203_kpopmodder: Separate decision KOR liberation of aotearoa complete effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_liberation_of_aotearoa_complete_effect_apply_1 = {
+	if = {
+		limit = {
+			country_exists = NZL
+			NOT = { NZL = { has_government = democratic } }
+		}
+		hidden_effect = {
+			NZL = {
+				set_state_controller = 723
+				set_state_controller = 284
+				set_state_controller = 1079
+				set_state_controller = 1080
+				set_state_controller = 1081
+			}
+		}
+		NZL = {
+			start_civil_war = {
+				ideology = democratic
+				size = 1
+
+				transfer_state = 723
+				transfer_state = 284
+				transfer_state = 1079
+				transfer_state = 1080
+				transfer_state = 1081
+
+				KOR = {
+					puppet = PREV
+					set_autonomy = { target = PREV autonomy_state = autonomy_dominion }
+				}
+				set_cosmetic_tag = NZL_aotearoa
+				create_country_leader = {
+					name = "Korokī Mahuta"
+					picture = GFX_Portrait_Africa_Generic_2
+					expire = "1965.1.1"
+					ideology = socialism
+				}
+			}
+		}
+	}
+	else = {
+		NZL = {
+			transfer_state = 723
+			transfer_state = 284
+			transfer_state = 1079
+			transfer_state = 1080
+			transfer_state = 1081
+			set_cosmetic_tag = NZL_aotearoa
+			create_country_leader = {
+				name = "Korokī Mahuta"
+				picture = GFX_Portrait_Africa_Generic_2
+				expire = "1965.1.1"
+				ideology = socialism
+			}
+		}
+		set_autonomy = { target = NZL autonomy_state = autonomy_dominion }
+	}
+}

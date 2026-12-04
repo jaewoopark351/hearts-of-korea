@@ -1,0 +1,20 @@
+
+
+		allow_branch = {
+			has_country_flag = JAP_tojo_or_yamamoto_resigned_flag
+			IF = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {						
+					has_completed_focus = JAP_revere_the_emperor_destroy_the_traitors
+					has_completed_focus = JAP_okadas_military_purge_speech
+					#20260909_kpopmodder: 독립 allow_branch인 고이소 내각 계통도 HoK 선택 뒤 숨깁니다.
+					has_completed_focus = HOK_JAP_strengthen_civilian_government
+					has_country_flag = HOK_JAP_democratic_branch_selected
+				}
+			}
+		}

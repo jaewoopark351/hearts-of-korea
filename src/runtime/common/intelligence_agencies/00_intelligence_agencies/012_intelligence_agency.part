@@ -1,0 +1,16 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_bel
+	names = { "ADIV" "SGRS" }
+	
+	default = { 
+		tag = BEL 
+		NOT = { has_dlc = "Gotterdammerung" }
+	}
+	available = { 
+		original_tag = BEL 
+		NOT = { has_dlc = "Gotterdammerung" } 
+	}
+}

@@ -1,0 +1,19 @@
+
+		# Check bottom for PRC with NCNS
+		"PRC"={
+			minor = yes
+			history = "PRC_GATHERING_STORM_DESC"
+			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			ideology = communism
+			version = base_game
+			ideas = {
+				PRC_the_long_march_1
+				PRC_low_popular_support_3
+				PRC_power_struggles
+			}
+			focuses = {
+				PRC_infiltration
+				PRC_maoism
+				PRC_anti_japanese_expedition
+			}
+		}

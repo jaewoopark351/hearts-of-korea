@@ -1,0 +1,10 @@
+
+	#20260909_kpopmodder: HoK 민주 진입점과 바닐라 정치 시작점들을 양방향 상호배타로 고정합니다.
+	mutually_exclusive = {
+		focus = JAP_the_unthinkable_option
+		focus = JAP_strengthen_civilian_government
+		focus = JAP_support_the_kodoha_faction
+		focus = JAP_okadas_military_purge_speech
+		focus = JAP_revere_the_emperor_destroy_the_traitors
+		focus = JAP_sea_purge_the_kodoha_faction
+	}

@@ -1,0 +1,23 @@
+
+
+		allow_branch = {
+			NOT = {
+				has_dlc = "No Compromise, No Surrender"
+			}
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = {
+					has_completed_focus = JAP_sea_purge_the_kodoha_faction
+					has_completed_focus = JAP_support_the_kodoha_faction
+					has_completed_focus = JAP_strengthen_civilian_government
+					has_completed_focus = HOK_JAP_strengthen_civilian_government
+					#20260909_kpopmodder: HoK 완료 reward의 timing-safe 선택 flag도 정치 분기 숨김에 반영합니다.
+					has_country_flag = HOK_JAP_democratic_branch_selected
+				}
+			}
+		}

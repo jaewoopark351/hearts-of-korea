@@ -1,0 +1,18 @@
+#20261203_kpopmodder: Separate event kor events 14 option 6 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_14_option_6_apply_1 = {
+	KOR = {
+		transfer_state = 716
+		transfer_state = 328
+		transfer_state = 717
+		transfer_state = 714
+		transfer_state = 761
+		transfer_state = 715
+		transfer_state = 610
+	}
+	add_war_support = 0.1
+	add_stability = 0.05
+	add_popularity = {
+		ideology = fascism
+		popularity = 0.5
+	}
+}

@@ -1,0 +1,20 @@
+
+
+#Civilwar_Fasci
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.3
+	title = kor_events.3.t
+	desc = kor_events.3.d
+	picture = GFX_report_event_ger_civil_war
+
+	is_triggered_only = yes
+	
+	#civil war starts
+	option = {
+		name = kor_events.3.a
+		hidden_effect = {
+			HOK_KOR_refactor_event_kor_events_3_option_6_hidden_1 = yes
+		}
+	}
+}

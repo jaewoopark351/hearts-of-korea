@@ -1,0 +1,19 @@
+
+
+
+ORO = {
+   	male = {
+   		names = {
+			Gadisa Gudina Ifa Lelisa Lencho Moti Abdi Gammachuu Rabbirraa Tolasaa Warrihoo Wayyeessaa Fayyisaa Boonaa Galanaa Soreesa Hassen Kumaa Juneidi Abbaa Duulaa Alamaayyoo Mutaar Lammaa Shimallis
+       }
+   	}
+   female = {
+       	names = {
+       		Bontu Gadise Lelise Meti
+        }
+   }
+   surnames = {
+      Ali Dammaqsaa Sad Gammadaa Atoomsaa Madiir Magarsaa Abdiisaa
+   }
+   callsigns = { "Oromo" "Gadaa" "Addis Abeba" "Bale" }
+}

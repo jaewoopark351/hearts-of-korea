@@ -1,0 +1,293 @@
+###DEBUG STUFF
+
+debug_decisions = {
+JAP_Danne_debugging = {
+		priority = 999
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			original_tag = JAP
+		}
+		complete_effect = {
+			remove_ideas = JAP_militarism
+			remove_ideas = MTG_naval_treaty_adherent
+		}
+	}
+	JAP_Danne_imperial_influence_debugging = {
+		priority = 999
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_small_naval_gain_and_small_army_loss = yes
+		}
+	}
+	#ARMY
+	JAP_Danne_small_army_faction_increase_debugging = {
+		priority = 999
+		icon = generic_military
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_small_army_faction_gain = yes
+		}
+	}
+	JAP_Danne_big_army_faction_increase_debugging = {
+		priority = 999
+		icon = generic_military
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_big_army_faction_gain = yes
+		}
+	}
+
+	JAP_Danne_small_army_faction_decrease_debugging = {
+		priority = 999
+		icon = generic_military
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_small_army_faction_loss = yes
+		}
+	}
+	JAP_Danne_big_army_faction_decrease_debugging = {
+		priority = 999
+		icon = generic_military
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_big_army_faction_loss = yes
+		}
+	}
+
+	#NAVY
+	JAP_Danne_small_navy_faction_increase_debugging = {
+		priority = 999
+		icon = generic_naval
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_small_naval_faction_gain = yes
+		}
+	}
+	JAP_Danne_big_navy_faction_increase_debugging = {
+		priority = 999
+		icon = generic_naval
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_big_naval_faction_gain = yes
+		}
+	}
+	JAP_Danne_small_navy_faction_decrease_debugging = {
+		priority = 999
+		icon = generic_naval
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_small_naval_faction_loss = yes
+		}
+	}
+	JAP_Danne_big_navy_faction_decrease_debugging = {
+		priority = 999
+		icon = generic_naval
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_big_naval_faction_loss = yes
+		}
+	}
+	#ZAIBATSU
+	JAP_Danne_small_zaibatsu_faction_increase_debugging = {
+		priority = 999
+		icon = generic_factory
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_small_zaibatsu_faction_gain = yes
+		}
+	}
+	JAP_Danne_big_zaibatsu_faction_increase_debugging = {
+		priority = 999
+		icon = generic_factory
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_big_zaibatsu_faction_gain = yes
+		}
+	}
+	JAP_Danne_small_zaibatsu_faction_decrease_debugging = {
+		priority = 999
+		icon = generic_factory
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_small_zaibatsu_faction_loss = yes
+		}
+	}
+	JAP_Danne_big_zaibatsu_faction_decrease_debugging = {
+		priority = 999
+		icon = generic_factory
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_big_zaibatsu_faction_loss = yes
+		}
+	}
+	#GOVERNMENT
+	JAP_Danne_small_government_faction_increase_debugging = {
+		priority = 999
+		icon = generic_political_address
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_small_government_faction_gain = yes
+		}
+	}
+	JAP_Danne_big_government_faction_increase_debugging = {
+		priority = 999
+		icon = generic_political_address
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_big_government_faction_gain = yes
+		}
+	}
+	JAP_Danne_small_government_faction_decrease_debugging = {
+		priority = 999
+		icon = generic_political_address
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_small_government_faction_loss = yes
+		}
+	}
+	JAP_Danne_big_government_faction_decrease_debugging = {
+		priority = 999
+		icon = generic_political_address
+		allowed = {
+			always = yes
+		}
+
+		visible = {
+			is_debug = yes
+			has_dynamic_modifier = { modifier = JAP_imperial_influence_dm }
+		}
+		complete_effect = {
+			JAP_big_government_faction_loss = yes
+		}
+	}
+	JAP_put_hirohito_in_house_arrest_debugging = {
+		priority = 999
+		icon = generic_political_address
+		allowed = {
+			original_tag = JAP
+		}
+
+		visible = {
+			is_debug = yes
+		}
+		complete_effect = {
+			set_country_flag = JAP_emperor_hirohito_under_house_arrest_flag
+		}
+	}
+}

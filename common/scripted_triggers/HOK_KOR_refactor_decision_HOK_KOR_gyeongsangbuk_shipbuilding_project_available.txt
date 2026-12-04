@@ -1,0 +1,10 @@
+#20261203_kpopmodder: Separate decision HOK KOR gyeongsangbuk shipbuilding project available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_gyeongsangbuk_shipbuilding_project_available = {
+	has_capitulated = no
+	1030 = {
+		is_owned_by = ROOT
+		is_fully_controlled_by = ROOT
+		is_coastal = yes
+		free_building_slots = { building = dockyard size > 0 include_locked = yes }
+	}
+}

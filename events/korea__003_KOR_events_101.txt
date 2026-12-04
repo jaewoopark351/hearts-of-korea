@@ -1,0 +1,19 @@
+
+
+# Japan says no
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = KOR_events.101
+	title = KOR_events.101.t
+	desc = KOR_events.101.d
+	picture = GFX_report_event_gre_city_siege
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = KOR_events.101.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}

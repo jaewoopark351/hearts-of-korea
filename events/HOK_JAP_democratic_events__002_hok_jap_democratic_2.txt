@@ -1,0 +1,18 @@
+
+
+# Arrest of Fuse Tatsuji.
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = hok_jap_democratic.2
+	title = hok_jap_democratic.2.t
+	desc = hok_jap_democratic.2.d
+	picture = GFX_report_event_jap_fuse_tatsuji
+	is_triggered_only = yes
+
+	option = {
+		name = hok_jap_democratic.2.a
+		ai_chance = { base = 10 }
+		HOK_refactor_event_hok_jap_democratic_2_option_6_apply_1 = yes
+
+	}
+}

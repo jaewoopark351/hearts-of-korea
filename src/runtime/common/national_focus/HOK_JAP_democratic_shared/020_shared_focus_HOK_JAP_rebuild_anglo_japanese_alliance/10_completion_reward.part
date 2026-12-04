@@ -1,0 +1,26 @@
+
+	completion_reward = {
+		if = {
+			limit = {
+				ENG = {
+					is_faction_leader = yes
+				}
+			}
+			ENG = { country_event = generic.2 }
+		}
+		else_if = {
+			limit = {
+				ENG = {
+					is_in_faction = yes
+					is_faction_leader = no
+				}
+			}
+			random_country = {
+				limit = {
+					is_in_faction_with = ENG
+					is_faction_leader = yes
+				}
+				country_event = generic.2
+			}
+		}
+	}

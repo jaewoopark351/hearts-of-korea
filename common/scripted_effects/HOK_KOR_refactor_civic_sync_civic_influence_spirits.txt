@@ -1,0 +1,23 @@
+#20261203_kpopmodder: Separate civic sync civic influence spirits without changing caller scope or effect order.
+HOK_KOR_refactor_civic_sync_civic_influence_spirits = {
+	if = {
+		limit = { check_variable = { var = HOK_KOR_civic_influence value = 75 compare = greater_than_or_equals } }
+		remove_ideas = HOK_KOR_civic_established
+		remove_ideas = HOK_KOR_civic_interfering
+		if = { limit = { NOT = { has_idea = HOK_KOR_civic_dominant } } add_ideas = HOK_KOR_civic_dominant }
+	} else_if = {
+		limit = { check_variable = { var = HOK_KOR_civic_influence value = 50 compare = greater_than_or_equals } }
+		remove_ideas = HOK_KOR_civic_established
+		remove_ideas = HOK_KOR_civic_dominant
+		if = { limit = { NOT = { has_idea = HOK_KOR_civic_interfering } } add_ideas = HOK_KOR_civic_interfering }
+	} else_if = {
+		limit = { check_variable = { var = HOK_KOR_civic_influence value = 25 compare = greater_than_or_equals } }
+		remove_ideas = HOK_KOR_civic_interfering
+		remove_ideas = HOK_KOR_civic_dominant
+		if = { limit = { NOT = { has_idea = HOK_KOR_civic_established } } add_ideas = HOK_KOR_civic_established }
+	} else = {
+		remove_ideas = HOK_KOR_civic_established
+		remove_ideas = HOK_KOR_civic_interfering
+		remove_ideas = HOK_KOR_civic_dominant
+	}
+}

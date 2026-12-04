@@ -1,0 +1,6 @@
+
+
+SIA_great_thai_empire = { #Mandate 1, Phibun, historical
+	color = rgb { 252 253 254 } 
+	color_ui = rgb { 252 253 254 }
+}

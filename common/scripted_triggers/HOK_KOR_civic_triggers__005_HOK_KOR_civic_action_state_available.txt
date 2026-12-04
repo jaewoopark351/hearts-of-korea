@@ -1,0 +1,12 @@
+
+
+#20261011_kpopmodder: Share country-scope policy, action and crisis gates between effects and decisions.
+#20261203_kpopmodder: Keep this stable helper contract in its own responsibility file.
+HOK_KOR_civic_action_state_available = {
+	tag = KOR
+	has_country_flag = HOK_KOR_civic_system_initialized
+	has_country_flag = HOK_KOR_civic_panel_unlocked
+	has_capitulated = no
+	has_civil_war = no
+	NOT = { has_country_flag = HOK_KOR_civic_action_cooldown }
+}

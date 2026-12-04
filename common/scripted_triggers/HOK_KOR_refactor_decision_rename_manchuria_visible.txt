@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate decision rename manchuria visible without changing caller scope or effect order.
+HOK_KOR_refactor_decision_rename_manchuria_visible = {
+	has_global_flag = kor_triumph_for_the_manchuria_flag
+	NOT =  { has_global_flag = kor_rename_manchuria_flag }
+}

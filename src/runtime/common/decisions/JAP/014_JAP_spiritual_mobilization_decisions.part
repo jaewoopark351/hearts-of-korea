@@ -1,0 +1,517 @@
+
+
+
+
+# Spiritual Mobilization
+JAP_spiritual_mobilization_decisions = { 
+
+	# Luxury is the Enemy!
+	JAP_luxury_is_the_enemy_decision  = {
+
+		priority = 10
+
+		icon = GFX_decision_generic_consumer_goods
+
+		ai_will_do = {
+			base = 30
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			OR = {
+				has_completed_focus = JAP_sea_national_spiritual_mobliization_movement
+				has_completed_focus = JAP_the_yamato_spirit
+			}
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	
+		available = {
+			has_war = yes
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 75
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			IF = {
+				limit = {
+					has_completed_focus = JAP_sea_purge_the_kodoha_faction
+				}
+				JAP_add_or_modify_showa_statism = yes
+
+				add_to_variable = { JAP_showa_statism_consumer_goods_factor = -0.05 tooltip = consumer_goods_factor_tt }
+			}
+			ELSE = {
+				JAP_add_or_modify_imperial_way = yes
+
+				add_to_variable = { JAP_the_imperial_way_consumer_goods_factor = -0.05 tooltip = consumer_goods_factor_tt }
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Form a Labor Patriot Corps
+	JAP_form_a_labor_patriot_corps_decision  = {
+
+		priority = 9
+
+		icon = GFX_decision_generic_merge_plant_materiel
+
+		ai_will_do = {
+			base = 20
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			OR = {
+				has_completed_focus = JAP_sea_national_spiritual_mobliization_movement
+				has_completed_focus = JAP_the_yamato_spirit
+			}
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	
+		available = {
+			has_war = yes
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 100
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			JAP_add_or_modify_early_industrialization = yes
+
+			add_to_variable = { JAP_industry_production_speed_buildings_factor = 0.05 tooltip = production_speed_buildings_factor_tt }
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Produce Bullet Stamps
+	JAP_produce_bullet_stamps_decision  = {
+
+		priority = 8
+
+		icon = GFX_decision_generic_industry
+
+		ai_will_do = {
+			base = 20
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			OR = {
+				has_completed_focus = JAP_sea_national_spiritual_mobliization_movement
+				has_completed_focus = JAP_the_yamato_spirit
+			}
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	
+		available = {
+			has_war = yes
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 75
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			random_core_state = {
+				limit = {
+					is_owned_and_controlled_by = ROOT
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}	
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}	
+			}	
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Distribute Rations
+	JAP_distribute_rations_decision  = {
+
+		priority = 7
+
+		icon = GFX_decision_SWI_support_humanitarian_efforts
+
+		ai_will_do = {
+			base = 25
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_formalize_the_tonarigumi
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	
+		available = {
+			has_war = yes
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			add_timed_idea = {
+				idea = JAP_distributing_rations
+				days = 180
+			}	
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Develop Sufu Materials
+	JAP_develop_sufu_materials_decision  = {
+
+		priority = 6
+
+		icon = GFX_decision_generic_confiscation
+
+		ai_will_do = {
+			base = 5
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_the_metal_collection_order
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	
+		available = {
+			has_war = yes
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			add_timed_idea = {
+				idea = JAP_sufu_materials
+				days = 360
+			}	
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Collect Civilian Donations
+	JAP_collect_civilian_donations_decision  = {
+
+		priority = 5
+
+		icon = GFX_decision_hol_attract_foreign_investors
+
+		ai_will_do = {
+			base = 30
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_form_the_dai_nippon_fujinkai
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	
+		available = {
+			has_war = yes
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 75
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			add_stability = -0.03
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_offsite_building = {
+				type = industrial_complex
+				level = 2
+			}	
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Raise Military Morale
+	JAP_raise_military_moreale_decision  = {
+
+		priority = 4
+
+		icon = GFX_decision_generic_political_rally
+
+		ai_will_do = {
+			base = 30
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_form_the_dai_nippon_fujinkai
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	
+		available = {
+			has_war = yes
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 75
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			add_war_support = 0.05
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			JAP_add_or_modify_imperial_army = yes
+
+			add_to_variable = { JAP_army_army_morale_factor = 0.05 tooltip = army_morale_factor_tt }	
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Women in MIlitary Production
+	JAP_women_in_military_production_decision  = {
+
+		priority = 3
+
+		icon = GFX_decision_generic_merge_plant_tank
+
+		ai_will_do = {
+			base = 20
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_form_the_dai_nippon_fujinkai
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	
+		available = {
+			has_war = yes
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			JAP_add_or_modify_showa_statism = yes
+
+			add_to_variable = { JAP_showa_statism_industrial_capacity_dockyard = 0.03 tooltip = industrial_capacity_dockyard_tt }
+			add_to_variable = { JAP_showa_statism_industrial_capacity_factory = 0.03 tooltip = industrial_capacity_factory_tt }
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+
+}

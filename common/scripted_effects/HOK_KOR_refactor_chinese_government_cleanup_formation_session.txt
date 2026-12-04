@@ -1,0 +1,18 @@
+#20261203_kpopmodder: Separate chinese government cleanup formation session without changing caller scope or effect order.
+HOK_KOR_refactor_chinese_government_cleanup_formation_session = {
+	every_state = {
+		limit = { HOK_KOR_chinese_government_is_mainland = yes }
+		clr_state_flag = HOK_KOR_chinese_government_candidate
+		clr_state_flag = HOK_KOR_chinese_government_selected
+	}
+	every_possible_country = {
+		limit = { has_country_flag = HOK_KOR_chinese_government_snapshot }
+		clr_country_flag = HOK_KOR_chinese_government_snapshot
+		clr_country_flag = HOK_KOR_chinese_government_participant
+		clear_variable = HOK_KOR_chinese_government_land_budget
+		clear_variable = HOK_KOR_chinese_government_share
+	}
+	clear_variable = HOK_KOR_chinese_government_progress
+	clear_variable = HOK_KOR_chinese_government_passes
+	clear_global_event_target = HOK_KOR_chinese_democratic_government
+}

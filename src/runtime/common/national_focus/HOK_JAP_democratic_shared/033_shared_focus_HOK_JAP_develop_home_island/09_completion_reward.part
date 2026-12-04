@@ -1,0 +1,13 @@
+
+	completion_reward = {
+		add_tech_bonus = {
+			name = industrial_bonus
+			bonus = 1.0
+			uses = 2
+			category = industry
+		}
+
+		#20261203_kpopmodder: Separate ordered construction grants from research and spirit rewards.
+		HOK_JAP_focus_construct_home_island_infrastructure = yes
+
+	}

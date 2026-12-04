@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate decision KOR develop chungcheong available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_develop_chungcheong_available = {
+	has_tech = construction3
+	num_of_civilian_factories_available_for_projects > 5
+	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+	AND = { controls_state = 1031 controls_state = 1087 }
+}

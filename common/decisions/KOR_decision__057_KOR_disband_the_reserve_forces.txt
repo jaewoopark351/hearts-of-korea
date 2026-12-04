@@ -1,0 +1,25 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+KOR_decision_rokrf_category = {
+
+
+	KOR_disband_the_reserve_forces = {
+		icon = GFX_decision_eng_blackshirt_march
+		priority = 100
+		allowed = { original_tag = KOR }
+		available = {
+			HOK_KOR_refactor_decision_KOR_disband_the_reserve_forces_available = yes
+		}
+		visible = { has_completed_focus = KOR_call_up_the_rokrf }
+		cost = 5
+		complete_effect = {
+			custom_effect_tooltip = KOR_disband_the_reserve_forces_tt
+
+			hidden_effect = {
+				HOK_KOR_refactor_decision_KOR_disband_the_reserve_forces_complete_effect_hidden_2 = yes
+			}
+		}
+		ai_will_do = {
+			base = 0 # NEVER do this!
+		}
+	}
+}

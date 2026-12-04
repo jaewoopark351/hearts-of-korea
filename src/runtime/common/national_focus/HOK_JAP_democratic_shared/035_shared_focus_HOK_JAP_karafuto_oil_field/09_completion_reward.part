@@ -1,0 +1,9 @@
+
+	completion_reward = {
+		537 = {
+			add_resource = {
+				type = oil
+				amount = 20
+			}
+		}
+	}

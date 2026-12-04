@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate event hok jap democratic 13 option 6 apply 1 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_13_option_6_apply_1 = {
+	add_ideas = HOK_KOR_rok_jpn_free_trade_agreement
+	if = {
+		limit = { country_exists = JAP }
+		JAP = { country_event = { id = hok_jap_democratic.14 days = 1 } }
+	}
+}

@@ -1,0 +1,12 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_spa
+	names = { "SIPM" }
+	
+	available = { always = yes }
+	
+	default = { tag = SPA }
+	available = { original_tag = SPA }
+}

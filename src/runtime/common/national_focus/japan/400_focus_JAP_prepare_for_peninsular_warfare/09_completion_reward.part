@@ -1,0 +1,152 @@
+
+
+		completion_reward = {
+
+			IF = {
+				limit = {
+					has_subject = KOR
+				}
+				KOR = {				
+					add_war_support = 0.15
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			IF = {
+				limit = {
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					AND = {
+						527 = {
+							state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
+						}
+						1089 = {
+							state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
+						}
+					}
+				}
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				1089 = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						province = {
+							id = 11835
+							id = 9918
+							id = 9795
+							id = 11828
+							id = 6963
+						}
+						instant_build = yes
+					}
+				}
+				#20261108_kpopmodder: Keep Pyongyang's three levels and move only Haeju's existing three-level reward to its eligible current parent.
+				527 = {
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = { id = 4052 }
+						instant_build = yes
+					}
+				}
+				IF = {
+					limit = {
+						1083 = { state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes }
+					}
+					1083 = {
+						add_building_construction = {
+							type = bunker
+							level = 3
+							province = { id = 1003 }
+							instant_build = yes
+						}
+					}
+				}
+				IF = {
+					limit = {
+						527 = {
+							free_building_slots = {
+								building = arms_factory
+								size > 0
+								include_locked = yes
+							}	
+						}
+					}
+					#20261107_kpopmodder: Keep the single regional industrial reward in the original-ID successor.
+					527 = {
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}	
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+			IF = {
+				limit = {
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					AND = {
+						1028 = {
+							state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
+						}
+						1090 = {
+							state_is_fully_controlled_by_ROOT_subject_or_faction_member = yes
+						}
+					}
+				}
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				1028 = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						province = {
+							id = 906
+							id = 9899
+						}
+						instant_build = yes
+					}
+				}
+				1090 = {
+					add_building_construction = {
+						type = bunker
+						level = 2
+						province = {
+							id = 3803
+							id = 3860
+							id = 898
+							id = 6944
+						}
+						instant_build = yes
+					}
+				}
+				1028 = {
+					add_building_construction = {
+						type = bunker
+						level = 3
+						province = 6928
+						instant_build = yes
+					}
+				}
+				IF = {
+					limit = {
+						1028 = {
+							free_building_slots = {
+								building = arms_factory
+								size > 0
+								include_locked = yes
+							}	
+						}
+					}
+					#20261107_kpopmodder: Keep the single regional industrial reward in the original-ID successor.
+					1028 = {
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}	
+					}
+				}
+			}
+		}

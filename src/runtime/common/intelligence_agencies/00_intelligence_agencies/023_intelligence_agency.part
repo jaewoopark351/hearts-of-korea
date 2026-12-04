@@ -1,0 +1,12 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_yug
+	names = { "OZNA" }
+	
+	available = { always = yes }
+	
+	default = { tag = YUG }
+	available = { original_tag = YUG }
+}

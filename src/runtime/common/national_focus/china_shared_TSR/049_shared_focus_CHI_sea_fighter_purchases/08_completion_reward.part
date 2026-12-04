@@ -1,0 +1,11 @@
+
+
+	completion_reward = {
+		custom_effect_tooltip = CHI_purchase_fighters_tt
+		#20261203_kpopmodder: Separate procurement subsidy policy from hidden equipment delivery.
+		HOK_CHI_focus_grant_fighter_subsidy = yes
+		hidden_effect = {
+			#20261203_kpopmodder: Keep equipment and formation delivery inside the existing hidden-effect boundary.
+			HOK_CHI_focus_deliver_fighter_equipment = yes
+		}
+	}

@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision HOK KOR recover air procurement available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_recover_air_procurement_available = {
+	NOT = { has_country_flag = HOK_KOR_air_recovery_active } 
+}

@@ -1,0 +1,6 @@
+
+
+JAP_pacific_union = {
+	color = rgb { 230 184 0 } 
+	color_ui = rgb { 230 184 0 }
+}

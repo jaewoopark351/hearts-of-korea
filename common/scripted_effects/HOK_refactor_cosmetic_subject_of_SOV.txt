@@ -1,0 +1,13 @@
+#20261203_kpopmodder: Separate cosmetic subject of SOV without changing caller scope or effect order.
+HOK_refactor_cosmetic_subject_of_SOV = {
+	if = {
+		limit = { 
+			AND = { 
+				TAG = KOR
+				is_subject_of = SOV
+				SOV = { has_government = communism }
+			}
+		}
+		set_cosmetic_tag = KOR_SOV_communism
+	}
+}

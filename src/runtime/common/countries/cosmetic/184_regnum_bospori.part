@@ -1,0 +1,6 @@
+
+
+regnum_bospori = {
+ color = rgb { 179 0 179 }
+ color_ui = rgb { 102 0 102 }
+}

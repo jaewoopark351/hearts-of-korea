@@ -176,7 +176,7 @@ flowchart TB
     Vanilla -.->|원본 인물의 별도 경로| Original
 ```
 
-이 구현의 세 파일은 [캐릭터 정의](../../common/characters/HOK_KCH_characters.txt), [KCH 국가 이력](../../history/countries/KCH%20-%20Korean%20China.txt), [형성 효과](../../common/scripted_effects/HOK_KOR_chinese_government_effects.txt)다. 캐릭터 scope에서 `PREV`는 조회된 소속국, `PREV.PREV`는 실제 생성국을 가리키는 이 코드의 중첩이다. 이를 모든 iterator의 보편 규칙으로 확대하지 않는다. runtime에서 다시 모집하는 대신 새 게임 이력의 모집과 출범 시 이동·승격을 분리한다.
+핵심 정의와 진입부는 [캐릭터 정의](../../common/characters/HOK_KCH_characters.txt), [KCH 국가 이력](../../history/countries/KCH%20-%20Korean%20China.txt), [형성 조정 효과](../../common/scripted_effects/HOK_KOR_chinese_government_effects__003_HOK_KOR_form_chinese_democratic_government.txt)다. 2026-12-03 책임 분리 후 출범 시 인물 이동·승격은 [지도자 초기화 효과](../../common/scripted_effects/HOK_KOR_refactor_chinese_government_initialize_leadership.txt)에 있다. 캐릭터 scope에서 `PREV`는 조회된 소속국, `PREV.PREV`는 실제 생성국을 가리키는 이 코드의 중첩이다. 이를 모든 iterator의 보편 규칙으로 확대하지 않는다. runtime에서 다시 모집하는 대신 새 게임 이력의 모집과 출범 시 이동·승격을 분리한다. 편집 전에는 [편집 원본 안내](../HOK_RUNTIME_SOURCE_LAYOUT.md)를 읽는다.
 
 `socialism`은 설치본의 민주주의 하위 이념이다. 전용 인물은 원본 이름 키·대형 초상화와 예전 지도자 만료일을 재사용하고 명시적 특성·고문·군사 역할을 복제하지 않는다. 설치 원본의 이름·GFX·역할 경로와 외부 번역 검토 근거는 [웡원하오 incident](../incidents/2026-11-19-shandong-weng-wenhao.md)에 유지한다. 이 문서화에서 본체·번역·이미지를 수정하거나 이름/GFX 등록을 다시 실행하지 않았다.
 

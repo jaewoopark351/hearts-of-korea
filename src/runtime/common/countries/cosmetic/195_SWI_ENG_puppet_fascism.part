@@ -1,0 +1,6 @@
+
+
+SWI_ENG_puppet_fascism = {
+	color = rgb { 60 60 100 }
+	color_ui = rgb { 255 255 255 }
+}

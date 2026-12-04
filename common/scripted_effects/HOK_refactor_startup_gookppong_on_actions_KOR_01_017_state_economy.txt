@@ -1,0 +1,11 @@
+#20261203_kpopmodder: Separate startup gookppong on actions KOR 01 017 state economy without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_on_actions_KOR_01_017_state_economy = {
+	716 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	745 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	328 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	717 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	714 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	761 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	715 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	610 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+}

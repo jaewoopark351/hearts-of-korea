@@ -1,0 +1,19 @@
+
+
+SIA = {
+	male = {
+		names = {
+			"Bunmi" "Ma" "Thong" "Ming" "Prem" "Phon" "Khiao" "Charoen" "Bunchu" "Pricha" "Prasoet" "Wichai" "Udom" "Sombat" "Bunma" "Sa-nguan" "Somchai" "Sa-waeng" "Kasem" "Thongdi"
+		  }
+	}
+	female = {
+		names = {  
+			"Riam" "Bua" "Khwan" "Sa-mon" "Noi" "Duang" "Duean" "Sam-ang" "Kanya" "Wani" "Sopha" "Nari" "Mayuri" "Phisamai" "Lamduan" "Ari" "Amphon" "Prani" "Chanwat" "Chujai"
+		}
+	}
+	surnames = {
+		 "Bunnag" "Thepha" "Pinthong" "Khwan-yuen" "Phraiwan" "Seniwong" "Saetang" "Jaiman" "Chotiwut" "Thong-u-rai" "Sophawan" "Saengsiri" "Bunthong" "Seri" "Duangdi" "Yodyong" "Hongthong" "Bunma" "Kaewsai" "Bunkla"
+
+	 }
+	callsigns = { }
+}

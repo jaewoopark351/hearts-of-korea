@@ -1,0 +1,6 @@
+
+
+NOR_SOV_communism = {
+	color = rgb { 180 40 40 }
+	color_ui = rgb { 255 120 120 }
+}

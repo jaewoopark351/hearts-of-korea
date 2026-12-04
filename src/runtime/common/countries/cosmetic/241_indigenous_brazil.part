@@ -1,0 +1,6 @@
+
+
+indigenous_brazil = {
+	color = rgb { 0 77 0 }
+	color_ui = rgb { 0 26 0 }
+}

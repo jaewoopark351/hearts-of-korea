@@ -1,0 +1,17 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_prc
+	names = { "Intelligence Department Central Military Commission" }
+	
+	available = { always = yes }
+	
+	default = { 
+		tag = PRC 
+		NOT = {
+			has_completed_focus = PRC_leadership_of_mao
+		}
+	}
+	available = { original_tag = PRC }
+}

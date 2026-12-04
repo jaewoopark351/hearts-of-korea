@@ -1,0 +1,7 @@
+
+
+# Hearts of Korea cosmetic tags with live callers
+KOR_Goguryeo = {
+	color = rgb { 63 0 153 }
+	color_ui = rgb { 63 0 153 }
+}

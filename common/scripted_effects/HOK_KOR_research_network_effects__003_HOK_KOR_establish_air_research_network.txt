@@ -1,0 +1,16 @@
+
+
+#20261031_kpopmodder: Connect the existing air research focus to a facility and one independent scientist level.
+#20261203_kpopmodder: Keep this stable helper contract in its own responsibility file.
+HOK_KOR_establish_air_research_network = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HOK_KOR_air_research_network_tt
+		hidden_effect = {
+			HOK_KOR_refactor_research_air_facility = yes
+
+			HOK_KOR_refactor_research_air_scientist_training = yes
+
+		}
+	}
+}

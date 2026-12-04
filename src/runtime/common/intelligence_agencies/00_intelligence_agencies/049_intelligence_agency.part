@@ -1,0 +1,10 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_ARG_intelligence
+	names = { "S.I." }
+	
+	default = { tag = ARG }
+	available = { original_tag = ARG }
+}

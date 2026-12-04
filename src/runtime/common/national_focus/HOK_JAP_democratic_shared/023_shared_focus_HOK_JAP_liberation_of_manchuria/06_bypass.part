@@ -1,0 +1,5 @@
+
+
+	bypass = {
+		MAN = { exists = no }
+	}

@@ -1,0 +1,6 @@
+ # was large_city
+
+	resources = {
+		chromium = 32 # was: 88, then 52
+		coal = 15 # initial distribution
+	}

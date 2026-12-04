@@ -1,0 +1,23 @@
+
+		BEL = {
+			minor = yes
+			history = BEL_GATHERING_STORM_DESC
+			ideology = democratic
+			available = { 
+				NOT = {
+					has_dlc = "No Compromise, No Surrender"
+				}
+			} 
+			required_dlc = { "Gotterdammerung" }
+			version = gotterdammerung
+			ideas = {
+				BEL_chasseurs_ardennais_ns
+				BEL_scars_of_ww1_ns_fake
+				BEL_corruption_ns_fake
+			}
+			focuses = {
+				BEL_v_for_victory
+				BEL_belgica
+				BEL_legacy_of_the_great_war
+			}
+		}

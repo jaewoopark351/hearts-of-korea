@@ -1,0 +1,9 @@
+#20261203_kpopmodder: Separate event HOK KOR CIVIC 13 immediate apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_HOK_KOR_CIVIC_13_immediate_apply_1 = {
+	clr_country_flag = HOK_KOR_rocket_recovery_active
+	remove_ideas = HOK_KOR_rocket_procurement_accident
+	remove_ideas = HOK_KOR_fast_rocket_procurement
+	add_to_variable = { HOK_KOR_procurement_corruption = -10 }
+	add_to_variable = { HOK_KOR_institutional_capture = -5 }
+	HOK_KOR_sync_civic_state = yes
+}

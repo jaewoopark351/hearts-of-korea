@@ -1,0 +1,10 @@
+
+
+	bypass = {
+		TIB = {
+			OR = {
+				exists = no
+				is_subject_of = ROOT
+			}
+		}
+	}

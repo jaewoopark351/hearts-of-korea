@@ -1,0 +1,43 @@
+#20261203_kpopmodder: Separate decision KOR establish protectorate states of japan complete effect apply 2 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_establish_protectorate_states_of_japan_complete_effect_apply_2 = {
+	282 = { add_core_of = KJP }
+	528 = { add_core_of = KJP }
+	529 = { add_core_of = KJP }
+	530 = { add_core_of = KJP }
+	531 = { add_core_of = KJP }
+	532 = { add_core_of = KJP }
+	533 = { add_core_of = KJP }
+	534 = { add_core_of = KJP }
+	535 = { add_core_of = KJP }
+	536 = { add_core_of = KJP }
+	1018 = { add_core_of = KJP }
+	1019 = { add_core_of = KJP }
+	1020 = { add_core_of = KJP }
+
+
+	KJP = {
+		transfer_state = 282
+		transfer_state = 528
+		transfer_state = 529
+		transfer_state = 530
+		transfer_state = 531
+		transfer_state = 532
+		transfer_state = 533
+		transfer_state = 534
+		transfer_state = 535
+		transfer_state = 536
+		transfer_state = 1018
+		transfer_state = 1019
+		transfer_state = 1020
+
+		set_cosmetic_tag = KJP_PSJ
+
+		create_country_leader = {
+			name = "Choi Deokshin"
+			picture = GFX_Portrait_Korea_Generic_land_7
+			expire = "1965.1.1"
+			ideology = fascism_ideology
+		}
+	}
+	set_autonomy = { target = KJP autonomy_state = autonomy_integrated_puppet }
+}

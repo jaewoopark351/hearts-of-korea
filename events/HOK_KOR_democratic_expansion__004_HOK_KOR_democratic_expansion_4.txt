@@ -1,0 +1,26 @@
+
+
+#20260921_kpopmodder: Require a current peaceful faction relationship again when accepting the optional licensing treaty.
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = HOK_KOR_democratic_expansion.4
+	title = HOK_KOR_democratic_expansion.4.t
+	desc = HOK_KOR_democratic_expansion.4.desc
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+	option = {
+		name = HOK_KOR_democratic_expansion.4.a
+		trigger = {
+			HOK_KOR_refactor_event_HOK_KOR_democratic_expansion_4_option_6_option_gate = yes
+		}
+		ai_chance = { base = 80 }
+		HOK_KOR_refactor_event_HOK_KOR_democratic_expansion_4_option_6_apply_1 = yes
+
+	}
+	option = {
+		name = HOK_KOR_democratic_expansion.4.b
+		ai_chance = { base = 20 }
+		HOK_KOR_refactor_event_HOK_KOR_democratic_expansion_4_option_7_apply_1 = yes
+
+	}
+}

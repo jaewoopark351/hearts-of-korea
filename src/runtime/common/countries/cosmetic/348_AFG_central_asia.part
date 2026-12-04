@@ -1,0 +1,6 @@
+
+
+AFG_central_asia = {
+	color = rgb { 41 82 163 }
+	color_ui = rgb { 25 51 102 }
+}

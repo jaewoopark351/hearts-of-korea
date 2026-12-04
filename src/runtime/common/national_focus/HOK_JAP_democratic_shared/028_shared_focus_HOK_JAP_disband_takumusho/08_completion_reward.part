@@ -1,0 +1,9 @@
+
+	completion_reward = {
+		524 = { add_compliance = 30 } #taiwan
+		647 = { add_compliance = 30 } #palau
+		684 = { add_compliance = 30 } #caroline islands
+		633 = { add_compliance = 30 } #marshal islands
+		646 = { add_compliance = 30 } #saipan
+		648 = { add_compliance = 30 } #minamitorishima
+	}

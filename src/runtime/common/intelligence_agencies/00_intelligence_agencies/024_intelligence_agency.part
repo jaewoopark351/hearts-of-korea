@@ -1,0 +1,12 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_spr
+	names = { "SIM" }
+	
+	available = { always = yes }
+	
+	default = { tag = SPR }
+	available = { original_tag = SPR }
+}

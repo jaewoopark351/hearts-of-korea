@@ -1,0 +1,15 @@
+#20261203_kpopmodder: Separate event kor events 71 option 9 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_71_option_9_apply_1 = {
+	add_country_leader_role = {
+		character = KOR_Woonhyung_Yeo
+		country_leader={
+			ideology=socialism 
+			traits={ KOR_awakened_social_democrat }
+			expire="1965.1.1.1"
+		}
+		promote_leader = yes
+	}
+
+	set_party_name = { ideology = democratic long_name = KOR_new_social_democratic_party_long name = KOR_new_social_democratic_party }
+	set_party_name = { ideology = neutrality long_name = KOR_far_rights_union_long name = KOR_far_rights_union }
+}

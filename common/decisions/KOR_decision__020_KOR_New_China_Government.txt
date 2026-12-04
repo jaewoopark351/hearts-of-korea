@@ -1,0 +1,26 @@
+
+
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+KOR_China_national_reconstruction_category = {
+
+
+	#20261108_kpopmodder: Restore the existing Chinese core region across its fifteen current successors without extending into removed Manchurian content.
+	KOR_New_China_Government = {
+		icon = generic_form_nation
+		allowed = { original_tag = KOR }
+		available = {
+			HOK_KOR_refactor_decision_KOR_New_China_Government_available = yes
+		}
+		cost = 0
+		visible = {
+			HOK_KOR_refactor_decision_KOR_New_China_Government_visible = yes
+		}
+		fire_only_once = yes
+		
+		complete_effect = {
+			hidden_effect = { HOK_KOR_refactor_decision_KOR_New_China_Government_complete_effect_hidden_1 = yes }
+			HOK_KOR_refactor_decision_KOR_New_China_Government_complete_effect_apply_2 = yes
+
+		}
+	}
+}

@@ -1,0 +1,291 @@
+
+
+
+# Setup 1939 Start Date
+1939.1.1 = {
+
+	set_country_flag = JAP_1939_start_date_initiated
+
+	IF = {
+		limit = {
+			has_dlc = "No Compromise, No Surrender"
+		}
+		add_country_leader_role = {
+			character = JAP_machida_chuuji
+			promote_leader = yes
+			country_leader = {
+				ideology = liberalism
+				expire = "1989.1.1.1"
+				traits = { HUN_popular_liberal } 
+			}
+		}	
+	}
+
+	set_party_name = {
+		ideology = democratic
+		long_name = JAP_minseito_party_long
+		name = JAP_minseito_party
+	}
+
+	# Setup Politics 
+	set_politics = {
+		ruling_party = neutrality
+		last_election = "1938.1.1"
+		election_frequency = 48
+		elections_allowed = yes
+	}
+	set_popularities = {
+		fascism = 45
+		neutrality = 45
+		democratic = 10
+		communism = 0
+	}
+
+	set_autonomy = {
+		target = MEN
+		autonomous_state = autonomy_wtt_imperial_protectorate
+	}
+
+	# Kodoha coup has historical outcomes
+	retire_character = JAP_takahashi_korekiyo
+	retire_character = JAP_jotaro_watanabe
+
+	add_political_power = 1198
+	add_command_power = 100
+	
+	add_breakthrough_progress = {
+		specialization = specialization_naval
+		value = 2.0
+	}
+
+	add_breakthrough_progress = {
+		specialization = specialization_air 
+		value = 1.0
+	}
+
+	add_breakthrough_progress = {
+		specialization = specialization_land 
+		value = 0.5
+	}
+
+	complete_special_project = {
+		project = sp:sp_naval_torpedo_cruiser
+		scientist = JAP_keiji_fukuda
+		state = 528
+	}
+
+	# Adding Ideas
+	add_ideas = {
+
+		# Adding Ministers
+
+		# Civilian Advisors
+		takuo_godo
+		JAP_chikuhei_nakajima
+		JAP_heisuke_yanagawa
+
+		# Military Advisors
+		minoru_genda
+		korechika_anami
+		hajime_sugiyama
+		soemu_toyoda
+		fushimi_hiroyasu
+		yasuji_okamura
+		hitoshi_imamura
+
+		# Companies
+		tetsudou_shou
+
+		# Laws
+		tot_economic_mobilisation
+		service_by_requirement
+		closed_economy
+	}
+
+	IF = {
+		limit = {
+			has_dlc = "Man the Guns"
+		}
+		remove_ideas = MTG_naval_treaty_adherent
+	}
+
+	complete_national_focus = JAP_sea_purge_the_kodoha_faction
+	complete_national_focus = JAP_ministry_of_commerce_and_industry
+	complete_national_focus = JAP_the_imperial_defense_plan
+	complete_national_focus = JAP_revisit_the_thirteen_demands
+	complete_national_focus = JAP_promulgate_the_military_ministers_system
+	unlock_national_focus = JAP_establish_mongol_military_government
+	complete_national_focus = JAP_expand_kawagoe_army_arsenal
+	complete_national_focus = JAP_increase_armament_spending
+	complete_national_focus = JAP_rely_on_supremacy_of_the_will
+	complete_national_focus = JAP_imperial_headquarters_liasion_conference
+	complete_national_focus = JAP_the_harakiri_debate
+	complete_national_focus = JAP_expand_hiratsuka_navy_arsenal
+	complete_national_focus = JAP_konoes_first_cabinet
+	complete_national_focus = JAP_reinforce_the_beijing_garrison
+	complete_national_focus = JAP_sea_national_spiritual_mobliization_movement
+	complete_national_focus = JAP_enact_the_national_conscription_law
+	complete_national_focus = JAP_ministry_of_colonial_affairs
+	complete_national_focus = JAP_establish_showa_aircraft_idnsutry
+	unlock_national_focus = JAP_reorganize_the_united_autonomous_government
+	complete_national_focus = JAP_form_the_central_economic_council
+	complete_national_focus = JAP_expand_the_showa_research_association
+	complete_national_focus = JAP_sea_state_general_mobilization_law
+	complete_national_focus = JAP_approach_mitsubishi
+	complete_national_focus = JAP_enact_religious_organizations_law
+	complete_national_focus = JAP_new_order_in_east_asia
+	complete_national_focus = JAP_form_cabinet_intelligence_bureau
+	complete_national_focus = JAP_mengjiang_united_autonomous_government
+	complete_national_focus = JAP_nanshin_ron
+	complete_national_focus = JAP_modern_bombers
+	complete_national_focus = JAP_expand_navy_technical_department
+	complete_national_focus = JAP_develop_new_fighters
+	complete_national_focus = JAP_prepare_the_southern_front
+	complete_national_focus = JAP_crackdown_on_foreign_agents
+	complete_national_focus = JAP_strategic_offensives
+
+	declare_war_on = {
+		target = CHI
+		type = puppet_wargoal_focus
+	}
+	
+	set_technology = {
+
+		#PLACEHOLDERS for vehicles
+	
+		### Doctrines ###
+
+		#air
+		#force_rotation = 1
+		#fighter_baiting = 1
+		#low_echelon_support = 1
+		#dispersed_fighting = 1
+
+		#electronics
+		electronic_mechanical_engineering = 1
+		radio = 1
+		mechanical_computing = 1
+		computing_machine = 1
+		basic_encryption = 1
+		basic_decryption = 1
+
+		#industry
+		basic_machine_tools = 1
+		improved_machine_tools = 1
+		advanced_machine_tools = 1
+		oil_processing = 1
+		fuel_refining2 = 1
+		construction1 = 1
+		construction2 = 1
+		construction3 = 1
+		concentrated_industry = 1
+		concentrated_industry2 = 1
+		concentrated_industry3 = 1
+	}
+
+set_grand_doctrine = grand_battleplan
+set_grand_doctrine = new_base_strike
+set_sub_doctrine = massed_carrier_fleet
+add_mastery = {
+    amount = 200
+    sub_doctrine = massed_carrier_fleet
+}
+set_grand_doctrine = new_operational_integrity
+
+set_sub_doctrine = defensive_postures
+add_mastery = {
+    amount = 200
+    sub_doctrine = defensive_postures
+}
+set_sub_doctrine = infiltration_tactics
+add_mastery = {
+    amount = 200
+    sub_doctrine = infiltration_tactics
+}
+set_sub_doctrine = field_engineering
+add_mastery = {
+    amount = 150
+    sub_doctrine = field_engineering
+}
+
+
+
+	complete_special_project = {
+		project = sp:sp_air_radar
+		scientist = JAP_yoji_ito
+		state = 532
+	}
+
+	IF = {
+		limit = {
+			has_dlc = "Man the Guns"
+		}
+		set_technology = {
+			improved_ship_hull_submarine = 1
+			basic_ship_hull_light = 1
+			improved_ship_hull_light = 1
+			improved_ship_hull_cruiser = 1
+			improved_ship_hull_carrier = 1
+			#ship_hull_super_heavy = 1
+		}
+
+		complete_special_project = {
+			project = sp:sp_naval_super_heavy_battleship
+			scientist = JAP_keiji_fukuda
+			state = 529
+		}
+		set_naval_oob = "JAP_1939_naval"
+
+	}
+	IF = {
+		limit = {
+			not = { has_dlc = "Man the Guns" }
+		}
+		set_technology = {
+			improved_submarine = 1
+			basic_destroyer = 1
+			improved_destroyer = 1
+			improved_heavy_cruiser = 1
+			improved_carrier = 1
+			#heavy_battleship = 1
+		}
+		complete_special_project = {
+			project = sp:sp_naval_super_heavy_battleship
+			scientist = JAP_keiji_fukuda
+			state = 529
+		}
+		set_naval_oob = "JAP_1939_naval_legacy"
+	}
+	IF = {
+		limit = {
+			has_dlc = "No Step Back"
+		}
+		set_technology = {
+			basic_medium_tank_chassis = 1
+		}
+		set_oob = "JAP_1939_nsb"
+		ELSE = {
+			set_technology = {
+				basic_medium_tank = 1
+			}
+			set_oob = "JAP_1939"
+		}
+	}
+	IF = {
+		limit = { has_dlc = "By Blood Alone" }
+			set_air_oob = "JAP_1939_air_bba"
+			set_technology = {
+				basic_medium_airframe = 1
+				range_improvements = 1
+			}
+		ELSE = {
+			set_air_oob = "JAP_1939_air_legacy"
+			set_technology = {
+				cv_fighter1 = 1
+				fighter1 = 1
+				tactical_bomber1 = 1
+			}
+		}
+	}
+
+}

@@ -1,0 +1,14 @@
+#20261203_kpopmodder: Separate decision HOK KOR cndp develop pyeongannam remove effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_cndp_develop_pyeongannam_remove_effect_apply_1 = {
+	if = {
+		limit = {
+			HOK_KOR_cndp_pyeongannam_territory_trigger = yes
+		}
+		527 = {
+			if = { limit = { HOK_KOR_cndp_below_large_city_trigger = yes } set_state_category = large_city }
+			add_resource = { type = coal amount = 1 }
+			add_victory_points = { province = 9790 value = 1 }
+			set_state_flag = HOK_KOR_cndp_developed_v1
+		}
+	}
+}

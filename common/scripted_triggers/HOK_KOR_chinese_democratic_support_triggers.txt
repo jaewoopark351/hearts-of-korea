@@ -1,4 +1,5 @@
 #20261119_kpopmodder: Share the sixteen existing formal Chinese targets without including dynamic civil-war clones or collaboration states.
+#20261203_kpopmodder: Keep this stable helper contract in its own responsibility file.
 HOK_KOR_is_chinese_democratic_support_target = {
 	exists = yes
 	#20261119_kpopmodder: Exclude dynamic clones even when a missing original tag resolves to one.

@@ -1,0 +1,19 @@
+ideas = {
+	country = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+
+	#20261011_kpopmodder: Add independent influence tiers, policy benefits and connected procurement consequences.
+		HOK_KOR_chaebol_dominant = {
+			picture = HOK_KOR_icon_mass_production_2
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			modifier = {
+				production_speed_arms_factory_factor = 0.1
+				industrial_capacity_factory = 0.08
+			}
+		}
+
+	}
+}

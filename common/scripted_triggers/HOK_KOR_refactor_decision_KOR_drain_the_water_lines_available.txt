@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate decision KOR drain the water lines available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_drain_the_water_lines_available = {
+	HOK_KOR_soyang_operation_conditions_trigger = yes
+	has_global_flag = HOK_KOR_soyang_managed_water
+	has_global_flag = HOK_KOR_soyang_flooding_active
+	NOT = { has_global_flag = HOK_KOR_soyang_draining }
+	NOT = { has_global_flag = HOK_KOR_soyang_opening }
+}

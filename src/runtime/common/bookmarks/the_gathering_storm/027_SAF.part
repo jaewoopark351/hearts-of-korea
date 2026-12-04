@@ -1,0 +1,16 @@
+
+		"SAF"={
+			minor = yes
+			history = "SAF_GATHERING_STORM_DESC"
+			version = base_game
+			ideology = democratic
+			ideas = {
+				SAF_ossewabrandwag
+				SAF_history_of_segregation
+			}
+			focuses = {
+				SAF_secure_interests_in_africa
+				SAF_support_the_german_coup
+				SAF_anti_colonialist_crusade
+			}
+		}

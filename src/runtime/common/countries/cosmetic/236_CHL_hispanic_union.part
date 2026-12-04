@@ -1,0 +1,6 @@
+
+
+CHL_hispanic_union = {
+	color = rgb { 128 0 128 }
+	color_ui = rgb { 77 0 77 }
+}

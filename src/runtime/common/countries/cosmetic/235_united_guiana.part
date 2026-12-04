@@ -1,0 +1,6 @@
+
+
+united_guiana = {
+	color = rgb { 153 204 0 }
+	color_ui = rgb { 96 128 0 }
+}

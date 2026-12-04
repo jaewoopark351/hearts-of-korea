@@ -1,0 +1,46 @@
+#20261203_kpopmodder: Separate event hok jap democratic 5 option 6 hidden 7 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_5_option_6_hidden_7 = {
+	news_event = { id = newsj.1 hours = 6 }
+	add_popularity = { ideology = democratic popularity = 0.1 }
+	add_stability = 0.5
+
+	division_template = {
+		name = "Nihon Kokumin Kaihogun"
+		priority = 1
+		division_names_group = JAP_INF_01
+		regiments = {
+			militia = { x = 0 y = 0 }
+			militia = { x = 0 y = 1 }
+			militia = { x = 0 y = 2 }
+			militia = { x = 1 y = 0 }
+			militia = { x = 1 y = 1 }
+			militia = { x = 1 y = 2 }
+		}
+	}
+
+	random_owned_controlled_state = {
+		limit = { ROOT = { has_full_control_of_state = PREV } }
+		prioritize = { 531 }
+		create_unit = { division = "name = \"Dai 1 Nihon Kokumin Kaihogun\" division_template = \"Nihon Kokumin Kaihogun\" start_experience_factor = 0.2" owner = JAP }
+		create_unit = { division = "name = \"Dai 2 Nihon Kokumin Kaihogun\" division_template = \"Nihon Kokumin Kaihogun\" start_experience_factor = 0.2" owner = JAP }
+		create_unit = { division = "name = \"Dai 3 Nihon Kokumin Kaihogun\" division_template = \"Nihon Kokumin Kaihogun\" start_experience_factor = 0.2" owner = JAP }
+		create_unit = { division = "name = \"Dai 4 Nihon Kokumin Kaihogun\" division_template = \"Nihon Kokumin Kaihogun\" start_experience_factor = 0.2" owner = JAP }
+		create_unit = { division = "name = \"Dai 5 Nihon Kokumin Kaihogun\" division_template = \"Nihon Kokumin Kaihogun\" start_experience_factor = 0.2" owner = JAP }
+		create_unit = { division = "name = \"Dai 6 Nihon Kokumin Kaihogun\" division_template = \"Nihon Kokumin Kaihogun\" start_experience_factor = 0.2" owner = JAP }
+		create_unit = { division = "name = \"Dai 7 Nihon Kokumin Kaihogun\" division_template = \"Nihon Kokumin Kaihogun\" start_experience_factor = 0.2" owner = JAP }
+		create_unit = { division = "name = \"Dai 8 Nihon Kokumin Kaihogun\" division_template = \"Nihon Kokumin Kaihogun\" start_experience_factor = 0.2" owner = JAP }
+		create_unit = { division = "name = \"Dai 9 Nihon Kokumin Kaihogun\" division_template = \"Nihon Kokumin Kaihogun\" start_experience_factor = 0.2" owner = JAP }
+		create_unit = { division = "name = \"Dai 10 Nihon Kokumin Kaihogun\" division_template = \"Nihon Kokumin Kaihogun\" start_experience_factor = 0.2" owner = JAP }
+	}
+
+	if = {
+		limit = { country_exists = MAN }
+		MAN = { country_event = { id = hok_jap_democratic.6 days = 1 } }
+		MAN = { country_event = { id = hok_jap_democratic.7 days = 5 } }
+	}
+	if = {
+		limit = { country_exists = CHI }
+		CHI = { country_event = { id = hok_jap_democratic.9 days = 5 } }
+	}
+	country_event = { id = hok_jap_democratic.21 days = 3 }
+}

@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate decision HOK KOR expand pohang steelworks visible without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_expand_pohang_steelworks_visible = {
+	owns_state = 1030
+	owns_state = 1086
+}

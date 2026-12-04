@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate japanese democratic revolt korean intervention without changing caller scope or effect order.
+HOK_KOR_refactor_japanese_democratic_revolt_korean_intervention = {
+	add_to_faction = PREV
+	add_to_war = { targeted_alliance = PREV enemy = JAP hostility_reason = asked_to_join }
+}

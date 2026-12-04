@@ -1,0 +1,54 @@
+#20261203_kpopmodder: Separate startup finnppong on actions FIN 01 061 territory without changing caller scope or effect order.
+HOK_refactor_startup_finnppong_on_actions_FIN_01_061_territory = {
+	213	= { add_core_of = FIN add_extra_state_shared_building_slots = 2 remove_core_of = SOV } #Soviet territory
+	215 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 remove_core_of = SOV }
+	216 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 remove_core_of = SOV }
+	110 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }	#Norway
+	142 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	143 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	144 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	914 = { add_core_of = FIN }
+	920 = { add_core_of = FIN }
+	921 = { add_core_of = FIN }
+	922 = { add_core_of = FIN }
+	923 = { add_core_of = FIN }
+	924 = { add_core_of = FIN }
+	925 = { add_core_of = FIN }
+	138 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }	#Sweden
+	139 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	140 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	141 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	38 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	666 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	124 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	913 = { add_core_of = FIN }
+	915 = { add_core_of = FIN }
+	916 = { add_core_of = FIN }
+	917 = { add_core_of = FIN }
+	918 = { add_core_of = FIN }
+	919 = { add_core_of = FIN }
+	99 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }	#Denmark
+	37 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	337 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	100 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	101 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	912 = { add_core_of = FIN }
+	911 = { add_core_of = FIN }
+	910 = { add_core_of = FIN }
+	811 = { add_core_of = FIN }	#Estonia
+	812 = { add_core_of = FIN }
+	813 = { add_core_of = FIN }
+	13 = { add_core_of = FIN  }
+	191 = { add_core_of = FIN  }
+	12 = { add_core_of = FIN }	#Latvia
+	810 = { add_core_of = FIN }
+	808 = { add_core_of = FIN }
+	809 = { add_core_of = FIN }
+	190 = { add_core_of = FIN }
+	452 = { add_core_of = FIN }	#Egypt
+	552 = { add_core_of = FIN }
+	447 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	907 = { add_core_of = FIN add_extra_state_shared_building_slots = 2 }
+	457 = { add_core_of = FIN }
+	456 = { add_core_of = FIN }
+}

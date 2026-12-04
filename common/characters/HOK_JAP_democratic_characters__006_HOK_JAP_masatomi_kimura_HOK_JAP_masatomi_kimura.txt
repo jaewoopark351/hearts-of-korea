@@ -1,0 +1,27 @@
+#20260909_kpopmodder: 원작 HoK 일본 민주주의 분기의 전용 인물 7명을 namespaced 파일로 이식합니다.
+characters = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+
+	HOK_JAP_masatomi_kimura = {
+		name = HOK_JAP_masatomi_kimura
+		portraits = {
+			navy = {
+				large = "GFX_Portrait_JAP_masatomi_kimura"
+				small = "GFX_Portrait_JAP_masatomi_kimura_small"
+			}
+		}
+		navy_leader = {
+			traits = { destroyer_leader fleet_protector concealment_expert blockade_runner }
+			skill = 3
+			attack_skill = 2
+			defense_skill = 3
+			maneuvering_skill = 3
+			coordination_skill = 2
+			legacy_id = -1
+			visible = {
+				has_completed_focus = HOK_JAP_new_officers
+			}
+		}
+	}
+}

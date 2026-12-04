@@ -1,0 +1,23 @@
+
+
+# The Tauran Incident - event for MAN if overlord JAP decided to engage in the conflict 
+country_event = {
+	id = SEA_border_incidents_events.3
+	title = SEA_border_incidents_events.3.t
+	desc = SEA_border_incidents_events.3.desc
+	picture = GFX_report_event_japanese_soldiers_03
+
+	is_triggered_only = yes
+
+	option = {
+		name = SEA_border_incidents_events.3.a
+
+		custom_effect_tooltip = MAN_we_must_assault_to_not_have_negatives_tt
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+		
+		set_global_flag = tauran_incident_has_begun_flag
+		activate_mission = JAP_tauran_border_incident_forgotten_1
+
+	}
+}

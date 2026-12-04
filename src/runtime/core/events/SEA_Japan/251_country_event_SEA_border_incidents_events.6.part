@@ -1,0 +1,44 @@
+
+
+# [MAN.GetAdjective] Defeat at Lake Buir
+country_event = {
+	id = SEA_border_incidents_events.6
+	title = SEA_border_incidents_events.6.t
+	desc = SEA_border_incidents_events.6.desc
+	picture = GFX_report_event_japanese_soldiers_03
+
+	is_triggered_only = yes
+
+	option = {
+		name = SEA_border_incidents_events.6.a
+		trigger = {
+			OR = {
+				original_tag = JAP
+				original_tag = MAN
+			}
+		}
+		
+		add_war_support = -0.02
+
+		hidden_effect = {
+			set_global_flag = JAP_did_the_tauran_border_war_flag
+		}
+
+	}
+	option = {
+		name = SEA_border_incidents_events.6.b
+		trigger = {
+			original_tag = MON
+		}
+
+		add_ideas = MON_income_from_hulunbuir_idea 
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		761 = {
+			add_core_of = MON
+		}
+		
+	}
+
+}

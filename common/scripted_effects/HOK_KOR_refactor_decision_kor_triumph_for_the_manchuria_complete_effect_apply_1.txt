@@ -1,0 +1,20 @@
+#20261203_kpopmodder: Separate decision kor triumph for the manchuria complete effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_kor_triumph_for_the_manchuria_complete_effect_apply_1 = {
+	716 = { add_core_of = ROOT }
+	745 = { add_core_of = ROOT }
+	328 = { add_core_of = ROOT }
+	717 = { add_core_of = ROOT }
+	714 = { add_core_of = ROOT }
+	761 = { add_core_of = ROOT }
+	715 = { add_core_of = ROOT }
+	610 = { add_core_of = ROOT }
+
+	716 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	745 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	328 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	717 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	714 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	761 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	715 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+	610 = { add_dynamic_modifier = { modifier = chinese_separatism } }
+}

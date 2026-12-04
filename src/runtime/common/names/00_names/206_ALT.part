@@ -1,0 +1,19 @@
+
+
+#Altai Republic
+ALT = {
+	male = {
+		names = {
+			Amyr Antyn Borongot Eleksey Koyon Muklay Pasley Temekey Yekenat Grigory Eleksander Mikhail Sergey Viktor Semyon
+		}
+	}
+	female = {
+		names = {
+			Kara Temene
+ }
+	}
+	surnames = {
+		Berdnikov Gurkin Lapshin Mikayelyan Shvaiko Zubakin Bakhunin Balkhyr Nimachap Oyun Oryugu Toka Kuular
+	}
+	callsigns = {  }
+}

@@ -1,0 +1,20 @@
+#20261203_kpopmodder: Separate startup finnppong on actions FIN 01 155 research and dlc without changing caller scope or effect order.
+HOK_refactor_startup_finnppong_on_actions_FIN_01_155_research_and_dlc = {
+	#Units and technologies of finn
+	#20261106_kpopmodder: Initialize missing modern doctrines below without replacing an existing choice.
+	set_technology = {
+		infantry_weapons = 1
+		infantry_weapons1 = 1
+		tech_support = 1
+		tech_engineers = 1
+		tech_recon = 1
+		tech_mountaineers = 1
+		motorised_infantry = 1
+		gw_artillery = 1
+		interwar_antiair = 1
+		fuel_silos = 1
+		fuel_refining = 1
+		basic_train = 1
+		popup = no
+	}
+}

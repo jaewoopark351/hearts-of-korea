@@ -1,0 +1,16 @@
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_AFG_democratic
+	names = { "National Directorate of Security" } 
+	
+	default = { 
+		tag = AFG 
+		has_government = democratic
+	} 
+	available = { 
+		original_tag = AFG 
+		has_government = democratic
+	}
+}

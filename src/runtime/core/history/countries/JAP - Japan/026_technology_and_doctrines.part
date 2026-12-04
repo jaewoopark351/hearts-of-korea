@@ -1,0 +1,18 @@
+
+
+
+
+IF = {
+	limit = {
+		has_dlc = "La Resistance"
+	}
+
+	set_technology = {
+		armored_car1 = 1
+	}
+
+	JAP_create_yoshiko_kawashima_operative = yes
+
+	JAP_create_takeo_yoshikawa_operative = yes
+
+}

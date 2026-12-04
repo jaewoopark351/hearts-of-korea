@@ -1,0 +1,6 @@
+
+
+ITA_socialist_republic = { #200 56 10 #114 47 55
+	color = rgb { 150 50 20 }
+	color_ui = rgb { 200 56 10 }
+}

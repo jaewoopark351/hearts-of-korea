@@ -1,0 +1,19 @@
+
+
+
+GBA = {
+   	male = {
+   		names = {
+			Ouman Gnigelo Akway Keat Tuach Umed Gatluk Omot Ojullu Umod Okello Agwa Buk Domaac Kwoth Nhial Nyaliep
+       }
+   	}
+   female = {
+       	names = {
+       		Buk Candit Nhial Nyabeel Nyapal
+        }
+   }
+   surnames = {
+       Okello Bithow Ubong Tut Koat Obup Ujulu Alemu
+   }
+   callsigns = { "Anuak" "Nuer" "Mezhenger" "Anywaa" "Oromo" "Majang" "Gambela" }
+}

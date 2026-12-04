@@ -1,0 +1,10 @@
+
+
+		bypass = {
+			SIA = {
+				OR = {
+					exists = no
+					has_war_with = ROOT
+				}
+			}
+		}

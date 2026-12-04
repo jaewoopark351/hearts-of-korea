@@ -1,0 +1,6 @@
+
+
+COG_kingdom_of_kongo = {
+	color = rgb { 255 179 179 }
+	color_ui = rgb { 179 0 0 }
+}

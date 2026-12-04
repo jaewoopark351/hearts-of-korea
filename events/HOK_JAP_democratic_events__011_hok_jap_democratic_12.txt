@@ -1,0 +1,24 @@
+
+
+#20260909_kpopmodder: 원작 event 11은 호출자가 없어 의도적으로 이식하지 않습니다.
+
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = hok_jap_democratic.12
+	title = hok_jap_democratic.12.t
+	desc = hok_jap_democratic.12.d
+	picture = GFX_report_event_jap_imperial_family
+	is_triggered_only = yes
+
+	option = {
+		name = hok_jap_democratic.12.a
+		ai_chance = { base = 10 }
+		add_political_power = 100
+	}
+	option = {
+		name = hok_jap_democratic.12.b
+		ai_chance = { base = 10 }
+		HOK_refactor_event_hok_jap_democratic_12_option_7_apply_1 = yes
+
+	}
+}

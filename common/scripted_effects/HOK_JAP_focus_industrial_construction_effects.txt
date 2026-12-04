@@ -1,0 +1,686 @@
+#20261203_kpopmodder: Separate ordered construction grants from research and spirit rewards.
+HOK_JAP_focus_construct_zaibatsu_factories = {
+	random_owned_controlled_state = {
+		limit = {
+			ROOT = { has_full_control_of_state = PREV }
+			is_core_of = ROOT
+			not = {
+				OR = {
+					state = 646
+					state = 645
+					state = 555
+				}
+			}
+			free_building_slots = {
+				building = industrial_complex
+				size > 1
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 2
+		add_building_construction = {
+			type = industrial_complex
+			level = 2
+			instant_build = yes
+		}
+		set_state_flag = JAP_zaibatsus_factories
+	}
+	random_owned_controlled_state = {
+		limit = {
+			ROOT = { has_full_control_of_state = PREV }
+			NOT = { has_state_flag = JAP_zaibatsus_factories }
+			is_core_of = ROOT
+			not = {
+				OR = {
+					state = 646
+					state = 645
+					state = 555
+				}
+			}
+			free_building_slots = {
+				building = industrial_complex
+				size > 1
+				include_locked = yes
+			}
+		}
+		add_extra_state_shared_building_slots = 2
+		add_building_construction = {
+			type = industrial_complex
+			level = 2
+			instant_build = yes
+		}
+		set_state_flag = JAP_zaibatsus_factories
+	}
+}
+
+#20261203_kpopmodder: Separate ordered construction grants from research and spirit rewards.
+HOK_JAP_focus_construct_home_island_infrastructure = {
+	random_owned_controlled_state = {
+		limit = {
+			free_building_slots = {
+				building = infrastructure
+				size > 0
+			}
+			OR = {
+				is_in_home_area = yes
+				NOT = {
+					owner = {
+						any_owned_state = {
+							free_building_slots = {
+								building = infrastructure
+								size > 0
+							}
+							is_in_home_area = yes
+						}
+					}
+				}
+			}
+		}
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	random_owned_controlled_state = {
+		limit = {
+			free_building_slots = {
+				building = infrastructure
+				size > 0
+			}
+			OR = {
+				is_in_home_area = yes
+				NOT = {
+					owner = {
+						any_owned_state = {
+							free_building_slots = {
+								building = infrastructure
+								size > 0
+							}
+							is_in_home_area = yes
+						}
+					}
+				}
+			}
+		}
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+}
+
+#20261203_kpopmodder: Separate ordered construction grants from research and spirit rewards.
+HOK_JAP_focus_construct_agricultural_factories = {
+	random_owned_controlled_state = {
+		limit = {
+			free_building_slots = {
+				building = industrial_complex
+				size > 0
+				include_locked = yes
+			}
+			OR = {
+				is_in_home_area = yes
+				NOT = {
+					owner = {
+						any_owned_state = {
+							free_building_slots = {
+								building = industrial_complex
+								size > 0
+								include_locked = yes
+							}
+							is_in_home_area = yes
+						}
+					}
+				}
+			}
+		}
+		add_extra_state_shared_building_slots = 1
+		add_building_construction = {
+			type = industrial_complex
+			level = 1
+			instant_build = yes
+		}
+	}
+	random_owned_controlled_state = {
+		limit = {
+			free_building_slots = {
+				building = industrial_complex
+				size > 0
+				include_locked = yes
+			}
+			OR = {
+				is_in_home_area = yes
+				NOT = {
+					owner = {
+						any_owned_state = {
+							free_building_slots = {
+								building = industrial_complex
+								size > 0
+								include_locked = yes
+							}
+							is_in_home_area = yes
+						}
+					}
+				}
+			}
+		}
+		add_extra_state_shared_building_slots = 1
+		add_building_construction = {
+			type = industrial_complex
+			level = 1
+			instant_build = yes
+		}
+	}
+	random_owned_controlled_state = {
+		limit = {
+			free_building_slots = {
+				building = industrial_complex
+				size > 0
+				include_locked = yes
+			}
+			OR = {
+				is_in_home_area = yes
+				NOT = {
+					owner = {
+						any_owned_state = {
+							free_building_slots = {
+								building = industrial_complex
+								size > 0
+								include_locked = yes
+							}
+							is_in_home_area = yes
+						}
+					}
+				}
+			}
+		}
+		add_extra_state_shared_building_slots = 1
+		add_building_construction = {
+			type = industrial_complex
+			level = 1
+			instant_build = yes
+		}
+	}
+}
+
+#20261203_kpopmodder: Separate regional resource construction while retaining the visible unlock notice.
+HOK_JAP_focus_develop_natural_resources = {
+	336 = {
+		add_resource = {
+			type = aluminium
+			amount = 12
+		}
+		IF = {
+			limit = {
+				infrastructure < 5
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	333 = {
+		IF = {
+			limit = { 
+				OR = {
+					is_fully_controlled_by = ROOT 
+					any_country = {
+						is_subject_of = ROOT
+						has_full_control_of_state = PREV
+					}
+				}
+				infrastructure < 5
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	672 = {
+		IF = {
+			limit = { 
+				OR = {
+					is_fully_controlled_by = ROOT 
+					any_country = {
+						is_subject_of = ROOT
+						has_full_control_of_state = PREV
+					}
+				}
+				infrastructure < 5
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	334 = {
+		IF = {
+			limit = { 
+				OR = {
+					is_fully_controlled_by = ROOT 
+					any_country = {
+						is_subject_of = ROOT
+						has_full_control_of_state = PREV
+					}
+				}
+				infrastructure < 5
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	671 = {
+		add_resource = {
+			type = aluminium
+			amount = 6
+		}
+	}
+	
+	657 = {
+		IF = {
+			limit = { 
+				state_is_fully_controlled_by_ROOT_or_subject  = yes 
+				infrastructure < 5
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	408 = {
+		IF = {
+			limit = { 
+				state_is_fully_controlled_by_ROOT_or_subject  = yes
+				infrastructure < 5
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	560 = {
+		IF = {
+			limit = { 
+				state_is_fully_controlled_by_ROOT_or_subject  = yes
+				infrastructure < 5
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	409 = {
+		IF = {
+			limit = { 
+				state_is_fully_controlled_by_ROOT_or_subject  = yes
+				infrastructure < 5
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	564 = {
+		add_resource = {
+			type = aluminium
+			amount = 8
+		}
+		IF = {
+			limit = {
+				infrastructure < 5
+			}
+			add_building_construction = {
+				type = infrastructure
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	
+	605 = {
+		add_resource = {
+			type = aluminium
+			amount = 8
+		}
+	}
+	325 = {
+		add_resource = {
+			type = aluminium
+			amount = 12
+		}
+		add_resource = {
+			type = tungsten
+			amount = 8
+		}
+	}
+	597 = {
+		add_resource = {
+			type = aluminium
+			amount = 8
+		}
+	}
+	614 = {
+		add_resource = {
+			type = coal
+			amount = 12
+		}
+	}
+	602 = {
+		add_resource = {
+			type = tungsten
+			amount = 10
+		}
+	}
+}
+
+#20261203_kpopmodder: Separate colonial construction without changing random choices or advisor notices.
+HOK_JAP_focus_construct_colonial_industry = {
+	if = {
+		limit = {
+			OR = {
+				has_subject = MAN
+				has_subject = KOR
+				has_subject = MEN
+				has_subject = FOR
+				has_subject = PLU
+			}
+		}
+		random_subject_country = {
+			limit = {
+				OR = {
+					original_tag = MAN
+					original_tag = KOR
+					original_tag = MEN
+					original_tag = FOR
+					original_tag = PLU
+				}
+			}
+			random_core_state = {
+				limit = {
+					is_fully_controlled_by = PREV
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+		}
+		random_controlled_state = {
+			limit = {
+				is_fully_controlled_by = ROOT
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			prioritize = { 524 }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_controlled_state = {
+			limit = {
+				is_fully_controlled_by = ROOT
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			prioritize = { 525 }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+	else = {
+		random_controlled_state = {
+			limit = {
+				is_fully_controlled_by = ROOT
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			prioritize = { 524 }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_controlled_state = {
+			limit = {
+				is_fully_controlled_by = ROOT
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			prioritize = { 525 }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+		random_controlled_state = {
+			limit = {
+				is_fully_controlled_by = ROOT
+				free_building_slots = {
+					building = industrial_complex
+					size > 1
+					include_locked = yes
+				}
+			}
+			#20261107_kpopmodder: Retain the original-ID regional capital as the preferred site, with the existing fallback rules.
+			prioritize = { 527 }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = industrial_complex
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}
+
+#20261203_kpopmodder: Separate the existing refinery-venture branches without simplifying conditions.
+HOK_JAP_focus_establish_synthetic_fuel_venture = {
+	if = {
+		limit = {
+			NOT = { 
+				GER = {
+					OR = {
+						has_opinion = {
+							target = ROOT
+							value > 74
+						}
+						has_guaranteed = ROOT
+					}
+				}
+				FRA = {
+					OR = {
+						has_opinion = {
+							target = ROOT
+							value > 74
+						}
+						has_guaranteed = ROOT
+					}
+				}
+				ENG = {
+					OR = {
+						has_opinion = {
+							target = ROOT
+							value > 74
+						}
+						has_guaranteed = ROOT
+					}
+				}
+				ITA = {
+					OR = {
+						has_opinion = {
+							target = ROOT
+							value > 74
+						}
+						has_guaranteed = ROOT
+					}
+				}
+				USA = {
+					OR = {
+						has_opinion = {
+							target = ROOT
+							value > 74
+						}
+						has_guaranteed = ROOT
+					}
+				}
+				SOV = {
+					OR = {
+						has_opinion = {
+							target = ROOT
+							value > 74
+						}
+						has_guaranteed = ROOT
+					}
+				}
+			}
+		}
+		add_tech_bonus = {
+			name = JAP_establish_synthetic_fuel_joint_venture
+			bonus = 0.5
+			uses = 2
+			category = cat_synth_oil
+		}
+	
+		if = {
+			limit = {  #Don't display this tooltip if the focus has been completed
+				NOT = { has_completed_focus = JAP_establish_synthetic_fuel_joint_venture }
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = JAP_establish_synthetic_fuel_joint_venture_tt
+		}
+	}
+	if = {
+		limit = {
+			OR = {
+				GER = {
+					OR = {
+						has_opinion = {
+							target = ROOT
+							value > 74
+						}
+						has_guaranteed = ROOT
+					}
+				}
+				FRA = {
+					OR = {
+						has_opinion = {
+							target = ROOT
+							value > 74
+						}
+						has_guaranteed = ROOT
+					}
+				}
+				ENG = {
+					OR = {
+						has_opinion = {
+							target = ROOT
+							value > 74
+						}
+						has_guaranteed = ROOT
+					}
+				}
+				ITA = {
+					OR = {
+						has_opinion = {
+							target = ROOT
+							value > 74
+						}
+						has_guaranteed = ROOT
+					}
+				}
+				USA = {
+					OR = {
+						has_opinion = {
+							target = ROOT
+							value > 74
+						}
+						has_guaranteed = ROOT
+					}
+				}
+				SOV = {
+					OR = {
+						has_opinion = {
+							target = ROOT
+							value > 74
+						}
+						has_guaranteed = ROOT
+					}
+				}
+			}
+		}
+		add_tech_bonus = {
+			name = JAP_establish_synthetic_fuel_joint_venture
+			bonus = 0.5
+			uses = 2
+			category = cat_synth_oil
+		}
+	
+		custom_effect_tooltip = generic_skip_one_line_tt
+		every_core_state = {
+			limit = {
+				is_fully_controlled_by = ROOT
+				free_building_slots = {
+					building = synthetic_refinery
+					size > 0
+					include_locked = yes
+				}
+			}
+			random_select_amount = 2
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = synthetic_refinery
+				level = 1
+				instant_build = yes
+			}
+		}
+	}
+}

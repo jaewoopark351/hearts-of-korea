@@ -1,0 +1,12 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_pol
+	names = { "Dwójka" }
+	
+	available = { always = yes }
+	
+	default = { tag = POL }
+	available = { original_tag = POL }
+}

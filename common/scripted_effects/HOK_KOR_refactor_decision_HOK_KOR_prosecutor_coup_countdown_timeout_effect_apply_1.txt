@@ -1,0 +1,10 @@
+#20261203_kpopmodder: Separate decision HOK KOR prosecutor coup countdown timeout effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_prosecutor_coup_countdown_timeout_effect_apply_1 = {
+	clr_country_flag = HOK_KOR_prosecutor_crisis_active
+	remove_ideas = HOK_KOR_prosecutor_pressure
+	set_country_flag = HOK_KOR_prosecutorial_takeover
+	add_ideas = HOK_KOR_prosecutorial_takeover_idea
+	add_stability = -0.10
+	HOK_KOR_sync_civic_state = yes
+	country_event = { id = HOK_KOR_CIVIC.22 days = 1 }
+}

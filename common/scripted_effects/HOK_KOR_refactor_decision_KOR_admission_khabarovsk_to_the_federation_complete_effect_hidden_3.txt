@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate decision KOR admission khabarovsk to the federation complete effect hidden 3 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_admission_khabarovsk_to_the_federation_complete_effect_hidden_3 = {
+	transfer_state = 409
+
+	#MORE VP SCORE
+	add_victory_points = { province = 12189 value = 9 }
+}

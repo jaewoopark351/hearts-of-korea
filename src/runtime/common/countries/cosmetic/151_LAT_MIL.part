@@ -1,0 +1,5 @@
+
+LAT_MIL = {
+	color = rgb { 106  70  227 }
+	color_ui = rgb { 106  70  227 }
+}

@@ -1,0 +1,5 @@
+pdxmesh = {
+		name = "KOR_plane_light_mesh"
+		file = "gfx/models/units/planes/KOR_plane_light.mesh"
+		animation = { id = "idle" type = "fighter_default_idle_animation" }
+	}

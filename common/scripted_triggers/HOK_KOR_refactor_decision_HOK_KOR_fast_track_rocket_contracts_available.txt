@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate decision HOK KOR fast track rocket contracts available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_fast_track_rocket_contracts_available = {
+	HOK_KOR_civic_procurement_slot_available = yes
+	NOT = { has_idea = HOK_KOR_air_procurement_accident }
+	NOT = { has_idea = HOK_KOR_rocket_procurement_accident }
+}

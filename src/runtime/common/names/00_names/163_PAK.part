@@ -1,0 +1,16 @@
+
+
+PAK = {
+	male = {
+		names = {
+			Syad Ahmad Muhammed Aga Nawab Maulvi Karamat Abdul Nasir Maulana Ibraheem Bhai Hussain Malik Raees Choudhry Rahmat
+		}
+	}
+	female = {
+		names = { "Chand Kaur" "Ratan Kaur" "Kanwal Kaur" "Datar Kaur" "Nand Kaur" Mahtab Sunayna }
+	}
+	surnames = {
+			Khan Ali Malik Nabiullah Sadiq Shafi Pirbhai Ahmed Baig Johar
+	}
+	callsigns = { }
+}

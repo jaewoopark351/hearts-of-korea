@@ -1,0 +1,27 @@
+
+
+#Fall of ROK
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+news_event = {
+	id = newsk.25
+	title = newsk.25.title
+	desc = newsk.25.desc
+	picture = GFX_newsk_event_019
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.25.a
+		trigger = {
+			HOK_KOR_refactor_event_newsk_25_option_7_option_gate = yes
+		}
+	}
+	option = {
+		name = newsk.25.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

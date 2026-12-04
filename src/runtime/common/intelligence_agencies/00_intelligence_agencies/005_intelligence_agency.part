@@ -1,0 +1,16 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_ger
+	names = { "Abwehr" }
+	
+	default = { 
+		tag = GER 
+		NOT = { has_government = communism }
+	}
+	available = { 
+		original_tag = GER 
+		NOT = { has_government = communism }
+	}
+}

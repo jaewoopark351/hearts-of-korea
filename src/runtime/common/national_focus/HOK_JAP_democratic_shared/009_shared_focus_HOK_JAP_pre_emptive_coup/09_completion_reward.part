@@ -1,0 +1,46 @@
+
+	completion_reward = {
+			hidden_effect = {
+			if = {
+				limit = {
+					#20260909_kpopmodder: 원작 숫자 지도자 ID 700 대신 현행 히로히토 character ID를 검사합니다.
+					has_country_leader = {
+						ruling_only = yes
+						character = JAP_emperor_hirohito
+					}
+				}
+				remove_country_leader_trait = imperial_sanction
+			}
+		}
+		country_event = { id = hok_jap_democratic.5 }
+		effect_tooltip = {
+			if = {
+				limit = {
+					country_exists = MAN
+					MAN = { is_subject_of = ROOT }
+				}
+				set_autonomy = { target = MAN autonomy_state = autonomy_free }
+			}
+			if = {
+				limit = {
+					country_exists = MAN
+					MAN = { has_idea = MAN_kwantung_veto }
+				}
+				MAN = { remove_ideas = MAN_kwantung_veto }
+			}
+			if = {
+				limit = {
+					country_exists = MAN
+					country_exists = MEN
+					MEN = { is_subject_of = ROOT }
+				}
+				MAN = { puppet = MEN }
+			}
+			add_popularity = { ideology = democratic popularity = 0.1 }
+			start_civil_war = {
+				ruling_party = democratic
+				ideology = fascism
+				size = 0.5
+			}
+		}
+	}

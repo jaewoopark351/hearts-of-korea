@@ -1,0 +1,27 @@
+
+
+#SCNR Victory in korean civilwar
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+news_event = {
+	id = newsk.8
+	title = newsk.8.title
+	desc = newsk.8.desc
+	picture = GFX_newsk_event_005
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.8.a
+		trigger = {
+			HOK_KOR_refactor_event_newsk_8_option_7_option_gate = yes
+		}
+	}
+	option = {
+		name = newsk.8.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

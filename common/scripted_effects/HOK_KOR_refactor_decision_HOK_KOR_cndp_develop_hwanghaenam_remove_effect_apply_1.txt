@@ -1,0 +1,13 @@
+#20261203_kpopmodder: Separate decision HOK KOR cndp develop hwanghaenam remove effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_cndp_develop_hwanghaenam_remove_effect_apply_1 = {
+	if = {
+		limit = {
+			HOK_KOR_cndp_hwanghaenam_territory_trigger = yes
+			1083 = { HOK_KOR_cndp_hwanghaenam_benefit_trigger = yes }
+		}
+		1083 = {
+			if = { limit = { HOK_KOR_cndp_below_large_town_trigger = yes } set_state_category = large_town }
+			set_state_flag = HOK_KOR_cndp_developed_v1
+		}
+	}
+}

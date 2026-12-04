@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate event newsk 1 option 8 option gate without changing caller scope or effect order.
+HOK_KOR_refactor_event_newsk_1_option_8_option_gate = {
+	NOT = { tag = KOR }
+	NOT = { tag = JAP }
+	NOT = { tag = CHI }
+}

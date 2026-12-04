@@ -1,0 +1,9 @@
+#20261203_kpopmodder: Separate decision KOR admission vladivostok to the federation complete effect hidden 5 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_admission_vladivostok_to_the_federation_complete_effect_hidden_5 = {
+	transfer_state = 408
+
+	#MORE VP SCORE
+	add_victory_points = { province = 957 value = 2 }
+	add_victory_points = { province = 6989 value = 2 }
+	add_victory_points = { province = 6961 value = 2 }
+}

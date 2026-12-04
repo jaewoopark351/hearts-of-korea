@@ -1,0 +1,20 @@
+
+
+		CZE={
+			minor = yes
+			history = "CZE_GATHERING_STORM_DESC"
+			ideology = democratic
+			required_dlc = { "Peace For Our Time" }
+			assume_not_played_if_missing_data = yes
+			version = peace_for_our_time
+			ideas = {
+				CZE_a_divided_nation_fake_ns
+				CZE_sudeten_german_quandary
+				CZE_industrialists_veto
+			}
+			focuses = {
+				CZE_the_second_fortification_program
+				CZE_appeal_to_the_castle
+				CZE_coalition_building
+			}
+		}

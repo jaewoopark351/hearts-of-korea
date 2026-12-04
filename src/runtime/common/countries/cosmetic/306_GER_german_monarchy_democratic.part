@@ -1,0 +1,6 @@
+
+
+GER_german_monarchy_democratic = {
+	color = rgb { 160 160 160 }
+	color_ui = rgb { 115 115 115 }
+}

@@ -1,0 +1,24 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+	country = { 
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		
+		KOR_korean_volunteer_corps = {
+			picture = generic_volunteer_expedition_bonus
+			
+			allowed = {
+				original_tag = KOR
+			}
+			removal_cost = -1
+			
+			modifier = {
+				send_volunteer_divisions_required = -0.5
+				send_volunteers_tension = -0.5
+				send_volunteer_size = 3
+			}
+		}
+		
+		
+	}
+}

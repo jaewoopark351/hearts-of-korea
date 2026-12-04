@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate event hok jap democratic 1 option 7 apply 1 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_1_option_7_apply_1 = {
+	add_popularity = { ideology = democratic popularity = 0.1 }
+}

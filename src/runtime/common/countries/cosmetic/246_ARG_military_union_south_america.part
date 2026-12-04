@@ -1,0 +1,6 @@
+
+
+ARG_military_union_south_america = {
+	color = rgb { 0 56 55 }
+	color_ui = rgb { 0 56 55 }
+}

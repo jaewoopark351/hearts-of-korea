@@ -1,0 +1,16 @@
+
+		#20261110_kpopmodder: Restore the original two shared slots in each Hwanghae successor.
+		completion_reward = {
+			525 = {
+					add_extra_state_shared_building_slots = 2
+			}
+			1029 = {
+					add_extra_state_shared_building_slots = 2
+			}
+			1083 = {
+					add_extra_state_shared_building_slots = 2
+			}
+			1091 = {
+					add_extra_state_shared_building_slots = 2
+			}
+		}

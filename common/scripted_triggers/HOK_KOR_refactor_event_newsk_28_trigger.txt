@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate event newsk 28 trigger without changing caller scope or effect order.
+HOK_KOR_refactor_event_newsk_28_trigger = {
+	NOT = { has_global_flag = liberation_of_seoul }
+	has_global_flag = fall_of_seoul_jap
+}

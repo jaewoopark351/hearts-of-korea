@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision HOK KOR secure prosecutorial records available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_secure_prosecutorial_records_available = {
+	NOT = { has_country_flag = HOK_KOR_record_protection_active } 
+}

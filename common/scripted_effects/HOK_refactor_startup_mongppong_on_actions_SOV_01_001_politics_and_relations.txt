@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate startup mongppong on actions SOV 01 001 politics and relations without changing caller scope or effect order.
+HOK_refactor_startup_mongppong_on_actions_SOV_01_001_politics_and_relations = {
+	remove_opinion_modifier = { target = MON modifier = faction_traitor }
+}

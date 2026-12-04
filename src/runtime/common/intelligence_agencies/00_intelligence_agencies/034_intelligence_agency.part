@@ -1,0 +1,16 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_eth_crid
+	names = { crid black_lions }
+	
+	default = { 
+		tag = ETH 
+		has_government = communism
+	} 
+	available = { 
+		original_tag = ETH 
+		has_government = communism
+	}
+}

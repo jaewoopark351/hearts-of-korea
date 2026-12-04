@@ -1,0 +1,10 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_CAN_royal_canadian_mounted_police
+	names = { "Royal Canadian Mounted Police" }
+
+	default = { tag = CAN }
+	available = { original_tag = CAN }
+}

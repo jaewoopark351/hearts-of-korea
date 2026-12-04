@@ -1,0 +1,22 @@
+
+
+# trinidad
+
+TRI = {
+	male = {
+		names = {
+			Alfred Anil Arthur Ato Carson Darrel David Dwayne Ellis Everald Garfield George Hasely Ian Inshan Isaiah Learie Leroy Leslie Lloyd Marc Marlon Marvin "Michel-Jean" Pat Ravi Rodill Rudranath Stephen Stokely Tubal Ulric
+			Willie
+		}
+	}
+	female = {
+		names = {
+			"Fay-Ann" Denise Denyse Destra Dionne Heather Hilary Marlene Rasika Rosa Valerie Wendy Winifred
+		}
+	}
+	surnames = {
+		Abdulah Andrews Belgrave Bishop Black Boodhoo Bravo Butler Carmichael Charles Cipriani Clarke Crawford Dhanraj Dookeran Ganga Gattoo Gomes Granger Haddaway Hingwan Hodge "Hudson-Phillips" James Jones Khan Mottley Lewis Lovelace
+		Mahabir Manning Marcelle McDonald Mendes Mohammed Naipaul Noreiga Padmore Philip Philmore Ramadhin Ramnarine Roberts Rougier Roberts Samaroo Selvon Stollmeyer Vaucrosson Warner Wise Yetming
+	}
+	callsigns = { }
+}

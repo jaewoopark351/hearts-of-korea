@@ -1,0 +1,34 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+KOR_triumph_for_the_manchuria_category = {
+
+	
+	rename_manchuria = {
+
+		icon = generic_form_nation
+
+		allowed = { original_tag = KOR }
+
+		available = {
+			is_subject = no
+		}
+
+		visible = {
+			HOK_KOR_refactor_decision_rename_manchuria_visible = yes
+		}
+
+		fire_only_once = yes
+
+		complete_effect = {
+			HOK_KOR_refactor_decision_rename_manchuria_complete_effect_apply_1 = yes
+
+			
+			hidden_effect = {
+				set_global_flag = kor_rename_manchuria_flag
+			}
+		}
+
+		ai_will_do = {
+			factor = 200
+		}
+	}
+}

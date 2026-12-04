@@ -1,0 +1,30 @@
+
+
+#korea want to buy our destroyers(ENG)
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.48
+	title = kor_events.48.t
+	desc = kor_events.48.d
+	picture = GFX_report_event_usa_destroyers
+	
+	is_triggered_only = yes
+	
+	option = {	#sure why not?
+		name = kor_events.48.a
+		ai_chance = {
+			base = 10
+		}
+		HOK_KOR_refactor_event_kor_events_48_option_6_apply_1 = yes
+
+	}
+	
+	option = {	#nope.
+		name = kor_events.48.b
+		ai_chance = {
+			base = 0
+		}
+		HOK_KOR_refactor_event_kor_events_48_option_7_apply_1 = yes
+
+	}
+}

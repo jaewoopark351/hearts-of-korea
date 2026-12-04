@@ -1,0 +1,6 @@
+
+
+PAR_greater_paraguay = {
+	color = rgb { 174 11 53 }
+	color_ui = rgb { 174 11 53  }
+}

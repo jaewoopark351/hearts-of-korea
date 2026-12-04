@@ -1,0 +1,6 @@
+
+
+GER_german_socialist_union = {
+	color = rgb { 125 20 50 }
+	color_ui = rgb { 125 20 50 }
+}

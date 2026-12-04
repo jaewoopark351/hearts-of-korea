@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate event kor events 72 trigger without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_72_trigger = {
+	tag = KOR
+	has_completed_focus = KOR_president_kim_gu
+	date > 1940.12.1
+	date < 1941.2.1
+	has_war = no
+}

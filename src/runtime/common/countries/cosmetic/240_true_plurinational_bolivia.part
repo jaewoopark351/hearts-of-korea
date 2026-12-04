@@ -1,0 +1,7 @@
+
+
+# TODO JA, implement flags for these once in
+true_plurinational_bolivia = {
+	color = rgb { 179 0 179 }
+	color_ui = rgb { 77 0 77 }
+}

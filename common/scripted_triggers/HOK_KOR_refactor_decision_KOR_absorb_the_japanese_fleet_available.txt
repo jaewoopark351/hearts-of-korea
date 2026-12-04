@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision KOR absorb the japanese fleet available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_absorb_the_japanese_fleet_available = {
+	JAP = { is_puppet_of = KOR }
+}

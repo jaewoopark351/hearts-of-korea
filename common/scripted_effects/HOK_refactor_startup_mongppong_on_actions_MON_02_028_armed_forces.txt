@@ -1,0 +1,143 @@
+#20261203_kpopmodder: Separate startup mongppong on actions MON 02 028 armed forces without changing caller scope or effect order.
+HOK_refactor_startup_mongppong_on_actions_MON_02_028_armed_forces = {
+	#CREATE MORE UNITS FOR MONGOLIA
+	division_template = {
+		name = "Morin Brigad"
+		priority = 1
+		division_names_group = MON_CAV_02
+		regiments = {
+			cavalry = { x = 0 y = 0 }
+			cavalry = { x = 0 y = 1 }
+			cavalry = { x = 0 y = 2 }
+
+			cavalry = { x = 1 y = 0 }
+			cavalry = { x = 1 y = 1 }
+			cavalry = { x = 1 y = 2 }
+		}
+		support = {      		
+		}
+	}
+	division_template = {
+		name = "Morin Diviz"
+		priority = 1
+		division_names_group = MON_CAV_01
+		regiments = {
+			cavalry = { x = 0 y = 0 }
+			cavalry = { x = 0 y = 1 }
+			cavalry = { x = 0 y = 2 }
+
+			cavalry = { x = 1 y = 0 }
+			cavalry = { x = 1 y = 1 }
+			cavalry = { x = 1 y = 2 }
+
+			cavalry = { x = 2 y = 0 }
+			cavalry = { x = 2 y = 1 }
+			cavalry = { x = 2 y = 2 }
+		}
+		support = {      		
+			artillery = { x = 0 y = 0 }
+			engineer = { x = 0 y = 1 }
+			recon = { x = 0 y = 2 }
+		}
+	}
+	division_template = {
+		name = "Tankny Diviz" 	
+		division_names_group = MON_ARM_01
+
+		regiments = {
+			light_armor = { x = 0 y = 0 }		
+			light_armor = { x = 0 y = 1 }						
+			light_armor = { x = 1 y = 0 }		
+			light_armor = { x = 1 y = 1 }
+			cavalry = { x = 2 y = 0 }			
+			cavalry = { x = 2 y = 1 }
+			cavalry = { x = 2 y = 2 }
+		}
+		support = {
+			engineer = { x = 0 y = 0 }
+		}
+	}
+	division_template = {
+		name = "Uulyn Yavgan Tsergiin Diviz"
+		priority = 1
+		division_names_group = MON_MTN_01
+		regiments = {
+			mountaineers = { x = 0 y = 0 }
+			mountaineers = { x = 0 y = 1 }
+			mountaineers = { x = 0 y = 2 }
+
+			mountaineers = { x = 1 y = 0 }
+			mountaineers = { x = 1 y = 1 }
+			mountaineers = { x = 1 y = 2 }
+
+			mountaineers = { x = 2 y = 0 }
+			mountaineers = { x = 2 y = 1 }
+			mountaineers = { x = 2 y = 2 }
+		}
+		support = {      		
+			artillery = { x = 0 y = 0 }
+			engineer = { x = 0 y = 1 }
+			recon = { x = 0 y = 2 }
+		}
+	}
+
+	330 = {
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+	}
+	820 = {
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+	}
+	329 = {
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+	}
+	818 = {
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+	}
+	654 = {
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+	}
+	817 = {
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+	}
+	819 = {
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+	}
+	612 = {
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+	}
+	611 = {
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+	}
+	621 = {
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+		create_unit = { division = "division_template = \"Morin Diviz\" start_experience_factor = 0.3" owner = MON }
+	}
+
+	delete_unit_template_and_units = { division_template = "Morit Diviziin" }	#Remove existiing units
+	delete_unit_template_and_units = { division_template = "Mountaineer-Division" }
+	delete_unit_template_and_units = { division_template = "Armored-Division" }
+}

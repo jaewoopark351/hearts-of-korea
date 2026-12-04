@@ -1,0 +1,19 @@
+
+
+#Karelia
+KAR = {
+	male = {
+		names = {
+			Artä Davsoi Gauroi Hilip Jakoi Johor Jusa Ladü Matfii Mihal Mikul Ontei Pauloi “Savas’jan” Taruk Timoi Abroi Akhva Dekhkimya Dyurgiy Iybu Kauri Khilippa Khodari Miikul Oloksi Olyosha Rodi Vyaynyamyo Leo Lauri Matti Alfred Kaarlo Toomas Timo
+		}
+	}
+	female = {
+		names = {
+			Dasu Iroi “Natal’ja” Ofil Ylevä Anna Kari Laila Pia
+ }
+	}
+	surnames = {
+		Aalto Aarnio Aava Aho “Ahola-Valo” Ahtisaari Alatalo Arponen Asikainen Aura Easteden Ellonen Haakana Hakulinen Halonen Halttunen Hannikainen Heikkinen Helena Ikonen Jakobson Jokela Joronen Juutilainen Kajosmaa Kapanen Karvonen Kaski Kauma Kekki Lippo Kivinen Klami Kohonen Kokko Korhonen Kovero Kurri Leino Lind Liimo Malm Manner Meri Mononen Myyrä Nissinen Okkonen Paarma Pakarinen Puhakka Remes Riikola Sarvamaa Suotama Suvio Turunen Törni Uusokainen Vaakanainen Vainio Valve Vuorinen Wäkevä Abramov Anderson Ivanov Karjalainen Poikala Rootare Tarsalainen Kopra Minkenen Novozhilov Komarov
+	}
+	callsigns = {  }
+}

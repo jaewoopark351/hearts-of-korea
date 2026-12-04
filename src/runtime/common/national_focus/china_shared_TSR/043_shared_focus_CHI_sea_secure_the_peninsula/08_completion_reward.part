@@ -1,0 +1,46 @@
+
+
+	completion_reward = {
+		#20261107_kpopmodder: Preserve the existing controller anchor while expanding the territorial generator below.
+		527 = {
+			CONTROLLER = {
+				ROOT = {
+					create_wargoal = {
+						type = take_state_focus
+						target = PREV
+						expire = 0
+						#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+						generator = { 527 1089 }
+					}
+				}
+			}
+		}
+		#Don't give wargoal on same country twice
+		if = {
+			limit = {
+				NOT = {
+					525 = {
+						CONTROLLER = {
+							OR = {
+								#20261107_kpopmodder: Keep the existing controller-identity anchor so the same country is not targeted twice.
+								controls_state = 527
+								tag = ROOT								
+							}
+						}
+					}
+				}
+			}
+			525 = {
+				CONTROLLER = {
+					ROOT = {
+						create_wargoal = {
+							type = take_state_focus
+							target = PREV
+							expire = 0
+							generator = { 525 }
+						}
+					}
+				}
+			}
+		}
+	}

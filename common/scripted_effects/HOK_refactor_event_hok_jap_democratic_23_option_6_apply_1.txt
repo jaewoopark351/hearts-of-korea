@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate event hok jap democratic 23 option 6 apply 1 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_23_option_6_apply_1 = {
+	if = {
+		limit = { country_exists = KOR }
+		KOR = { country_event = { id = generic.5 } }
+	}
+}

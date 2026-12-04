@@ -1,0 +1,10 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_DEN_sipo
+	names = { "Sikkerhedspolitiet" }
+
+	default = { tag = DEN }
+	available = { original_tag = DEN }
+}

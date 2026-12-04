@@ -1,0 +1,57 @@
+#20261203_kpopmodder: Separate decision KOR liberation of indochina complete effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_liberation_of_indochina_complete_effect_apply_1 = {
+	if = {
+		limit = {
+			country_exists = VIN
+			NOT = { VIN = { has_government = democratic } }
+		}
+		hidden_effect = {
+			VIN = {
+				set_state_controller = 671
+				set_state_controller = 670
+				set_state_controller = 741
+				set_state_controller = 286
+				set_state_controller = 1017
+				set_state_controller = 1066
+				set_state_controller = 1067
+				set_state_controller = 1068
+				set_state_controller = 1069
+			}
+		}
+		VIN = {
+			start_civil_war = {
+				ideology = democratic
+				size = 1
+
+				transfer_state = 671
+				transfer_state = 670
+				transfer_state = 741
+				transfer_state = 286
+				transfer_state = 1017
+				transfer_state = 1066
+				transfer_state = 1067
+				transfer_state = 1068
+				transfer_state = 1069
+
+				KOR = {
+					puppet = PREV
+					set_autonomy = { target = PREV autonomy_state = autonomy_dominion }
+				}
+			}
+		}
+	}
+	else = {
+		VIN = {
+			transfer_state = 671
+			transfer_state = 670
+			transfer_state = 741
+			transfer_state = 286
+			transfer_state = 1017
+			transfer_state = 1066
+			transfer_state = 1067
+			transfer_state = 1068
+			transfer_state = 1069
+		}
+		set_autonomy = { target = VIN autonomy_state = autonomy_dominion }
+	}
+}

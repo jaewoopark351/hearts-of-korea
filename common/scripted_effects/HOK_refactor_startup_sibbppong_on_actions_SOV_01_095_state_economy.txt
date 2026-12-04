@@ -1,0 +1,705 @@
+#20261203_kpopmodder: Separate startup sibbppong on actions SOV 01 095 state economy without changing caller scope or effect order.
+HOK_refactor_startup_sibbppong_on_actions_SOV_01_095_state_economy = {
+	#more infrastructure for soviet siberia
+	879 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	214 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	880 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	825 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	262 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	397 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	587 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	584 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	832 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	881 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	404 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	732 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	40 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	654 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	581 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	579 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	580 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	237 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	406 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	637 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	822 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	847 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	644 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	408 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	409 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	560 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	657 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	561 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	562 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	574 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	876 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	877 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	516 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	576 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	878 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	575 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	577 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	878 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	565 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	256 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	563 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	564 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	566 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	569 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	568 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	567 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	403 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	571 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	570 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	578 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	583 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	590 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	882 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	588 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	405 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	742 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	586 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 2
+			instant_build = yes
+		}
+	}
+	589 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	874 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+	824 = {
+		add_building_construction = {
+			type = infrastructure
+			level = 1
+			instant_build = yes
+		}
+	}
+
+
+	#more supply hubs for soviet siberia
+	219 = {
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 3065
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 9200
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 9213
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 6794
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 9691
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 6588
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 6538
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 7898
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 9453
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 7541
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 4337
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 3169
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 1243
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 1591
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 1668
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 1375
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 1726
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 1729
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 1659
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 12594
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 7822
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 4687
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 2923
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 10699
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 4812
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 12531
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 4716
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 4737
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 7835
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 12611
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 7785
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 1722
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 1807
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 7748
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 3753
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 11624
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 7868
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 7738
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 1714
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 10641
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 12549
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 4455
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 12683
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 1823
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 11170
+			instant_build = yes
+		}
+		add_building_construction = {
+			type = supply_node
+			level = 1
+			province = 10577
+			instant_build = yes
+		}
+	}
+}

@@ -1,0 +1,120 @@
+
+
+	available = {
+		is_subject = no
+		OR = {
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = {
+				527 = {
+					CONTROLLER = {
+						NOT = { tag = ROOT }
+						NOT = { is_in_faction_with = ROOT }
+					}
+				}
+				1089 = {
+					CONTROLLER = {
+						NOT = { tag = ROOT }
+						NOT = { is_in_faction_with = ROOT }
+					}
+				}
+			}
+			525 = {
+				CONTROLLER = {
+					NOT = { tag = ROOT }
+					NOT = { is_in_faction_with = ROOT }
+				}
+			}
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = {
+				1028 = {
+					CONTROLLER = {
+						NOT = { tag = ROOT }
+						is_in_faction_with = ROOT
+					}
+				}
+				1090 = {
+					CONTROLLER = {
+						NOT = { tag = ROOT }
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+			1029 = {
+				CONTROLLER = {
+					NOT = { tag = ROOT }
+					is_in_faction_with = ROOT
+				}
+			}
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = {
+				1030 = {
+					CONTROLLER = {
+						NOT = { tag = ROOT }
+						is_in_faction_with = ROOT
+					}
+				}
+				1086 = {
+					CONTROLLER = {
+						NOT = { tag = ROOT }
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = {
+				1031 = {
+					CONTROLLER = {
+						NOT = { tag = ROOT }
+						is_in_faction_with = ROOT
+					}
+				}
+				1087 = {
+					CONTROLLER = {
+						NOT = { tag = ROOT }
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = {
+				1082 = { # HoK: Jeolla, split from 1031
+					CONTROLLER = {
+						NOT = { tag = ROOT }
+						is_in_faction_with = ROOT
+					}
+				}
+				1088 = { # HoK: Jeolla, split from 1031
+					CONTROLLER = {
+						NOT = { tag = ROOT }
+						is_in_faction_with = ROOT
+					}
+				}
+			}
+			#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+			AND = {
+				1083 = { # HoK: Hwanghae, split from 527
+					CONTROLLER = {
+						NOT = { tag = ROOT }
+						NOT = { is_in_faction_with = ROOT }
+					}
+				}
+				1091 = { # HoK: Hwanghae, split from 527
+					CONTROLLER = {
+						NOT = { tag = ROOT }
+						NOT = { is_in_faction_with = ROOT }
+					}
+				}
+			}
+			1084 = { # HoK: Jeju, split from 1031
+				CONTROLLER = {
+					NOT = { tag = ROOT }
+					is_in_faction_with = ROOT
+				}
+			}
+		}
+		OR = {
+			controls_state = 716
+			controls_state = 328
+			controls_state = 717
+		}
+	}

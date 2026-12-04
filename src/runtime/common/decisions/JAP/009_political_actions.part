@@ -1,0 +1,105 @@
+
+
+political_actions = {
+
+	JAP_break_the_london_naval_treaty = {
+
+		icon = generic_break_treaty
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+
+		}
+
+		visible = {
+			has_idea = JAP_the_london_naval_treaty
+			has_completed_focus = JAP_join_the_london_naval_treaty
+		}
+
+		fire_only_once = yes
+
+
+		modifier = {
+
+		}
+
+		days_remove = 0
+		days_re_enable = 0
+
+		cost = 25
+
+		ai_will_do = {
+			factor = 0
+		}
+
+		complete_effect = {
+			remove_ideas = JAP_the_london_naval_treaty
+			FRA = { add_opinion_modifier = { target = ROOT modifier = JAP_broke_the_london_naval_treaty } }
+			USA = { add_opinion_modifier = { target = ROOT modifier = JAP_broke_the_london_naval_treaty } }
+			ENG = { add_opinion_modifier = { target = ROOT modifier = JAP_broke_the_london_naval_treaty } }
+			FRA = { remove_opinion_modifier = { target = ROOT modifier = JAP_join_the_london_naval_treaty } }
+			USA = { remove_opinion_modifier = { target = ROOT modifier = JAP_join_the_london_naval_treaty } }
+			ENG = { remove_opinion_modifier = { target = ROOT modifier = JAP_join_the_london_naval_treaty } }
+			remove_opinion_modifier = { target = FRA modifier = JAP_join_the_london_naval_treaty }
+			remove_opinion_modifier = { target = USA modifier = JAP_join_the_london_naval_treaty }
+			remove_opinion_modifier = { target = ENG modifier = JAP_join_the_london_naval_treaty }
+		}		
+	}
+
+	# Promote Hayao Tada to Lieutenant General
+	JAP_promote_hayao_tada_to_lieutenant_general_decision  = {
+
+		priority = 50
+
+		icon = GFX_decision_generic_army_support
+
+		ai_will_do = {
+			base = 250
+		}
+
+		allowed = {  
+			original_tag = JAP
+		}
+
+		visible = { 
+			NOT = { has_country_flag = JAP_promoted_hayao_tada_flag }
+		} 
+
+		available = {
+			has_civil_war = no
+			NOT = {
+				has_idea = JAP_military_strike_idea
+			}
+		}
+
+		days_remove = 35 
+
+		custom_cost_trigger = {
+			command_power > 24.9
+		}
+		custom_cost_text = ETH_build_local_resistance_force_cost
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -25 
+			}
+		}
+
+		modifier = {
+		}
+
+		remove_effect = {
+
+			custom_effect_tooltip = JAP_promote_hayao_tada_to_lieutenant_general_tt
+
+			hidden_effect = {
+				set_country_flag = JAP_promoted_hayao_tada_flag 
+			}
+		}
+
+	}
+
+}

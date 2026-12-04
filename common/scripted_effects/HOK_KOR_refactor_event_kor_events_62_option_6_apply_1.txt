@@ -1,0 +1,29 @@
+#20261203_kpopmodder: Separate event kor events 62 option 6 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_62_option_6_apply_1 = {
+	VIN = {
+		transfer_state = 671
+		transfer_state = 286
+		transfer_state = 741
+		transfer_state = 670
+		transfer_state = 1017
+		transfer_state = 1066
+		transfer_state = 1067
+		transfer_state = 1068
+		transfer_state = 1069
+
+		670 = { add_core_of = VIN }
+		741 = { add_core_of = VIN }
+		1067 = { add_core_of = VIN }
+		1068 = { add_core_of = VIN }
+		1069 = { add_core_of = VIN }
+
+		set_cosmetic_tag = VIN_indochina_democratic
+
+		add_timed_idea = {
+			idea = KOR_democrat_sponsored_by_korea
+			days = 720
+		}
+	}
+
+	KOR = { country_event = { id = kor_events.66 days = 1 }  puppet = VIN }
+}

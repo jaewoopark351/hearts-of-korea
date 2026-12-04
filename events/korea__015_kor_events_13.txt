@@ -1,0 +1,66 @@
+
+
+
+#Korea asks Japan or Manchukuo for manchuria (manschlus)
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.13
+	title = kor_events.13.t
+	desc = kor_events.13.d
+	picture = GFX_report_event_K002
+	
+	is_triggered_only = yes
+	
+	option = { #accept
+		name = kor_events.13.a
+		ai_chance = {
+			base = 10
+			modifier = {
+				factor = 0
+				HOK_KOR_refactor_event_kor_events_13_option_6_ai_modifier_2_conditions = yes
+
+			}
+			modifier = {
+				factor = 0
+				HOK_KOR_refactor_event_kor_events_13_option_6_ai_modifier_3_conditions = yes
+
+			}
+			modifier = {
+				factor = 0
+				HOK_KOR_refactor_event_kor_events_13_option_6_ai_modifier_4_conditions = yes
+
+			}
+		}
+		HOK_KOR_refactor_event_kor_events_13_option_6_apply_1 = yes
+
+	}
+	
+	option = { #refuse
+		name = kor_events.13.b
+		ai_chance = {
+			base = 90
+			modifier = {
+				factor = 0.5
+				HOK_KOR_refactor_event_kor_events_13_option_7_ai_modifier_2_conditions = yes
+
+			}
+			modifier = {
+				factor = 0
+				HOK_KOR_refactor_event_kor_events_13_option_7_ai_modifier_3_conditions = yes
+
+			}
+			modifier = {
+				factor = 0
+				HOK_KOR_refactor_event_kor_events_13_option_7_ai_modifier_4_conditions = yes
+
+			}
+			modifier = {
+				factor = 0
+				HOK_KOR_refactor_event_kor_events_13_option_7_ai_modifier_5_conditions = yes
+
+			}
+		}
+		HOK_KOR_refactor_event_kor_events_13_option_7_apply_1 = yes
+
+	}
+}

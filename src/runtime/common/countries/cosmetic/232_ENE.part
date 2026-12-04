@@ -1,0 +1,6 @@
+
+
+ENE = {
+	color = rgb { 46 80 144 }
+	color_ui = rgb { 46 80 144 }
+}

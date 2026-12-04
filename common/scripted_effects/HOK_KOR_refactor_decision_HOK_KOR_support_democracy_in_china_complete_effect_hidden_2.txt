@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate decision HOK KOR support democracy in china complete effect hidden 2 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_support_democracy_in_china_complete_effect_hidden_2 = {
+	#20261119_kpopmodder: Fund all currently existing shared targets together without reviving or retroactively adding countries.
+	every_country = {
+		limit = { HOK_KOR_is_chinese_democratic_support_target = yes }
+		add_timed_idea = { idea = KOR_democrat_sponsored_by_korea days = 180 }
+	}
+}

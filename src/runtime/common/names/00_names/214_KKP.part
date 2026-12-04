@@ -1,0 +1,19 @@
+
+
+#Karakalpakstan
+KKP = {
+	male = {
+		names = {
+			Baltabay Gargabay Kozybagar Kuuat Kylyshbay Nayzabay Orak Paluan Qasim Shagalbay Tenizbay Tursyn Zhylkyaydar Abdul Alisher Aziz Bahrom Dilshod Eldor Farruh Farrux Islom Jamshid Jasur Javohir Kamoliddin Mansur Mahmud Muhammad Ruslan Sherzod Shikhrat Temur Timur Umid
+		}
+	}
+	female = {
+		names = {
+			Aysary Biybisara Geukher Khinzigul Kunsuluu Miyirgul Suluu Syrga Ugylzhan Umida Yulduz
+ }
+	}
+	surnames = {
+		Abdulayev Abdulin Adullayev Abdulov Babayev Burkhanov Hasanov Ibragimov Karimov Karimova Khodzhayev Mamazulunov Mustafin Nabiyev Niyazov Sabirov Sadykov Tagaev “Yo,Idoshev” Yusupov
+	}
+	callsigns = {  }
+}

@@ -1,0 +1,14 @@
+#20261203_kpopmodder: Separate decision HOK KOR cndp develop jeollabuk remove effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_cndp_develop_jeollabuk_remove_effect_apply_1 = {
+	if = {
+		limit = {
+			HOK_KOR_cndp_jeollabuk_territory_trigger = yes
+		}
+		1082 = {
+			if = { limit = { HOK_KOR_cndp_below_large_town_trigger = yes } set_state_category = large_town }
+			add_resource = { type = coal amount = 1 }
+			add_victory_points = { province = 13429 value = 1 }
+			set_state_flag = HOK_KOR_cndp_developed_v1
+		}
+	}
+}

@@ -1,0 +1,22 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+	country = { 
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		
+		KOR_american_economic_aid = {
+			picture = generic_foreign_capital
+			
+			allowed = {
+				original_tag = KOR
+			}
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.07
+			}
+		}
+		
+		
+	}
+}

@@ -1,0 +1,69 @@
+
+
+###  ### #   #  ##   ##  ###   ##  ### ###  ##       ##   ##  #  # ###  
+#  # #   ## ## #  # #  # #  # #  #  #   #  #  #     #  # #  # #  # #  # 
+#  # ##  # # # #  # #    ###  ####  #   #  #        #    #  # #  # ###  
+#  # #   #   # #  # #  # #  # #  #  #   #  #  #     #  # #  # #  # #    
+###  ### #   #  ##   ##  #  # #  #  #  ###  ##       ##   ##   ##  #    
+
+#Democratic Coup event
+country_event = {
+	id = wtt_japan.114
+	title = wtt_japan.114.t
+	desc = wtt_japan.114.desc
+	picture = GFX_report_event_japanese_soldiers_02
+
+	is_triggered_only = yes
+	
+	option = {
+		name = wtt_japan.114.a
+		if = {
+			limit = {
+				MAN = { is_subject_of = ROOT }
+			}
+			set_autonomy = { target = MAN autonomy_state = autonomy_free }
+			if = {
+				limit = {
+					MEN = { is_subject_of = ROOT }
+				}
+				MAN = { puppet = MEN }
+			}
+			MAN = {
+				set_cosmetic_tag = MAN_kwantung_army
+				hidden_effect = {
+					set_country_flag = MAN_kwantung_army_took_control_flag
+				}
+			}
+		}
+		if = {
+			limit = {
+				MAN = { has_idea = MAN_kwantung_veto }
+			}
+			MAN = { remove_ideas = MAN_kwantung_veto }
+		}
+		if = {
+			limit = {
+				KOR = { is_subject_of = ROOT }
+			}
+			set_autonomy = { target = KOR autonomy_state = autonomy_free }
+			KOR = {
+				retire_character = KOR_jiro_minami
+			}
+
+		}
+		add_popularity = { ideology = democratic popularity = 0.1 }
+		start_civil_war = {
+			ruling_party = democratic
+			ideology = fascism
+			size = 0.5
+		}
+		if = {
+			limit = {
+				any_controlled_state = {
+					is_core_of = KOR
+				}
+			}
+			release = KOR
+		}
+	}
+}

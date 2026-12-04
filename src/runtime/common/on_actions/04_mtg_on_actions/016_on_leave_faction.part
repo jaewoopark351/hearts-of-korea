@@ -1,0 +1,19 @@
+
+	# FROM is the faction Leader, ROOT is the country leaving the faction 
+	on_leave_faction = {
+		effect = {
+			if = {
+				limit = { 
+					original_tag = HOL
+					has_country_flag = HOL_joined_germany_flag
+				}
+				FROM = {
+					create_wargoal = {
+						type = take_state_focus
+						target = ROOT
+						generator = { 7 }
+					}
+				}
+			}
+		}
+	}

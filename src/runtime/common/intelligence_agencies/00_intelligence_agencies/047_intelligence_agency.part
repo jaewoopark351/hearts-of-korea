@@ -1,0 +1,14 @@
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_AUS_evidenzbureau
+	names = { "Evidenzbureau" }
+
+	default = {
+		tag = AUS
+	}
+	available = {
+		original_tag = AUS
+	}
+}

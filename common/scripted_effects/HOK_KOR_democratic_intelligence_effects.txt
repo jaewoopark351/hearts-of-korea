@@ -1,4 +1,5 @@
 #20261118_kpopmodder: Scale Japanese democratic revolt assets to current support without altering the Korean intervention chain.
+#20261203_kpopmodder: Keep this stable helper contract in its own responsibility file.
 HOK_KOR_japanese_democratic_uprising = {
 	set_temp_variable = { HOK_KOR_japanese_democratic_revolt_share = party_popularity@democratic }
 	clamp_temp_variable = {
@@ -15,8 +16,7 @@ HOK_KOR_japanese_democratic_uprising = {
 		set_cosmetic_tag = KJP_democratic
 		load_focus_tree = generic_focus
 		KOR = {
-			add_to_faction = PREV
-			add_to_war = { targeted_alliance = PREV enemy = JAP hostility_reason = asked_to_join }
+			HOK_KOR_refactor_japanese_democratic_revolt_korean_intervention = yes
 		}
 	}
 }

@@ -1,0 +1,20 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+	country = { 
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		
+		KOR_jaebeol = {
+			picture = man_five_year_plan_industry
+			allowed = {
+				always = no
+			}
+			
+			modifier = {
+				industrial_capacity_factory = 0.20
+			}
+		}
+		
+		
+	}
+}

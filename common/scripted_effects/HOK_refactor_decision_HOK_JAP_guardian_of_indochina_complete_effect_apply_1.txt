@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate decision HOK JAP guardian of indochina complete effect apply 1 without changing caller scope or effect order.
+HOK_refactor_decision_HOK_JAP_guardian_of_indochina_complete_effect_apply_1 = {
+	FRA = {
+		country_event = { id = wtt_japan.1 hours = 3 }
+	}
+}

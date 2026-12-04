@@ -1,0 +1,13 @@
+	IF = {
+		limit = {
+			has_border_war_between = {
+				attacker = 1090
+				defender = 408
+			}
+		}
+		finalize_border_war = {
+			attacker_win = yes
+			attacker = 1090
+			defender = 408
+		}
+	}

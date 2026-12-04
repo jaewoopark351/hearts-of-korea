@@ -1,0 +1,35 @@
+#20261203_kpopmodder: Separate event kor events 2 option 6 apply 3 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_2_option_6_apply_3 = {
+	random_other_country = {
+		limit = {
+			original_tag = KOR
+			has_government = democratic
+		}
+		load_oob = "KOR_Korean_Civil_War_democratic"
+		remove_ideas = KOR_legacy_of_resistance
+	}
+
+	KOR_provisional_peoples_committee = {
+		add_country_leader_role = {
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = stalinism
+			}
+			promote_leader = yes
+		}
+	}
+
+	add_field_marshal_role = {
+		character = KOR_Wonbong_Kim
+		traits = { infantry_officer trait_cautious militias_officer }
+		skill = 3
+		attack_skill = 3
+		defense_skill = 1
+		planning_skill = 4
+		logistics_skill = 2
+	}
+
+	KOR_Gyungcheon_Kim = {
+		promote_leader = yes
+	}
+}

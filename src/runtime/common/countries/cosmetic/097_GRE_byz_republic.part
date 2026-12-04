@@ -1,0 +1,6 @@
+
+
+GRE_byz_republic = {
+	color = rgb { 93 181 227 }
+	color_ui = rgb { 93 181 227 }
+}

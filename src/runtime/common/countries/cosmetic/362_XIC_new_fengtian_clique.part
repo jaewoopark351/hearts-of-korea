@@ -1,0 +1,6 @@
+
+
+XIC_new_fengtian_clique = {
+	color = rgb { 237 179 18 }
+	color_ui = rgb { 224 139 5 }
+}

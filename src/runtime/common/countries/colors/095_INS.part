@@ -1,0 +1,6 @@
+
+
+INS = {
+	color = rgb { 252 57 50 }
+	color_ui = rgb { 252 57 50 }
+}

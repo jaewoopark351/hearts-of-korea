@@ -1,0 +1,18 @@
+
+
+#20260909_kpopmodder: 1.19.2의 확대된 명단이 아니라 원작 HoK의 장교 8명만 만주로 이동시킵니다.
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = hok_jap_democratic.3
+	title = hok_jap_democratic.3.t
+	desc = hok_jap_democratic.3.d
+	picture = GFX_report_event_japanese_officers
+	is_triggered_only = yes
+
+	option = {
+		name = hok_jap_democratic.3.a
+		ai_chance = { base = 10 }
+		HOK_refactor_event_hok_jap_democratic_3_option_6_apply_1 = yes
+
+	}
+}

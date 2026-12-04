@@ -1,0 +1,6 @@
+
+
+CAT_aragon = {
+	color = rgb { 166 68 72 }
+	color_ui = rgb { 166 68 72 }
+}

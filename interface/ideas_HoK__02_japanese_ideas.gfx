@@ -1,0 +1,11 @@
+#20261203_kpopmodder: Separate independent presentation responsibilities while preserving sprite IDs, assets and block order.
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_jap_joint_staff_office"
+		texturefile = "gfx/interface/ideas/idea_jap_joint_staff_office.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_jap_tachikawa"
+		texturefile = "gfx/interface/ideas/idea_jap_tachikawa.dds"
+	}
+}

@@ -1,0 +1,24 @@
+
+
+    # Create a Korean puppet in North Korea.
+    SOV_puppet_n_korea = {
+        peace_action_type = { puppet }
+        enable = {
+            FROM.FROM.FROM = {
+                #20261107_kpopmodder: Preserve the old Korean region across its split successors.
+                OR = { state = 527 state = 1089 }
+                #20261107_kpopmodder: Preserve the old Korean region across its split successors.
+                OR = { state = 1028 state = 1090 }
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				OR = { state = 1083 state = 1091 } # HoK: Hwanghae
+            }
+            FROM = {
+                original_tag = KOR
+            }
+            ROOT = {
+                original_tag = SOV
+                has_government = communism
+            }
+        }
+        ai_desire = 100 
+    }

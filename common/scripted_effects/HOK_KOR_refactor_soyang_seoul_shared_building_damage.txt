@@ -1,0 +1,16 @@
+#20261203_kpopmodder: Separate soyang seoul shared building damage without changing caller scope or effect order.
+HOK_KOR_refactor_soyang_seoul_shared_building_damage = {
+	#20261031_kpopmodder: Skip absent shared buildings while preserving the existing Soyang damage amounts.
+	if = {
+		limit = { infrastructure > 0 }
+		damage_building = { type = infrastructure damage = 1 }
+	}
+	if = {
+		limit = { industrial_complex > 0 }
+		damage_building = { type = industrial_complex damage = 0.5 }
+	}
+	if = {
+		limit = { arms_factory > 0 }
+		damage_building = { type = arms_factory damage = 0.5 }
+	}
+}

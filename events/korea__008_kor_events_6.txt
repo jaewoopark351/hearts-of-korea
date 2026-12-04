@@ -1,0 +1,20 @@
+
+	
+	
+#situatuon of airforce
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.6
+	title = kor_events.6.t
+	desc = kor_events.6.d
+	picture = GFX_report_event_fighters
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kor_events.6.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}

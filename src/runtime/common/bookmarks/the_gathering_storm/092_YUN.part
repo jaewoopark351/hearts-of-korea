@@ -1,0 +1,18 @@
+
+		YUN = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = {
+				YUN_rally_around_long_yun
+				YUN_the_democratic_fortress
+				YUN_strengthen_burmic_ties
+			}
+		}

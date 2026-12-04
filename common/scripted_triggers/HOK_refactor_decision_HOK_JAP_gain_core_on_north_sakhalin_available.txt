@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate decision HOK JAP gain core on north sakhalin available without changing caller scope or effect order.
+HOK_refactor_decision_HOK_JAP_gain_core_on_north_sakhalin_available = {
+	is_subject = no
+	controls_state = 655
+}

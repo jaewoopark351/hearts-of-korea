@@ -1,0 +1,123 @@
+#20261203_kpopmodder: Separate startup finnppong on actions FIN 01 122 railways without changing caller scope or effect order.
+HOK_refactor_startup_finnppong_on_actions_FIN_01_122_railways = {
+	#more railways for finn
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 3187 6052 9176 9078 2994 11159  }
+		start_province = 3187
+		target_province = 11159
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 6146 7 6098 11054 11096 36 11045 3189  }
+		start_province = 6146
+		target_province = 3189
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 6146 11024 6134 3073 6045 3156 11030 3107 6142 103 6061 11104 9089 76 11077 3040 6079 3082 3058 11050 }
+		start_province = 6146
+		target_province = 11050
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 3134 11183 6117 9140 11142 9116 3097 6061 }
+		start_province = 3134
+		target_province = 6061
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 11125 124 6087 11204 11167 6142 }
+		start_province = 11125
+		target_province = 6142
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 11050 91 3145 192 }
+		start_province = 11050
+		target_province = 192
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 118 3173 6200 109 3003 9211 11102 190 6155 192 }
+		start_province = 118
+		target_province = 192
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 6155 9126 6214 173 6111 9208 9069 3098 11173 115 6038 }
+		start_province = 6155
+		target_province = 6038
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 3094 3059 }
+		start_province = 3094
+		target_province = 3059
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 9096 11176 9296 }
+		start_province = 9096
+		target_province = 9296
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 3094 6184 11101 137 53 }
+		start_province = 3094
+		target_province = 53
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 11037 6136 3093 9216 3096 21 3022 }
+		start_province = 11037
+		target_province = 3022
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 147 9138 6195 3070 6093 156 9193 9117 }
+		start_province = 147
+		target_province = 9117
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 6093 9182 3005 6123 202 6207 11118 9139 }
+		start_province = 6093
+		target_province = 9139
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 3156 197 9123 3121 }
+		start_province = 3156
+		target_province = 3121
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 9233 3115 3153 6179 3156 }
+		start_province = 9233
+		target_province = 3156
+	}
+	build_railway = {
+		level = 2
+		build_only_on_allied = no
+		path = { 11380 11390 3229 299 329 11215 }
+		start_province = 11380
+		target_province = 11215
+	}
+}

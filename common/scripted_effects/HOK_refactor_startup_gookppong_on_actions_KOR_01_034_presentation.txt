@@ -1,0 +1,30 @@
+#20261203_kpopmodder: Separate startup gookppong on actions KOR 01 034 presentation without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_on_actions_KOR_01_034_presentation = {
+	set_province_name = { id = 11771 name = VICTORY_POINTS_KR_11771 }
+	set_province_name = { id = 4572 name = VICTORY_POINTS_KR_4572 }
+	set_province_name = { id = 10433 name = VICTORY_POINTS_KR_10433 }
+	set_province_name = { id = 1150 name = VICTORY_POINTS_KR_1150 }
+	set_province_name = { id = 6981 name = VICTORY_POINTS_KR_6981 }
+	set_province_name = { id = 7663 name = VICTORY_POINTS_KR_7663 }
+	set_province_name = { id = 964 name = VICTORY_POINTS_KR_964 }
+	set_province_name = { id = 9835 name = VICTORY_POINTS_KR_9835 }
+	set_province_name = { id = 9897 name = VICTORY_POINTS_KR_9897 }
+	set_province_name = { id = 6964 name = VICTORY_POINTS_KR_6964 }
+	set_province_name = { id = 944 name = VICTORY_POINTS_KR_944 }
+	set_province_name = { id = 11781 name = VICTORY_POINTS_KR_11781 }
+	set_province_name = { id = 13150 name = VICTORY_POINTS_KR_13150 }
+	set_province_name = { id = 4506 name = VICTORY_POINTS_KR_4506 }
+	set_province_name = { id = 7613 name = VICTORY_POINTS_KR_7613 }
+	set_province_name = { id = 7832 name = VICTORY_POINTS_KR_7832 }
+	set_province_name = { id = 10463 name = VICTORY_POINTS_KR_10463 }
+	set_province_name = { id = 1732 name = VICTORY_POINTS_KR_1732 }
+	set_province_name = { id = 12482 name = VICTORY_POINTS_KR_12482 }
+	set_province_name = { id = 4633 name = VICTORY_POINTS_KR_4633 }
+	set_province_name = { id = 9885 name = VICTORY_POINTS_KR_9885 }
+	set_province_name = { id = 930 name = VICTORY_POINTS_KR_930 }
+	set_province_name = { id = 1776 name = VICTORY_POINTS_KR_1776 }
+	set_province_name = { id = 987 name = VICTORY_POINTS_KR_987 }
+	set_province_name = { id = 7633 name = VICTORY_POINTS_KR_7633 }
+	set_province_name = { id = 11801 name = VICTORY_POINTS_KR_11801 }
+	set_province_name = { id = 6837 name = VICTORY_POINTS_KR_6837 }
+}

@@ -1,0 +1,6 @@
+
+
+TUR_GREATER_TURKEY_democratic = {
+	color = rgb { 227 10 23 }
+	color_ui = rgb { 227 10 23 }
+}

@@ -1,0 +1,6 @@
+
+
+SLV_AUS_danubian_state = {
+	color = rgb { 224  228  255 }
+	color_ui = rgb { 224  228  255 }
+}

@@ -1,0 +1,18 @@
+
+		PRC = {
+			minor = yes
+			history = "PRC_GATHERING_STORM_DESC"
+			required_dlc = { "No Compromise, No Surrender" }
+			ideology = communism
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_central_committee_1936_fake
+				PRC_the_chinese_red_army_1936_fake
+				PRC_agrarian_society_1936_fake
+			}
+			focuses = {
+				PRC_raid_weapon_depots
+				PRC_hundred_regiments_offensive
+				PRC_rural_recruitment
+			}
+		}

@@ -1,0 +1,6 @@
+
+
+CZE_great_moravia = {
+	color = rgb { 245 135 45 }
+	color_ui = rgb { 245 135 45 }
+}

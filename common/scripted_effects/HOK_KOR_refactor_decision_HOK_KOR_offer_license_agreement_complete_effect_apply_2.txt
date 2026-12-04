@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate decision HOK KOR offer license agreement complete effect apply 2 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_offer_license_agreement_complete_effect_apply_2 = {
+	FROM = {
+		set_country_flag = { flag = HOK_KOR_license_offer_cooldown value = 1 days = 180 }
+		country_event = { id = HOK_KOR_democratic_expansion.4 hours = 6 }
+	}
+}

@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate event HOK KOR CIVIC 2 option 8 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_HOK_KOR_CIVIC_2_option_8_apply_1 = {
+	add_political_power = -75
+	add_to_variable = { HOK_KOR_procurement_corruption = -5 tooltip = HOK_KOR_procurement_corruption_change_tt }
+	add_to_variable = { HOK_KOR_civic_influence = 5 tooltip = HOK_KOR_civic_influence_change_tt }
+}

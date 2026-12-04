@@ -1,0 +1,19 @@
+
+
+#situation of army
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.4
+	title = kor_events.4.t
+	desc = kor_events.4.d
+	picture = GFX_report_event_K002
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kor_events.4.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}

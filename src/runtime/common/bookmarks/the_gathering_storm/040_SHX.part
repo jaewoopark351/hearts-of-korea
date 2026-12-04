@@ -1,0 +1,19 @@
+		
+		# Check bottom for SHX with NCNS
+		"SHX"={
+			minor = yes
+			available = { NOT = { has_dlc = "No Compromise, No Surrender" } }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = fascism
+			version = base_game
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = {
+				CHI_join_the_republican_government
+				CHI_provoke_border_clashes
+				CHI_join_the_chinese_soviet
+			}
+		}

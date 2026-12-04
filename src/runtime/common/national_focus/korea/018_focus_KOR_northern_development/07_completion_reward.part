@@ -1,0 +1,16 @@
+
+		#20261110_kpopmodder: Restore the original three shared slots in each Pyeongan and Hamgyeong successor.
+		completion_reward = {
+			527 = {
+					add_extra_state_shared_building_slots = 3
+			}
+			1089 = {
+					add_extra_state_shared_building_slots = 3
+			}
+			1028 = {
+					add_extra_state_shared_building_slots = 3
+			}
+			1090 = {
+					add_extra_state_shared_building_slots = 3
+			}
+		}

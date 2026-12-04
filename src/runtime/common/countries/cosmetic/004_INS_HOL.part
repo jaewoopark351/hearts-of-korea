@@ -1,0 +1,6 @@
+
+
+INS_HOL = {
+    color = rgb { 176 90 70 }
+    color_ui = rgb { 176 90 70 }
+}

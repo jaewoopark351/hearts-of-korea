@@ -1,0 +1,9 @@
+#20261203_kpopmodder: Separate us defense stationing bilateral spirits without changing caller scope or effect order.
+HOK_KOR_refactor_us_defense_stationing_bilateral_spirits = {
+	remove_ideas = HOK_KOR_us_defense_cost_sharing_1
+	add_ideas = HOK_KOR_us_defense_cost_sharing_2
+	USA = {
+		remove_ideas = HOK_KOR_korean_defense_contribution_1
+		add_ideas = HOK_KOR_korean_defense_contribution_2
+	}
+}

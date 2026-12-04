@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate civic sync clamp saved values without changing caller scope or effect order.
+HOK_KOR_refactor_civic_sync_clamp_saved_values = {
+	clamp_variable = { var = HOK_KOR_chaebol_influence min = 0 max = 100 }
+	clamp_variable = { var = HOK_KOR_civic_influence min = 0 max = 100 }
+	clamp_variable = { var = HOK_KOR_procurement_corruption min = 0 max = 100 }
+	clamp_variable = { var = HOK_KOR_institutional_capture min = 0 max = 100 }
+}

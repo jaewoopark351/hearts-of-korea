@@ -1,0 +1,20 @@
+#20261203_kpopmodder: Separate chinese government select founding territory without changing caller scope or effect order.
+HOK_KOR_refactor_chinese_government_select_founding_territory = {
+	if = {
+		limit = { 597 = { has_state_flag = HOK_KOR_chinese_government_candidate } }
+		597 = { HOK_KOR_chinese_government_select_state = yes }
+	}
+	if = {
+		limit = { 743 = { has_state_flag = HOK_KOR_chinese_government_candidate } }
+		743 = { HOK_KOR_chinese_government_select_state = yes }
+	}
+	#20261119_kpopmodder: Integrate every eligible Shandong-owned mainland state as founding territory before support-based expansion.
+	every_state = {
+		limit = {
+			has_state_flag = HOK_KOR_chinese_government_candidate
+			NOT = { has_state_flag = HOK_KOR_chinese_government_selected }
+			owner = { tag = SND }
+		}
+		HOK_KOR_chinese_government_select_state = yes
+	}
+}

@@ -1,0 +1,29 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+	country = { 
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		
+		KOR_gold_exports = {
+		
+			allowed = {
+				original_tag = KOR
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			picture = SPR_seize_the_gold_reserves
+			
+			modifier = {
+				consumer_goods_factor = -0.10
+			}
+		}
+		
+		
+	}
+}

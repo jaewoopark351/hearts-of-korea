@@ -1,0 +1,15 @@
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_IRQ_DGMI 
+	names = { "Mudiriyyat al-Istikhabarat al-'Askariyya al-'Amma" } 
+	
+	default = { 
+		tag = IRQ 
+		has_war = yes
+	} 
+	available = { 
+		original_tag = IRQ 
+	}
+}

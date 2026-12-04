@@ -1,0 +1,6 @@
+
+
+BLI = {
+	color = rgb { 76 199 230 }
+	color_ui = rgb { 76 199 230 }
+}

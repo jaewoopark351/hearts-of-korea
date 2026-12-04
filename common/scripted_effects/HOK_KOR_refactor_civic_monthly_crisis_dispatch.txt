@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate civic monthly crisis dispatch without changing caller scope or effect order.
+HOK_KOR_refactor_civic_monthly_crisis_dispatch = {
+	if = {
+		limit = { HOK_KOR_prosecutor_crisis_eligible = yes }
+		set_country_flag = HOK_KOR_prosecutor_crisis_pending
+		country_event = { id = HOK_KOR_CIVIC.20 days = 1 }
+	}
+}

@@ -1,0 +1,13 @@
+#20261203_kpopmodder: Separate research land scientist training without changing caller scope or effect order.
+HOK_KOR_refactor_research_land_scientist_training = {
+	if = {
+		limit = {
+			has_character = KOR_Yonggwan_Kim
+			NOT = { has_country_flag = HOK_KOR_land_scientist_training_awarded }
+		}
+		KOR_Yonggwan_Kim = {
+			add_scientist_level = { specialization = specialization_land level = 1 }
+		}
+		set_country_flag = HOK_KOR_land_scientist_training_awarded
+	}
+}

@@ -1,0 +1,6 @@
+
+
+hispaniola = {
+	color = rgb { 51 51 204 }
+	color_ui = rgb { 26 26 101 }
+}

@@ -1,0 +1,19 @@
+#20261203_kpopmodder: Separate decision KOR liberation of pamanyungan available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_liberation_of_pamanyungan_available = {
+	has_completed_focus = KOR_asian_independence_support
+	has_government = democratic
+	controls_state = 522
+	controls_state = 520
+	controls_state = 519
+	controls_state = 521
+	controls_state = 285
+	controls_state = 517
+	controls_state = 518
+	controls_state = 674
+	controls_state = 870
+	controls_state = 871
+	controls_state = 872
+	controls_state = 873
+	controls_state = 1074
+	controls_state = 1075
+}

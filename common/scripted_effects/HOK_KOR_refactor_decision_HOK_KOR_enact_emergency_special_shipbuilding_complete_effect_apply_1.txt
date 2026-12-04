@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision HOK KOR enact emergency special shipbuilding complete effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_enact_emergency_special_shipbuilding_complete_effect_apply_1 = {
+	add_timed_idea = { idea = HOK_KOR_emergency_special_shipbuilding days = 180 }
+}

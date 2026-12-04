@@ -1,0 +1,10 @@
+#20261203_kpopmodder: Separate decision KOR admission vladivostok to the federation complete effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_admission_vladivostok_to_the_federation_complete_effect_apply_1 = {
+	408 = { 
+		add_core_of = ROOT
+		set_state_name = STATE_KR_408
+	}
+	set_province_name = { id = 957 name = VICTORY_POINTS_KR_957 }
+	set_province_name = { id = 6989 name = VICTORY_POINTS_KR_6989 }
+	set_province_name = { id = 6961 name = VICTORY_POINTS_KR_6961 }
+}

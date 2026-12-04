@@ -1,0 +1,10 @@
+#20261203_kpopmodder: Separate event kor events 16 option 6 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_16_option_6_apply_1 = {
+	JAP = {
+		create_wargoal = {
+			type = take_state_focus
+			target = KOR
+			generator = { 525 }	#Gyeonggi
+		}
+	}
+}

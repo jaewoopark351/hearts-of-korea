@@ -1,0 +1,15 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_jap
+	names = { "G-2 Department" "Section 3" }
+	
+	default = { 
+		tag = JAP 
+		NOT = {
+			has_completed_focus = JAP_establish_the_gunbatsu
+		}
+	}
+	available = { original_tag = JAP }
+}

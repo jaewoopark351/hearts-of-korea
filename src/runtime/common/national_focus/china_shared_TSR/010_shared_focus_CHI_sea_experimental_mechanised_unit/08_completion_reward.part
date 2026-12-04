@@ -1,0 +1,14 @@
+
+
+	completion_reward = {
+
+		custom_effect_tooltip = CHI_experimental_mechanised_unit_effect
+
+		#20261203_kpopmodder: Separate procurement subsidy policy from hidden equipment delivery.
+		HOK_CHI_focus_grant_mechanised_subsidy = yes
+
+		hidden_effect = {
+			#20261203_kpopmodder: Keep equipment and formation delivery inside the existing hidden-effect boundary.
+			HOK_CHI_focus_deliver_mechanised_equipment = yes
+		}
+	}

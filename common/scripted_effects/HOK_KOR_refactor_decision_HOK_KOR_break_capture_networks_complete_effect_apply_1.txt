@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision HOK KOR break capture networks complete effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_break_capture_networks_complete_effect_apply_1 = {
+	set_country_flag = HOK_KOR_capture_reform_active add_stability = -0.05
+}

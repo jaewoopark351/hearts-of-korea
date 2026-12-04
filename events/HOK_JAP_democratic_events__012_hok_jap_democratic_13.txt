@@ -1,0 +1,21 @@
+
+
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = hok_jap_democratic.13
+	title = hok_jap_democratic.13.t
+	desc = hok_jap_democratic.13.d
+	picture = GFX_report_event_jap_rok_jpn_talks
+	is_triggered_only = yes
+
+	option = {
+		name = hok_jap_democratic.13.a
+		ai_chance = { base = 10 }
+		HOK_refactor_event_hok_jap_democratic_13_option_6_apply_1 = yes
+
+	}
+	option = {
+		name = hok_jap_democratic.13.b
+		ai_chance = { base = 0 }
+	}
+}

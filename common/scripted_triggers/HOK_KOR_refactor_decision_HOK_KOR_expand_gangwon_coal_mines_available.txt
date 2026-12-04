@@ -1,0 +1,10 @@
+#20261203_kpopmodder: Separate decision HOK KOR expand gangwon coal mines available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_expand_gangwon_coal_mines_available = {
+	has_capitulated = no
+	has_tech = construction2
+	num_of_civilian_factories_available_for_projects > 8
+	1029 = {
+		is_owned_by = ROOT
+		is_fully_controlled_by = ROOT
+	}
+}

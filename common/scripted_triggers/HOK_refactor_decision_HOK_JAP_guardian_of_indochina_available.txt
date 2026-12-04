@@ -1,0 +1,16 @@
+#20261203_kpopmodder: Separate decision HOK JAP guardian of indochina available without changing caller scope or effect order.
+HOK_refactor_decision_HOK_JAP_guardian_of_indochina_available = {
+	FRA = {
+		NOT = { has_war_with = ROOT }
+		OR = {
+			has_full_control_of_state = 670
+			has_full_control_of_state = 671
+			has_full_control_of_state = 286
+			has_full_control_of_state = 741
+			has_full_control_of_state = 1066
+			has_full_control_of_state = 1067
+			has_full_control_of_state = 1068
+			has_full_control_of_state = 1069
+		}
+	}
+}

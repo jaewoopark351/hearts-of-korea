@@ -1,0 +1,13 @@
+#20261203_kpopmodder: Separate decision KOR assemble rokrf gyeonggi remove effect hidden 2 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_assemble_rokrf_gyeonggi_remove_effect_hidden_2 = {
+	525 = {	#Gyeonggi
+		create_unit = {
+		    division = "name = \"Je 1 Yugyeok-Yeodan 'Gyeonggi'\" division_template = \"Yugyeok-Yeodan\" start_experience_factor = 0.3 start_equipment_factor = 1"
+		    owner = ROOT
+		}
+		create_unit = {
+		    division = "name = \"Je 2 Yugyeok-Yeodan 'Gyeonggi'\" division_template = \"Yugyeok-Yeodan\" start_experience_factor = 0.3 start_equipment_factor = 1"
+		    owner = ROOT
+		}
+	}
+}

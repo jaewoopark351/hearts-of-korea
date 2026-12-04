@@ -1,5 +1,11 @@
 # 다이어그램 유지·갱신 안내
 
+## 책임별 소스 분리 후속 기록 2026년 12월 3일
+
+[편집 원본 안내](../HOK_RUNTIME_SOURCE_LAYOUT.md)와 [이관 인덱스](../data/HOK_RUNTIME_SOURCE_INDEX.json)를 연결하고, D01의 원본→manifest/조립기→엔진 출력 관계 및 D05의 등록→처리 helper 관계를 갱신했다. D18 본문은 지도자 처리의 실제 이관 위치를 연결했다. D01·D05는 항상 다크 설정으로 실제 렌더하고 시각 확인했으며, 원본은 각 Markdown의 Mermaid 블록에 유지한다. 외부 렌더 자료는 `C:\hoi\test\project-refactor-20261203\diagrams\`에 있다.
+
+그 밖의 중점 선행·배치, 국가/인물 관계, 지도/State·저장 관계 도표는 기존 ID·지리·효과 순서가 유지되어 의도적으로 유지했다. State 이미지·갤러리·manifest도 재생성하지 않았다. 소스 검사·엔진 로드와 실제 UI/진행/저장 미검증은 [구현 기록](../incidents/2026-12-03-project-refactoring.md)에서 구분한다. 이전 날짜의 실행·렌더 기록은 당시 기준으로 보존한다.
+
 기준: **2026-11-19**. 이 문서는 코드 변경 시 **영향받는 그림과 근거를 함께 찾는 절차**다. 최초 도표는 `feat/korean-focus-expansion-ai` / `0c19f58` 및 당시 미커밋 소스를 읽어 작성했다. 문서화 요청은 게임 코드 수정·검사 도구·렌더러 설치·게임 실행·커밋·배포를 승인하지 않는다.
 
 **현재 표시 규칙은 항상 다크 모드다.** README·Markdown 이미지·Mermaid 원본/미리보기·갤러리·SVG/PNG 내보내기에 모두 적용한다. 관련 작업 전에는 [다이어그램 스킬](../../.agents/skills/hok-architecture-diagrams/SKILL.md)과 [항상 다크 후속 기록](#always-dark-diagrams-20261119)을 읽는다. 아래 라이트 제공·전환 기록은 이전 단계의 이력이다.

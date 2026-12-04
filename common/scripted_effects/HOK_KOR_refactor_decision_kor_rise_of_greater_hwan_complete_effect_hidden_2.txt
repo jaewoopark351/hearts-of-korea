@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate decision kor rise of greater hwan complete effect hidden 2 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_kor_rise_of_greater_hwan_complete_effect_hidden_2 = {
+	news_event = { id = newsk.19 hours = 6 }
+	KOR = { set_global_flag = kor_superevent_globalflag_03 }
+}

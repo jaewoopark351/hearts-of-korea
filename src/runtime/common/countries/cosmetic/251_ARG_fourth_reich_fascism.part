@@ -1,0 +1,6 @@
+
+
+ARG_fourth_reich_fascism = {
+	color = rgb { 106  119  89  }
+	color_ui = rgb { 106  119  89  }
+}

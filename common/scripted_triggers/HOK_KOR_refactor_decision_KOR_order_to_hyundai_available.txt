@@ -1,0 +1,10 @@
+#20261203_kpopmodder: Separate decision KOR order to hyundai available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_order_to_hyundai_available = {
+	OR = {
+		has_completed_focus = HOK_KOR_civic_chaebol_cooperation
+		has_country_flag = HOK_KOR_legacy_cooperation_registered
+		#20261012_kpopmodder: Preserve completed historical-cooperation access immediately after load, before monthly registration.
+		has_completed_focus = KOR_cooperation_with_the_jaebeol
+		has_completed_focus = KOR_taming_the_jaebeol
+	}
+}

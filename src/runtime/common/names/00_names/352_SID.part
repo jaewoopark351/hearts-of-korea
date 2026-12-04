@@ -1,0 +1,19 @@
+
+
+
+SID = {
+   	male = {
+   		names = {
+			Desta Wagesho Negash Abate Hailemariam Shiferaw Dessie Million Restu Konjo Bekele Tadasse Kassa Addato Adula Agana Aliito Amalo Butuko Balicha Darfusa Daye Denboba Gabiso Geramo Hamesso Haroye Hordofa Ikkammo Kambata Ledamo Leellamo Marimo Namarro Qixxeessa Riqiwa Rora Sambato Sunkurta Sirriiqa Tura Tunisiisa Wojjo Wolassa Xagichcho Yettera
+       }
+   	}
+   female = {
+       	names = {
+       		Ashille Atoote Ayyanttu Bashshulle Caalttu Danchille Dararittu  Dararro Kawajjo Laalo Wodaare Xagichcho
+        }
+   }
+   surnames = {
+       Ledamo Amencho Mathewos Yirdaw Kisho Desalegne Shigutie Dalke
+   }
+   callsigns = { "Hawassa" "Saho" "Sidama" "Sidamu-Afoo" "Gurage" }
+}

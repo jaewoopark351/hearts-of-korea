@@ -1,0 +1,17 @@
+
+
+#20261111_kpopmodder: Preserve the original three Korean-owned divisions and explicitly retain Korean state ownership when called by America.
+#20261203_kpopmodder: Keep this stable helper contract in its own responsibility file.
+HOK_KOR_grant_usfk_divisions = {
+	if = {
+		limit = { NOT = { has_country_flag = HOK_KOR_us_defense_units_granted } }
+		HOK_KOR_refactor_us_defense_division_template = yes
+
+			random_owned_controlled_state = {
+				limit = { KOR = { has_full_control_of_state = PREV } }
+				prioritize = { 835 }
+				HOK_KOR_refactor_us_defense_spawn_three_divisions = yes
+
+			}
+	}
+}

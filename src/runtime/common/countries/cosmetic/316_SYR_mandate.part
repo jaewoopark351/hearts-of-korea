@@ -1,0 +1,6 @@
+
+
+SYR_mandate = {
+	color = rgb { 57  113  228 }
+	color_ui = rgb { 57  113  228 }
+}

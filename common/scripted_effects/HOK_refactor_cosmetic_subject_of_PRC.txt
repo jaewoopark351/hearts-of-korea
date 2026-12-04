@@ -1,0 +1,12 @@
+#20261203_kpopmodder: Separate cosmetic subject of PRC without changing caller scope or effect order.
+HOK_refactor_cosmetic_subject_of_PRC = {
+	if = {
+		limit = { 
+			AND = { 
+				TAG = KOR
+				is_subject_of = PRC
+			}
+		}
+		set_cosmetic_tag = KOR_PRC
+	}
+}

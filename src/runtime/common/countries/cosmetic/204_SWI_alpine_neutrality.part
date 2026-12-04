@@ -1,0 +1,6 @@
+
+
+SWI_alpine_neutrality = {
+	color = rgb { 180 180 180 }
+	color_ui = rgb { 140 140 140 }
+}

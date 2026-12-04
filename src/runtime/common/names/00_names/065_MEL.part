@@ -1,0 +1,19 @@
+
+
+#Mari El
+MEL = {
+	male = {
+		names = {
+			Abrasi Akman Akpars Alshaik Arman Aydush Ayplat Chakmak Chever Chotkar Chokajko Dyakrin Echan Elyksan Epim Erpolat Eshpay Evdyuk Fatyykh Genush Ilip Ivanajko Izerge Izi Jancora Jandar Jaruska Joltash Kasmer Kavri Korak Kubuka Kugumari Laidemyr Lapkas Lariy Lekandr Manyl Marda Maska Matvuy Menysh Meran Mikal Mikipi Nurij Opanas Oza Pagul Pajram Parsay Pojan Sapan Tayla Temyan Vada Varash Voloy Yyvag
+		}
+	}
+	female = {
+		names = {
+			Aga Bedasi Elika Ervina Jansula Liduk
+ }
+	}
+	surnames = {
+		Bolodurin Butenin Yezhov Finkovskoy Ivanov Kulikov Kutuzov Shirvani Vrublevski Zhadnov Arkhipov Kushnarev Mariev Navozov Kolokolkin Pavlov Gusev Posibyev Urayev Uralyev Volgesky Mari
+	}
+	callsigns = {  }
+}

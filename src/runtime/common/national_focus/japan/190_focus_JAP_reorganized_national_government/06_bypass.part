@@ -1,0 +1,7 @@
+
+
+		bypass = {
+			MAN = {
+				has_completed_focus = MAN_tsr_national_cooperation_government
+			}
+		}

@@ -1,0 +1,6 @@
+
+
+NOR_fascism = {	
+	color = rgb { 134 120 66 }
+	color_ui = rgb { 178 172 0 }
+}

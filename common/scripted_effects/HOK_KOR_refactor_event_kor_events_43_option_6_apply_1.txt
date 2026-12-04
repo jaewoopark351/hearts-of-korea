@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate event kor events 43 option 6 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_43_option_6_apply_1 = {
+	KOR = { set_global_flag = kor_coronation_in_gyeongbok_palace }
+}

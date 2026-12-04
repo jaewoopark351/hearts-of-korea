@@ -1,0 +1,1450 @@
+
+
+
+
+
+# The Propaganda Department
+JAP_the_propaganda_department_decisions = {
+
+	# Establish Contact with Thubten Kunphela
+	JAP_estabish_contact_with_thubten_kumphela_decision  = {
+
+		priority = 15
+
+		icon = GFX_decision_generic_political_discourse
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_an_expedition_to_tibet
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			TIB = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			TIB = {
+				country_event = {
+					id = SEA_japan_foreign_policy.24
+					hours = 12
+					random_hours = 24
+				}	
+			}	
+			effect_tooltip = {
+				TIB = {
+					add_stability = -0.03
+					
+					add_popularity = {
+						ideology = fascism
+						popularity = 0.05
+					}	
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_approached_the_tibet_impr_party_flag
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Establish a Trongdra Regiment in Exile
+	JAP_estabish_a_trongdra_regiment_in_exile  = {
+
+		priority = 14
+
+		icon = GFX_decision_generic_protection
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_an_expedition_to_tibet
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			TIB = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			has_country_flag = JAP_approached_the_tibet_impr_party_flag
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 25
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			TIB = {
+				country_event = {
+					id = SEA_japan_foreign_policy.25
+					hours = 12
+					random_hours = 24
+				}	
+			}	
+			effect_tooltip = {
+				TIB = {
+					add_manpower = -500
+
+					add_stability = -0.1
+					
+					add_popularity = {
+						ideology = fascism
+						popularity = 0.1
+					}	
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_militarized_the_tibet_impr_party_flag
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+	
+	# Influence the Tibetan People
+	JAP_influence_tibetan_people_decision  = {
+
+		priority = 10
+
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_an_expedition_to_tibet
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			TIB = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = fascism
+					has_idea = JAP_japanese_influence_growing_tibet_2
+				}
+			}
+		}
+	
+		available = {
+			has_country_flag = JAP_approached_the_tibet_impr_party_flag
+		}
+
+		#days_remove = 70
+
+		days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			TIB = {
+				country_event = {
+					id = SEA_japan_foreign_policy.23
+					hours = 12
+					random_hours = 24
+				}	
+			}	
+			effect_tooltip = {
+				TIB = {
+					add_timed_idea = {
+						idea = JAP_japanese_influence_growing_tibet_2
+						days = 176
+					}		
+				}
+			}
+
+		}
+
+		fire_only_once = no
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Coup the Tibetan Government
+	JAP_coup_the_tibetan_government_decision  = {
+
+		priority = 12
+
+		icon = GFX_decision_generic_civil_support
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_an_expedition_to_tibet
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			TIB = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			TIB = {
+				fascism > 0.35
+				is_subject = no
+				NOT = {
+					has_government = fascism
+				}
+			}
+			has_country_flag = JAP_militarized_the_tibet_impr_party_flag
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 75
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			TIB = {
+				country_event = {
+					id = SEA_japan_foreign_policy.26
+					hours = 12
+					random_hours = 24
+				}	
+			}	
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				puppet = TIB
+				TIB = {
+					set_politics = {
+						ruling_party = fascism
+						elections_allowed = no
+					}		
+					add_popularity = {
+						ideology = fascism
+						popularity = 0.2
+					}	
+					add_manpower = 2500
+					army_experience = 50
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_militarized_the_tibet_impr_party_flag
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Organize Tonarigumi in [FROM.GetNameDef]
+	JAP_create_subject_tonarigumi = {
+		icon = GFX_decision_generic_military
+
+		priority = 1
+	
+		allowed = {
+			original_tag = JAP
+		}
+
+		ai_will_do = {
+			base = 25
+		}
+		
+		visible = {
+			has_completed_focus = JAP_formalize_the_tonarigumi
+			any_subject_country = {
+				NOT = {
+					has_idea = JAP_subject_tonarigumi_idea
+				}
+			}
+		}
+		available = {
+			NOT = { has_country_flag = JAP_organizing_tonarigumi_in_progress }
+		}
+
+		target_root_trigger = { original_tag = JAP }
+
+		#state_target = any_controlled_state
+	    
+	    target_trigger = {
+	        FROM = {
+	        	is_subject_of = ROOT
+	        	NOT = {
+	        		has_idea = JAP_subject_tonarigumi_idea
+	        	}
+	        }
+	    }
+
+	    on_map_mode = map_and_decisions_view 
+
+	    cost = 25		
+		fire_only_once = yes
+
+		days_remove = 30
+
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = { flag = JAP_organizing_tonarigumi_in_progress value = 1 days = 31 }
+			}
+		}
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_organizing_tonarigumi_in_progress
+			}
+			FROM = {
+				add_ideas = JAP_subject_tonarigumi_idea
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				NOT = { is_subject_of = ROOT }
+			}
+		}
+
+		cancel_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_organizing_tonarigumi_in_progress
+			}
+		}
+	}
+
+	# Pull Back on Fanaticist Propaganda
+	JAP_pull_back_on_fanatiscist_propaganda_decision  = {
+
+		priority = 9
+
+		icon = GFX_decision_hol_war_on_pacifism
+
+		ai_will_do = {
+			base = 0
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_advance_one_hundred_million_fireballs
+			has_idea = JAP_advance_one_hundred_million_fireballs_idea
+		}
+	
+		available = {
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			remove_ideas = JAP_advance_one_hundred_million_fireballs_idea
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_popularity = {
+				ideology = ROOT
+				popularity = -0.1
+			}	
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Promote Pro-Japanese Sentiment in §Y[FROM.GetNameDef]§!
+	JAP_promote_pro_japanese_sentiment_decison = {
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		priority = 2
+	
+		allowed = {
+			original_tag = JAP
+		}
+
+		ai_will_do = {
+			base = 5
+		}
+		
+		visible = {
+			has_completed_focus = JAP_east_asian_cooperative_society
+		}
+		available = {
+		}
+
+		target_root_trigger = { 
+			original_tag = JAP 
+		}
+
+		target_array = global.asian_and_oceanian_countries
+	    
+	    target_trigger = {
+	        FROM = {
+	        	NOT = {
+	        		has_war_with = ROOT
+	        		is_subject_of = ROOT
+	        	}
+	        	NOT = {
+	        		has_country_flag = JAP_has_already_attempted_to_influence_this_nation_flag
+	        	}
+	        }
+	    }
+
+	    on_map_mode = decision_view_only 
+
+	    cost = 25		
+		fire_only_once = yes
+
+		days_remove = 30
+
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = { flag = JAP_currently_spreading_pro_japanese_sentiments_flag value = 1 days = 31 }
+			}
+		}
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_currently_spreading_pro_japanese_sentiments_flag
+			}
+			FROM = {
+				country_event = {
+					id = SEA_japan_foreign_policy.36
+					hours = 2
+					random_hours = 4
+				}		
+				set_country_flag = JAP_has_already_attempted_to_influence_this_nation_flag	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				FROM = {
+					add_offsite_building = {
+						type = industrial_complex
+						level = 2
+					}	
+					add_ideas = JAP_supported_pro_japanese_sentiments_idea
+				}
+				add_opinion_modifier = {
+					target = FROM
+					modifier = JAP_growing_pro_japanese_sentiment_opm
+				}
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				OR = {
+					exists = no
+					is_subject_of = ROOT
+					has_war_with = ROOT
+				}
+			}
+		}
+
+		cancel_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_currently_spreading_pro_japanese_sentiments_flag
+			}
+		}
+	}
+
+	# Invest in §Y[FROM.GetNameDef]§! Natural Resources
+	JAP_invest_in_colonial_resources_decison = {
+		icon = GFX_decision_gre_investment_decisions
+
+		priority = 0
+
+		ai_will_do = {
+			base = 5
+		}
+	
+		allowed = {
+			original_tag = JAP
+		}
+		
+		visible = {
+			has_completed_focus = JAP_east_asian_cooperative_society
+		}
+
+		available = {
+			
+		}
+
+		target_root_trigger = { 
+			NOT = { has_country_flag = JAP_currently_investing_in_states_natural_resources_flag }
+		}
+
+		target_array = global.asian_and_oceanian_countries
+	    
+	    target_trigger = {
+	        FROM = {
+	        	NOT = {
+	        		has_war_with = ROOT
+	        		is_subject_of = ROOT
+	        	}
+	        	has_country_flag = JAP_country_that_accepted_japanese_influence_flag
+	        }
+	    }
+
+	    on_map_mode = decision_view_only 
+
+	    cost = 50		
+		fire_only_once = yes
+
+		days_remove = 30
+
+		complete_effect = {
+			hidden_effect = {
+				set_country_flag = { flag = JAP_currently_investing_in_states_natural_resources_flag value = 1 days = 31 }
+			}
+		}
+		remove_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_currently_investing_in_states_natural_resources_flag
+			}
+			FROM = {
+				country_event = {
+					id = SEA_japan_foreign_policy.39
+					hours = 2
+					random_hours = 4
+				}		
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				FROM = {
+					add_popularity = {
+						ideology = fascism
+						popularity = 0.05
+					}	
+					every_owned_state = {
+						limit = {
+							is_controlled_by = FROM
+						}
+						add_dynamic_modifier = {
+							modifier = JAP_resource_extraction_investments_dm
+						}
+					}
+				}
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				OR = {
+					exists = no
+					has_war_with = ROOT
+				}
+			}
+		}
+
+		cancel_effect = {
+			hidden_effect = {
+				clr_country_flag = JAP_currently_investing_in_states_natural_resources_flag
+			}
+		}
+	}
+
+	# Infiltrate the lands of thr former Setsen Khanate
+	JAP_infiltrate_setsen_khanate_lands_decision  = {
+
+		priority = 30
+
+		icon = GFX_decision_infiltrate_state
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_a_mongol_volunteer_army
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			MON = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = neutrality
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			761 = {
+				is_controlled_by_ROOT_or_ally = yes
+			}
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			MON = {
+				country_event = {
+					id = SEA_japan_foreign_policy.53
+					hours = 12
+					random_hours = 24
+				}	
+			}	
+			effect_tooltip = {
+				MON = {
+					add_stability = -0.05
+					
+					add_popularity = {
+						ideology = fascism
+						popularity = 0.05
+					}	
+
+					add_popularity = {
+						ideology = neutrality
+						popularity = 0.05
+					}	
+
+					add_manpower = -300
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_infiltrated_the_setsen_khanate_flag
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Arms Anti-Communist Dissidents in Mongolia
+	JAP_arm_anti_communist_mongol_dissidents_decision  = {
+
+		priority = 29
+
+		icon = GFX_decision_CHL_carabineros
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_a_mongol_volunteer_army
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			MON = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = neutrality
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			has_country_flag = JAP_infiltrated_the_setsen_khanate_flag
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			MON = {
+				country_event = {
+					id = SEA_japan_foreign_policy.54
+					hours = 12
+					random_hours = 24
+				}	
+			}	
+			effect_tooltip = {
+				MON = {
+					add_stability = -0.05
+					
+					add_popularity = {
+						ideology = MON
+						popularity = -0.1
+					}	
+
+					add_political_power = -50
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_armed_mongol_dissidents_flag_flag
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Influence the Mongolian People
+	JAP_influence_mongolian_people_decision  = {
+
+		priority = 28
+
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_a_mongol_volunteer_army
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			MON = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = neutrality
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			has_country_flag = JAP_infiltrated_the_setsen_khanate_flag
+		}
+
+		#days_remove = 70
+
+		days_re_enable = 180
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			MON = {
+				country_event = {
+					id = SEA_japan_foreign_policy.23
+					hours = 12
+					random_hours = 24
+				}	
+			}	
+			effect_tooltip = {
+				MON = {
+					add_timed_idea = {
+						idea = JAP_japanese_influence_growing_mongolia
+						days = 176
+					}		
+				}
+			}
+
+		}
+
+		fire_only_once = no
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Send Jodbajab to Mongolia
+	JAP_send_jodbajab_to_mongolia_decision  = {
+
+		priority = 27
+
+		icon = GFX_decision_onmap_recruit_operative
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_a_mongol_volunteer_army
+			NOT = {
+				has_country_flag = JAP_sent_jonjurjab_to_mongolia
+			}
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			MON = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = neutrality
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			has_country_flag = JAP_infiltrated_the_setsen_khanate_flag
+			NOT = {
+				has_country_flag = JAP_sent_jonjurjab_to_mongolia
+			}
+			MON = {
+				custom_trigger_tooltip = {
+					tooltip = JAP_send_collabs_to_mongolia_trigger_tt
+					set_temp_variable = { MON_rw_support = party_popularity@neutrality }
+					add_to_temp_variable = { MON_rw_support = party_popularity@fascism }
+					check_variable = { MON_rw_support > 0.35 }
+				}
+			}
+			OR = {
+				MEN = {
+					exists = yes
+					is_ally_with = ROOT
+				}
+				MEN = {
+					exists = no
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 50
+
+		complete_effect = { 
+
+			custom_effect_tooltip = JAP_send_jodbajab_to_mongolia_decision_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			MON = {
+				country_event = {
+					id = SEA_japan_foreign_policy.55
+					hours = 12
+					random_hours = 24
+				}	
+			}
+
+			set_country_flag = JAP_sent_jodbajab_to_mongolia
+
+		}
+
+	}
+
+	# Send Jonjurjab to Mongolia
+	JAP_send_jonjurjab_to_mongolia_decision  = {
+
+		priority = 26
+
+		icon = GFX_decision_onmap_recruit_operative
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_a_mongol_volunteer_army
+			NOT = {
+				has_country_flag = JAP_sent_jodbajab_to_mongolia
+			}
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			MON = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = neutrality
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			has_country_flag = JAP_infiltrated_the_setsen_khanate_flag
+			NOT = {
+				has_country_flag = JAP_sent_jodbajab_to_mongolia
+			}
+			MON = {
+				custom_trigger_tooltip = {
+					tooltip = JAP_send_collabs_to_mongolia_trigger_tt
+					set_temp_variable = { MON_rw_support = party_popularity@neutrality }
+					add_to_temp_variable = { MON_rw_support = party_popularity@fascism }
+					check_variable = { MON_rw_support > 0.35 }
+				}
+			}
+			OR = {
+				MAN = {
+					exists = yes
+					is_ally_with = ROOT
+				}
+				MAN = {
+					exists = no
+				}
+			}
+		}
+
+		fire_only_once = yes
+
+		cost = 50
+
+		complete_effect = { 
+
+			custom_effect_tooltip = JAP_send_jonjurjab_to_mongolia_decision_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			MON = {
+				country_event = {
+					id = SEA_japan_foreign_policy.56
+					hours = 12
+					random_hours = 24
+				}	
+			}	
+
+			set_country_flag = JAP_sent_jonjurjab_to_mongolia
+
+		}
+
+	}
+
+	# Coup the Mongolian Government
+	JAP_coup_the_mongolian_government_decision  = {
+
+		priority = 25
+
+		icon = GFX_decision_generic_tank
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_a_mongol_volunteer_army
+			OR = {
+				has_country_flag = JAP_sent_jodbajab_to_mongolia
+				has_country_flag = JAP_sent_jonjurjab_to_mongolia
+			}
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			MON = {
+				exists = yes
+				is_subject = no
+				NOT = {
+					has_government = neutrality
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			MON = {
+				custom_trigger_tooltip = {
+					tooltip = JAP_coup_mongolia_trigger_tt
+					set_temp_variable = { MON_rw_support = party_popularity@neutrality }
+					add_to_temp_variable = { MON_rw_support = party_popularity@fascism }
+					check_variable = { MON_rw_support > 0.4 }
+				}
+				is_subject = no
+				NOT = {
+					has_government = neutrality
+					has_government = fascism
+				}
+			}
+			OR = {
+				has_country_flag = JAP_sent_jodbajab_to_mongolia
+				has_country_flag = JAP_sent_jonjurjab_to_mongolia
+			}
+		}
+
+		cost = 75
+
+		complete_effect = { 
+
+			MON = {
+				country_event = {
+					id = SEA_japan_foreign_policy.57
+					days = 2
+					random_days = 2
+				}	
+			}	
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				puppet = MON
+				MON = {
+					set_politics = {
+						ruling_party = fascism
+						elections_allowed = no
+					}	
+					add_popularity = {
+						ideology = neutrality
+						popularity = 0.05
+					}	
+					add_popularity = {
+						ideology = fascism
+						popularity = 0.2
+					}	
+					add_manpower = 3000
+					army_experience = 50
+					add_political_power = 100
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_couped_mongolia_flag
+			}
+
+			custom_effect_tooltip = JAP_coup_the_mongolian_government_decision_tt
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	JAP_jeweled_spear_claim_decision = {
+
+		priority = 30
+
+		icon = GFX_decision_generic_planted_spear
+
+		on_map_mode = map_and_decisions_view
+
+		allowed = { 
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				is_owned_by = FROM
+			}
+		}
+
+		target_trigger = {
+			#Target is FROM
+			FROM = {
+				NOT = {
+					is_ally_with = ROOT
+				}
+				capital_scope = {
+					OR = {
+						is_on_continent = asia
+						is_on_continent = middle_east
+						is_on_continent = australia
+					}
+				}
+				NOT = {
+					is_in_array = {
+						array = country_whose_states_were_claimed_by_the_spear_array
+						value = THIS
+					}	
+				}
+			}
+		}
+
+		visible = {
+			has_completed_focus = JAP_the_jeweled_spear_has_struck
+			FROM = {
+				any_owned_state = {
+					NOT = { is_claimed_by = ROOT }
+				}
+			}
+			OR = {
+				any_controlled_state = {
+					any_neighbor_state = {
+						controller = {
+							original_tag = FROM
+						}
+					}
+				}
+				any_subject_country = {
+					any_controlled_state = {
+						any_neighbor_state = {
+							controller = {
+								original_tag = FROM
+							}
+						}
+					}
+				}
+				# This is the best way to also be able to target coastal nations with how the above targetting works
+				FROM = {
+					capital_scope = {
+						is_coastal = yes
+					}
+				}
+			}
+		}
+
+		available = {
+			is_subject = no
+			all_of_scopes = {
+				array = struck_by_the_jeweled_spear_array 
+				is_controlled_by = ROOT
+				tooltip = JAP_jeweled_spear_claim_availability_tt 
+			}
+		}
+
+		cost = 10
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 10
+		}
+
+		complete_effect = {
+
+			hidden_effect = {
+				FROM = {
+					add_to_array = {
+						array = country_whose_states_were_claimed_by_the_spear_array
+						value = PREV #optional, if not defined adds scope
+					} 
+				}
+				FROM = {
+					capital_scope = {
+						#add_to_array = {
+						#	array = claimed_countrys_capital_used_to_expel_barbarians_array
+						#	value = PREV #optional, if not defined adds scope
+						#} 
+						set_state_flag = can_renew_sonno_joi_flag
+					}
+				}
+			}
+
+			every_state = {
+				limit = { 
+					is_owned_by = FROM 
+					OR = {
+						is_on_continent = asia
+						is_on_continent = middle_east
+						is_on_continent = australia
+					}
+				}
+				ROOT = { 
+					add_to_array = {
+						array = struck_by_the_jeweled_spear_array
+						value = PREV #optional, if not defined adds scope
+					} 
+				}
+				add_claim_by = ROOT
+			}
+
+			IF = {
+				limit = {
+					NOT = {
+						has_war_with = FROM
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+				create_wargoal = {
+					type = annex_everything
+					target = FROM
+				}	
+			}
+
+		}	
+	}
+
+	JAP_core_asian_state = {
+
+		icon = GFX_decision_generic_form_nation
+
+		priority = 20
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = FROM 
+			} 
+		}
+	
+		allowed = {
+			original_tag = JAP
+		}
+		
+		visible = {
+			has_completed_focus = JAP_hakko_ichiu
+		}
+		
+		available = {
+			FROM = {
+				NOT = { has_state_flag = JAP_coring_this_asian_state_in_progress_flag }
+			}
+			FROM = {
+				compliance > 50
+			}
+		}
+
+		state_target = any_controlled_state
+	    
+	    target_trigger = {
+	        FROM = {
+	        	NOT = { is_core_of = ROOT }
+	        	is_fully_controlled_by = ROOT
+	        	OR = {
+	        		is_owned_by = ROOT
+	        		is_claimed_by = ROOT
+	        	}
+	        	OR = {
+	        		is_on_continent = asia
+	        		is_on_continent = middle_east
+	        		is_on_continent = australia
+	        	}
+	        	OR = {
+	        		any_neighbor_state = {
+	        			is_core_of = ROOT
+	        		}
+	        		is_coastal = yes
+	        	}
+	        	NOT = {
+	        		OR = {
+	        			region = 264
+	        			region = 40
+	        			region = 137
+	        			region = 135
+	        			region = 138
+	        			region = 134
+	        			region = 25
+	        		}
+	        	}
+	        }
+	    }
+	    on_map_mode = map_only
+
+	    cost = 30		
+
+		fire_only_once = yes
+
+		days_remove = 70
+
+		complete_effect = {
+			hidden_effect = {
+				FROM = {
+					set_state_flag = { flag = JAP_coring_this_asian_state_in_progress_flag value = 1 days = 31 }
+				}
+			}
+		}
+
+		remove_effect = {
+			hidden_effect = {
+				FROM = {
+					clr_state_flag = JAP_coring_this_asian_state_in_progress_flag
+				}
+			}
+
+			FROM = {
+				add_core_of = ROOT
+			}
+			
+		}
+
+		cancel_trigger = {
+			FROM = {
+				NOT = { is_fully_controlled_by = ROOT }
+			}
+		}
+
+		cancel_effect = {
+			hidden_effect = {
+				FROM = {
+					clr_state_flag = JAP_coring_this_asian_state_in_progress_flag
+				}
+			}
+		}
+	}
+
+
+}

@@ -1,0 +1,17 @@
+#20261203_kpopmodder: Separate decision KOR liberation of maleisia available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_liberation_of_maleisia_available = {
+	has_completed_focus = KOR_asian_independence_support
+	has_government = democratic
+	controls_state = 336
+	controls_state = 333
+	controls_state = 1021
+	controls_state = 1023
+	controls_state = 1024
+	controls_state = 1059
+	controls_state = 1060
+	controls_state = 1061
+	controls_state = 1062
+	controls_state = 1063
+	controls_state = 1064
+	controls_state = 1065
+}

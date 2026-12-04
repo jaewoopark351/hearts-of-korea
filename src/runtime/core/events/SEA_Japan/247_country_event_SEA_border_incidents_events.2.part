@@ -1,0 +1,56 @@
+
+
+# The Tauran Incident - event for JAP or MAN  
+country_event = {
+	id = SEA_border_incidents_events.2
+	title = SEA_border_incidents_events.2.t
+	desc = SEA_border_incidents_events.2.desc
+	picture = GFX_report_event_japanese_soldiers_03
+
+	is_triggered_only = yes
+
+	option = {
+		name = SEA_border_incidents_events.2.a
+		ai_chance = {
+			base = 75
+		}
+		
+		custom_effect_tooltip = MAN_we_must_assault_to_not_have_negatives_tt
+		custom_effect_tooltip = generic_skip_one_line_tt
+		set_global_flag = tauran_incident_has_begun_flag
+		activate_mission = JAP_tauran_border_incident_forgotten_1
+
+	}
+	option = {
+		name = SEA_border_incidents_events.2.b
+		ai_chance = {
+			base = 25
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+		
+		add_political_power = -25
+		add_war_support = -0.02
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		MON = {
+			country_event = {
+				id = SEA_border_incidents_events.8
+				hours = 6
+			}	
+			effect_tooltip = {
+				add_ideas = MON_income_from_hulunbuir_idea 
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				761 = {
+					add_core_of = PREV
+				}
+			}
+		}
+
+	}
+}

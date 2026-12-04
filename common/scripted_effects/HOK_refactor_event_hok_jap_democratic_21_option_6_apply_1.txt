@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate event hok jap democratic 21 option 6 apply 1 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_21_option_6_apply_1 = {
+	#20260909_kpopmodder: 원작처럼 인물을 직접 지정해 내전 분할 뒤 야마시타를 JAP로 돌려보냅니다.
+	JAP_tomoyuki_yamashita = { set_nationality = JAP }
+}

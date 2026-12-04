@@ -1,0 +1,39 @@
+
+
+#Galicia
+GLC = {
+	male = {
+		names = {
+			Agostiño Alberto Aldán Alexandro Alfonso Álvaro Amaro Ánxel Anxelo Antonio Antón Anxo Arturo
+			Benancio Benedito Benigno Bento Benxamín Bernal Brais Breixo Bruno
+			Calisto Cándido Carlos Claudio Cristovo Dámaso David Diego Domingos
+			Eduardo Eloy Emilio Ernesto Estevo Federico Félix Fernando Francisco
+			Gabriel Gaspar Gonzalo Iago José "José Antonio" "José Luis" "Jose María" Juan Leopoldo Lourenzo Luis
+			Manuel Marcelo Mariano Mario "Mario Eduardo" Mateu Melchor Miguel Nicolás Pablo Pascoal Pedro
+			Rafael Ramón Ricardo Salvador Santiago Sebastián Segundo Sidro Tomé Uxío Valeriano Vicenzo Vítor
+			Xacinto Xacobo Xaime Xerardo Xeromé Xesús Xián Xoán Xoaquín Xoel Xosé Xurxo Xusto
+		  }
+	}
+	female = {
+		names = {
+			Aleixa Alexandra Amaranta Ana "Ana María" Araceli Belén Benedita Blanca
+			Camila Candelaria Cándida Caridade Carmen Consuelo Cristina Delfina Dores
+			Eduarda Einés Esperanza Felipa Fidelia Froilana Graciela Herminia Icía Isabel Irea Irene Isadora Isabella
+			Jimena Justa Justina Luciana Lucrecia Madalena Margarida María "María del Carmen" Mariña Mercedes
+			Natividade Noemí Nohemi Olaia Páscoa Piedade Rebeca Remedios Rocío Sofía
+			Teodora Teófila Tereixa Úrsula Uxía Valentina Valeria Vicenta Vitoria
+			Xacinta Xema Xiana Ximena Xoana Xosefa Xuana Xulia
+		}
+	}
+	surnames = {
+		Abad Acosta Acuña Aguilar Alonso Alvarado Álvarez Alvarín Arias Asensio Aznar
+		Bermúdez Blanco Blázquez Bravo Caballero Cabrera Calvo Campos Cano Castillo Castro Cervera Cevallos Cortés
+		Delgado Díaz Domínguez Duarte Durán Espinosa Estévez Expósito Falcón Fariña Fornos Feijóo Fernández Ferrer Franco Fuentes
+		Gallego García Garrido Gómez González Gutiérrez Hermida Herrera Herrero Hevia Iglesias Lara Laranxeiro Liño Liñares López
+		Márquez Marín Martínez Martiñeira Méndez Montes Medela Molina Moreno Muiña Muñoz
+		Nemiña Nieto Núñez Ortega Otero Ouso Pardo Pazos Peña Pereira Pérez Prieto
+		Ramírez Ramos Rey Ribas Rico Rivas Rivera Robles Rodríguez Romero Ruíz Salgado Sánchez Sierra Suárez Suengas
+		Torres Urtaza Valeiro Vidal VilaVillar
+	}
+	callsigns = { }
+}

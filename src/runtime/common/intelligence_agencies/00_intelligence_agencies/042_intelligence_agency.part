@@ -1,0 +1,17 @@
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_HUN_IH
+	names = { "VKF 2" } # Információs Hivatal
+	
+	default = { 
+		tag = HUN 
+		NOT = { has_government = communism }
+		NOT = { has_completed_focus = wuw_HUN_the_lands_of_the_crown_of_saint_stephen }
+	} 
+	available = { 
+		original_tag = HUN 
+		NOT = { has_government = communism }
+	}
+}

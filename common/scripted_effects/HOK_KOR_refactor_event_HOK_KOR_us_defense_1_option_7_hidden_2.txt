@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate event HOK KOR us defense 1 option 7 hidden 2 without changing caller scope or effect order.
+HOK_KOR_refactor_event_HOK_KOR_us_defense_1_option_7_hidden_2 = {
+	KOR = { HOK_KOR_accept_us_defense_stationing = yes } 
+}

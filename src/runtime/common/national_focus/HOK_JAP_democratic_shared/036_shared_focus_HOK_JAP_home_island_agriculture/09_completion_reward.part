@@ -1,0 +1,6 @@
+
+	completion_reward = {
+		#20261203_kpopmodder: Separate ordered construction grants from research and spirit rewards.
+		HOK_JAP_focus_construct_agricultural_factories = yes
+
+	}

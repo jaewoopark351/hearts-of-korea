@@ -1,0 +1,32 @@
+
+
+KUW = {
+	male = {
+		names = {
+			Aali "Abd Al-Latif"  Abdul "Abdul-Rahman" Abu Adnan Ahmed Ali Amir Ammar Ashfaq Ayuub Baqi Bassem Danyal Esmail Fadil Fareed Fawzi Gabir Ghufran Haider Hakeem Hamid Hanif Hatim Houssam Husain Ibrahim
+			Idris Imen Iskandar "Ismai'il" Jafar Jamal Jibril Karim Latif Mahometus Maqsud "Mikha'il" Mohammed Mostafa Murtada Nadeem Najm Navid Nur Omar Osama Qasim Rais Rashid Rayan Ruh Saif Salih Shad Shakir
+			Shukri Sulaiman Taj Tayyib Wafai Yakub Yuhanna Zahi Zawar Zulfaqar
+			#Kuwait Specific
+			Abdulaziz Abdullah Abdulqader "Abdul-Razzak" Ahmad Ajeel Alaa Amani Bader Fahid Faisal Fathi Fayez Fehaid Fouzi Ibrahim Jamal Jasem Kazem Khaled Khalifa Messaed Mishary Mohammed Mojeb Musaed Nasser Nawaf Saad Saleh
+			Wael Yousuf Yusuf Zaid
+		}
+	}
+	female = {
+		names = {
+			Aaliyah Aisha Amaal Anisa Ayda Basma Djamila Farah Fatin Gamila Hadia Haifa Haniyah Hosni Ihab Israa Jathibiyya Khalida Latifa Maha Mona Nadia Nashwa Nimat Rabab Rana Rayhana Ruqayyah Sahar Samia Sarah
+			Shahrizad Shayma Suraya Uzma Yasmin Zahia Zakiya Zulekha
+			#Kuwait Specific
+			Danah Essra Ibtihal Massouma Nawal Thuraya
+		}
+	}
+	surnames = {
+		Abdullah Abdulrashid Ahmad Ahmed Ajam "Al-Amin" Alfarsi "Al-Ghazzawi" "Al-Hashim" Ali "Al-Mufti" Amjad Boulos Bousaid Hakim Hussain Kader Karim Karimi Mohammed Muhammad Naaji Nagi Najm Nejem Qadir Saab Samara
+		Saqqaf Sultan Tawfeek Tawfiq Zaman
+		#Kuwait Specific
+		Adees "Al-Adwani" Ajab "Al-Ajar" "Al-Ajmi" Ali Alqattar Alyan "Al-Anberi" "Al Awda" "Al Azmi" Bandar "Al-Baqsami" Behbehani "Al-Bloushi" "Al-Buloushi" "Al-Dakhil" "Al-Deehani" "Al-Dihani" "Al-Dousari" "El-Efasy" Ghareeb
+		"Al-Habashi" "Al Hadhood" "Al-Haji" "Al Hammad" "Al-Harb" "Al Huwaidi" Ibrahem Kamel "Al-Kharafi" "Al-Khatib" Khraibut "El Kuwaitia" "Al-Mathkour" Mohammed Mubarak "Al-Mubarak" "Al-Mudhaf" "Al Mutairi" "Al-Mutawa"
+		"Al-Nashi" "Al-Nashmi" "Al-Nasrallah" Neda "Al-Obeidi" "Al Rashidi" "Al-Razouki" "Al Refai" "Al Rowaished" "Al-Rubei" "Al-Sabah" "Al-Sadoun" "Al-Saleh" Shah "Al Shammari" "Al Shatty" "Al-Soula" "Al-Suwaidan"
+		"Al-Tarabilsi" "Al-Watani" Yacob "Al-Yassin" "Al Zamel" "Al-Zinkawi"
+	}
+	callsigns = { }
+}

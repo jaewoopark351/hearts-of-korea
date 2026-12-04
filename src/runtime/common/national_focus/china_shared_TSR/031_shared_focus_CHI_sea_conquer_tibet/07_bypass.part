@@ -1,0 +1,11 @@
+
+
+	bypass = {
+		OR = {
+			TIB = {
+				exists = no
+			}
+			has_war_with = TIB
+			has_wargoal_against = TIB
+		}
+	}

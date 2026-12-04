@@ -1,0 +1,6 @@
+
+
+PHI_second_republic_tag = {
+	color = rgb { 31 31 122 }
+	color_ui = rgb { 16 16 61 }
+}

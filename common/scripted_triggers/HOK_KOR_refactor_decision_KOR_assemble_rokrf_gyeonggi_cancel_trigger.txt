@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate decision KOR assemble rokrf gyeonggi cancel trigger without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_assemble_rokrf_gyeonggi_cancel_trigger = {
+	525 = {	#Gyeonggi
+		is_not_controlled_by_ROOT_or_subject = yes
+	}
+}

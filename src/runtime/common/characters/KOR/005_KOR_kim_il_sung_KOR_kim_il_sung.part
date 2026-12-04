@@ -1,0 +1,18 @@
+
+
+	# Kim Il-sung
+	KOR_kim_il_sung = {
+		name = KOR_kim_il_sung
+		portraits = {
+			civilian = {
+				large = GFX_portrait_KOR_kim_il_sung
+				small = GFX_portrait_KOR_kim_il_sung_small
+			}
+		}
+		country_leader = {
+			ideology = stalinism
+			traits = { KOR_suryong }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}

@@ -1,0 +1,19 @@
+#20261203_kpopmodder: Separate event kor events 41 option 6 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_41_option_6_apply_1 = {
+			KOR = {
+				add_equipment_to_stockpile = { type = infantry_equipment_0 amount = 5000 producer = SOV }
+				add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 200 producer = SOV } 
+				add_equipment_to_stockpile = { type = support_equipment_1 amount = 500 producer = SOV } 
+				add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 100 producer = SOV } 
+
+	#			add_corps_commander_role = {
+	#				character = KOR_Seongju_Kim
+	#				traits = { militias_officer }
+	#				skill = 1
+	#				attack_skill = 1
+	#				defense_skill = 1
+	#				planning_skill = 1
+	#				logistics_skill = 1
+	#			}
+			}
+}

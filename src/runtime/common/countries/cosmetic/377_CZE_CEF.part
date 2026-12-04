@@ -1,0 +1,6 @@
+
+
+CZE_CEF = {
+	color = rgb { 85 200 203 }
+	color_ui = rgb { 85 200 203 }
+}

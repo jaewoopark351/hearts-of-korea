@@ -1,0 +1,10 @@
+#20261203_kpopmodder: Separate chinese government transfer selected territory without changing caller scope or effect order.
+HOK_KOR_refactor_chinese_government_transfer_selected_territory = {
+	every_state = {
+		limit = {
+			has_state_flag = HOK_KOR_chinese_government_selected
+			HOK_KOR_chinese_government_can_transfer_state = yes
+		}
+		event_target:HOK_KOR_chinese_democratic_government = { transfer_state = PREV }
+	}
+}

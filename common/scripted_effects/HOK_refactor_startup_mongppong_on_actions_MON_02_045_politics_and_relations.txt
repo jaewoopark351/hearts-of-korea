@@ -1,0 +1,27 @@
+#20261203_kpopmodder: Separate startup mongppong on actions MON 02 045 politics and relations without changing caller scope or effect order.
+HOK_refactor_startup_mongppong_on_actions_MON_02_045_politics_and_relations = {
+	#MORE CHARACTERS FOR MONGOLIA
+	add_advisor_role = {
+		character = MON_random_high_command_1
+		advisor = {
+			slot = high_command
+			cost = 100
+			idea_token = MON_random_high_command_1
+			traits = {
+				army_cavalry_2
+			}
+		}
+	}
+
+	add_advisor_role = {
+		character = MON_random_high_command_2
+		advisor = {
+			slot = high_command
+			cost = 100
+			idea_token = MON_random_high_command_2
+			traits = {
+				army_logistics_2
+			}
+		}
+	}
+}

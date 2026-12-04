@@ -1,0 +1,18 @@
+
+		
+		
+		"LIT"={
+			minor = yes
+			history = "LIT_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = base_game
+			ideas = {
+				LIT_agrarian_society
+				LIT_iron_wolf_idea_bad_1
+			}
+			focuses = {
+				LIT_free_voldemares
+				LIT_a_king_for_our_people
+				LIT_reminder_of_true_enemy
+			}
+		}

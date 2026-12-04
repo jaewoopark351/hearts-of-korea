@@ -1,0 +1,33 @@
+
+
+MON_PAR_01 = 
+{
+	name = "Paratrooper Divisions"
+
+	for_countries = { MON }
+
+	can_use = { always = yes }
+
+	division_types = { "paratrooper" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { MON_INF_01 }
+
+	fallback_name = "%d-p Agaaryn Dyesantyn Diviz"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%d-r Agaaryn Dyesantyn Diviz" }
+		2 = { "%d-p Agaaryn Dyesantyn Diviz" }
+		3 = { "%d-p Agaaryn Dyesantyn Diviz" }
+		4 = { "%d-p Agaaryn Dyesantyn Diviz" }
+		5 = { "%d-p Agaaryn Dyesantyn Diviz" }
+		6 = { "%d-p Agaaryn Dyesantyn Diviz" }
+		7 = { "%d-p Agaaryn Dyesantyn Diviz" }
+		8 = { "%d-p Agaaryn Dyesantyn Diviz" }
+		9 = { "%d-p Agaaryn Dyesantyn Diviz" }
+		10 = { "%d-p Agaaryn Dyesantyn Diviz" }
+	}
+}

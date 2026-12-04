@@ -1,0 +1,6 @@
+
+
+CPS = {
+	color = rgb { 46 92 184 }
+	color_ui = rgb { 25 51 102 }
+}

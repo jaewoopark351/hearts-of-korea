@@ -1,0 +1,6 @@
+
+
+SOV_ROME = {
+	color = rgb { 230 225 165 }
+	color_ui = rgb { 230 225 165 }
+}

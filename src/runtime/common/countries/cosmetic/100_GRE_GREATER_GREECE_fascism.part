@@ -1,0 +1,6 @@
+
+
+GRE_GREATER_GREECE_fascism = {
+	color = rgb { 19 131 196 }
+	color_ui = rgb { 19 131 196 }
+}

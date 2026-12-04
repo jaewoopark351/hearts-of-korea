@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate decision HOK KOR prosecutor coup countdown cancel effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_prosecutor_coup_countdown_cancel_effect_apply_1 = {
+	clr_country_flag = HOK_KOR_prosecutor_crisis_active
+	remove_ideas = HOK_KOR_prosecutor_pressure
+	set_country_flag = { flag = HOK_KOR_prosecutor_crisis_cooldown value = 1 days = 365 }
+	country_event = { id = HOK_KOR_CIVIC.21 days = 1 }
+}

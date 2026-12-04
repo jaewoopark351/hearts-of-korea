@@ -1,0 +1,50 @@
+
+
+# [MAN.GetLeader] Seeks to Merge Puppet Administrations - event for Japan 
+country_event = {
+	id = SEA_japan_foreign_policy.140
+	title = SEA_japan_foreign_policy.140.t
+	desc = SEA_japan_foreign_policy.140.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# Very well, it makes our administrative duties simpler
+	option = { 
+		name = SEA_japan_foreign_policy.140.a
+		ai_chance = {
+			base = 100
+		}
+		
+		random_subject_country = {
+			limit = {
+				has_country_flag = MAN_is_seeking_to_annexing_us_flag 
+			}
+			country_event = {
+				id = SEA_japan_foreign_policy.137
+				hours = 2
+				random_hours = 4
+			}	
+		}
+
+	}
+
+	# Sounds suspicious
+	option = { 
+		name = SEA_japan_foreign_policy.140.b
+		ai_chance = {
+			base = 0
+		}
+
+		FROM = {
+			country_event = {
+				id = SEA_japan_foreign_policy.141
+				hours = 2
+			}	
+		}
+
+	}
+
+}

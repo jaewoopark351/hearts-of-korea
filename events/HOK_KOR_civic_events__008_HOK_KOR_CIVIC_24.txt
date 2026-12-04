@@ -1,0 +1,17 @@
+
+
+#20261011_kpopmodder: Explain the fictional prosecutor coup, its deadline and both independent defensive decisions.
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = HOK_KOR_CIVIC.24
+	title = HOK_KOR_CIVIC.24.t
+	desc = HOK_KOR_CIVIC.24.d
+	picture = GFX_HOK_KOR_civic_event_parliament
+	is_triggered_only = yes
+	trigger = { HOK_KOR_refactor_event_HOK_KOR_CIVIC_24_trigger = yes }
+	option = {
+		name = HOK_KOR_CIVIC.24.a
+		unlock_decision_tooltip = HOK_KOR_secure_prosecutorial_records
+		unlock_decision_tooltip = HOK_KOR_break_capture_networks
+	}
+}

@@ -1,0 +1,17 @@
+
+
+	# Yi Kang
+	KOR_yi_kang = {
+		name = KOR_yi_kang
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Yi_Kang
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			traits = {  }
+			id = -1
+		}
+	}

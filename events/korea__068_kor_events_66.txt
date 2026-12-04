@@ -1,0 +1,19 @@
+
+
+##european agree to free colonies
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.66
+	title = kor_events.66.t
+	desc = kor_events.66.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+	
+	option = { #accept
+		name = kor_events.66.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}

@@ -1,0 +1,31 @@
+#20261203_kpopmodder: Separate decision KOR defeat japan available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_defeat_japan_available = {
+	# korea
+	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+	AND = { has_full_control_of_state = 1082 has_full_control_of_state = 1088 }
+	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+	AND = { has_full_control_of_state = 1028 has_full_control_of_state = 1090 }
+	has_full_control_of_state = 525
+	has_full_control_of_state = 1029
+	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+	AND = { has_full_control_of_state = 1031 has_full_control_of_state = 1087 }
+	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+	AND = { has_full_control_of_state = 1030 has_full_control_of_state = 1086 }
+	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+	AND = { has_full_control_of_state = 527 has_full_control_of_state = 1089 }
+	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+	AND = { has_full_control_of_state = 1083 has_full_control_of_state = 1091 }
+
+	# manchuria
+	has_full_control_of_state = 716 #liaotung
+	has_full_control_of_state = 745 #dalian
+	has_full_control_of_state = 328 #kirin
+	has_full_control_of_state = 717 #sungkiang
+	has_full_control_of_state = 714 #heilungkiang
+	has_full_control_of_state = 761 #hulunbuir
+	has_full_control_of_state = 715 #liaoning
+	#has_full_control_of_state = 610
+	has_war_with = JAP
+	KOR = { is_in_faction = no }
+	MAN = { is_subject_of = JAP }
+}

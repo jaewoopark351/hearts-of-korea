@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate decision HOK JAP gain core on north sakhalin visible without changing caller scope or effect order.
+HOK_refactor_decision_HOK_JAP_gain_core_on_north_sakhalin_visible = {
+	original_tag = JAP
+	has_completed_focus = HOK_JAP_demand_sagaren
+	NOT = { has_country_flag = HOK_JAP_gained_core_on_north_sakhalin_flag }
+}

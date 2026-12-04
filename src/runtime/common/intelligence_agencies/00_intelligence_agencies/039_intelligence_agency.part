@@ -1,0 +1,10 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_ICE_logreglan
+	names = { "Lögreglan" }
+
+	default = { tag = ICE }
+	available = { original_tag = ICE }
+}

@@ -1,0 +1,97 @@
+#20261203_kpopmodder: Separate decision KOR liberation of indonesia complete effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_liberation_of_indonesia_complete_effect_apply_1 = {
+	if = {
+		limit = {
+			country_exists = INS
+			NOT = { INS = { has_government = democratic } }
+		}
+		hidden_effect = {
+			INS = {
+				set_state_controller = 672
+				set_state_controller = 334
+				set_state_controller = 335
+				set_state_controller = 673
+				set_state_controller = 667
+				set_state_controller = 668
+				set_state_controller = 669
+				set_state_controller = 1022
+				set_state_controller = 1047
+				set_state_controller = 1048
+				set_state_controller = 1049
+				set_state_controller = 1050
+				set_state_controller = 1051
+				set_state_controller = 1052
+				set_state_controller = 1053
+				set_state_controller = 1054
+				set_state_controller = 1055
+				set_state_controller = 1056
+				set_state_controller = 1057
+				set_state_controller = 1058
+				set_state_controller = 738
+			}
+			set_province_name = { id = 7381 name = "Jakarta" }
+
+		}
+		INS = {
+			start_civil_war = {
+				ideology = democratic
+				size = 1
+
+				transfer_state = 672
+				transfer_state = 334
+				transfer_state = 335
+				transfer_state = 673
+				transfer_state = 667
+				transfer_state = 668
+				transfer_state = 669
+				transfer_state = 1022
+				transfer_state = 1047
+				transfer_state = 1048
+				transfer_state = 1049
+				transfer_state = 1050
+				transfer_state = 1051
+				transfer_state = 1052
+				transfer_state = 1053
+				transfer_state = 1054
+				transfer_state = 1055
+				transfer_state = 1056
+				transfer_state = 1057
+				transfer_state = 1058
+				transfer_state = 738
+				KOR = {
+					puppet = PREV
+					set_autonomy = { target = PREV autonomy_state = autonomy_dominion }
+				}
+				set_cosmetic_tag = INS_free
+			}
+		}
+	}
+	else = {
+		INS = {
+			transfer_state = 672
+			transfer_state = 334
+			transfer_state = 335
+			transfer_state = 673
+			transfer_state = 667
+			transfer_state = 668
+			transfer_state = 669
+			transfer_state = 1022
+			transfer_state = 1047
+			transfer_state = 1048
+			transfer_state = 1049
+			transfer_state = 1050
+			transfer_state = 1051
+			transfer_state = 1052
+			transfer_state = 1053
+			transfer_state = 1054
+			transfer_state = 1055
+			transfer_state = 1056
+			transfer_state = 1057
+			transfer_state = 1058
+			transfer_state = 738
+			set_province_name = { id = 7381 name = "Jakarta" }
+			set_cosmetic_tag = INS_free
+		}
+		set_autonomy = { target = INS autonomy_state = autonomy_dominion }	
+	}
+}

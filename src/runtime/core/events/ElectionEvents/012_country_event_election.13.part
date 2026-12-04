@@ -1,0 +1,61 @@
+
+
+# Magnate Favors Fascism
+country_event = {
+	id = election.13
+	title = election.13.t
+	desc = election.13.d
+	picture = GFX_report_event_fascist_gathering
+	
+	is_triggered_only = yes
+
+	trigger = {
+		NOT = { 
+			AND = {
+				Tag = USA
+				date < 1949.1.1
+			}
+		}
+		NOT = {	#Hearts of Korea MOD
+			AND = {
+				tag = KOR
+				has_completed_focus = KOR_democracy_advance_forward 
+			}
+		}
+		DEN_aat = no #Denmark has custom election events
+		AST_taog = no #Australia has custom election events
+		has_government = democratic
+		has_idea_with_trait = motorized_equipment_manufacturer
+	}
+	
+	option = {
+		name = election.13.a
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 1
+				can_lose_democracy_support = yes
+			}
+		}
+		add_popularity = {
+			ideology = fascism
+			popularity = 0.10
+		}
+	}
+
+	option = {
+		name = election.13.b
+		ai_chance = {
+			base = 0
+			modifier = {
+				add = 1
+				can_lose_democracy_support = no
+			}
+		}
+		add_popularity = {
+			ideology = democratic
+			popularity = 0.05
+		}
+		remove_ideas_with_trait = motorized_equipment_manufacturer
+	}
+}

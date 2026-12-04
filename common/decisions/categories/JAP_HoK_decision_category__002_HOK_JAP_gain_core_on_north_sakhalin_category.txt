@@ -1,0 +1,12 @@
+
+
+#20260909_kpopmodder: HoK 민주 루트용 북사할린 결정 카테고리를 복구합니다.
+#20261203_kpopmodder: Keep one decision-category registration per file.
+HOK_JAP_gain_core_on_north_sakhalin_category = {
+	icon = generic_formable_nations
+	picture = GFX_decision_cat_jap_unite_karafuto
+
+	allowed = {
+		original_tag = JAP
+	}
+}

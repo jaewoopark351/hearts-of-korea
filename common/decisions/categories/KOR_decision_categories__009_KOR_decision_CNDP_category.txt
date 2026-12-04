@@ -1,0 +1,12 @@
+
+
+#20261203_kpopmodder: Keep one decision-category registration per file.
+KOR_decision_CNDP_category = {
+	icon = generic_political_actions
+	
+	picture = GFX_decision_cat_kor_CNDP
+	
+	allowed = {
+		original_tag = KOR
+	}
+}

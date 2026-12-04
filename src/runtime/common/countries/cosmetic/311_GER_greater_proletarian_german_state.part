@@ -1,0 +1,6 @@
+
+
+GER_greater_proletarian_german_state = {
+	color = rgb { 90 0 0 }
+	color_ui = rgb { 90 0 0 }
+}

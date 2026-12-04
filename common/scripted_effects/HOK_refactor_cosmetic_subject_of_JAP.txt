@@ -1,0 +1,12 @@
+#20261203_kpopmodder: Separate cosmetic subject of JAP without changing caller scope or effect order.
+HOK_refactor_cosmetic_subject_of_JAP = {
+	if = {
+		limit = { 
+			AND = { 
+				TAG = KOR
+				is_subject_of = JAP
+			}
+		}
+		set_cosmetic_tag = KOR_JAP
+	}
+}

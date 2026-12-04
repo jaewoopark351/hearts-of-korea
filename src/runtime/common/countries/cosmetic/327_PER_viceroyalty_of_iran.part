@@ -1,0 +1,6 @@
+
+
+PER_viceroyalty_of_iran = {
+	color = rgb { 139 0 0 }
+	color_ui = rgb { 139 0 0 }
+}

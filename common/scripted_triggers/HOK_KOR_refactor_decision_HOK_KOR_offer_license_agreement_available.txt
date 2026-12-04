@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate decision HOK KOR offer license agreement available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_offer_license_agreement_available = {
+	has_government = democratic
+	has_capitulated = no
+	is_subject = no
+	is_faction_leader = yes
+}

@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate decision HOK KOR offer license agreement visible without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_offer_license_agreement_visible = {
+	has_completed_focus = HOK_KOR_asian_license_agreement
+	has_dlc = "Death or Dishonor"
+}

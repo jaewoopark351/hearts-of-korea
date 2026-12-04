@@ -1,0 +1,11 @@
+#20261203_kpopmodder: Separate independent presentation responsibilities while preserving sprite IDs, assets and block order.
+spriteTypes = {
+	spriteType = {
+		name = "GFX_decision_cat_generic_greater_mongolia"
+		texturefile = "gfx/interface/decisions/decision_cat_generic_greater_mongolia.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_cat_generic_unite_mongolia"
+		texturefile = "gfx/interface/decisions/decision_cat_generic_unite_mongolia.dds"
+	}
+}

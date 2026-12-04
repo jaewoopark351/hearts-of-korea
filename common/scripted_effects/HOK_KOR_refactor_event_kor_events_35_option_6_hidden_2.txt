@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate event kor events 35 option 6 hidden 2 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_35_option_6_hidden_2 = {
+	news_event = { id = newsk.15 hours = 6 }
+
+	USA = {
+		country_event = { id = kor_events.68 days = 7 }
+	}
+}

@@ -1,0 +1,39 @@
+
+
+#Korea proclaim revive of Goguryeo
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+news_event = {
+	id = newsk.14
+	title = newsk.14.title
+	desc = newsk.14.desc
+	picture = GFX_news_event_generic_parliament
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.14.a
+		trigger = {
+			HOK_KOR_refactor_event_newsk_14_option_7_option_gate = yes
+		}
+	}
+	option = {
+		name = newsk.14.b
+		trigger = {
+			tag = JAP
+		}
+	}
+	option = {
+		name = newsk.14.c
+		trigger = {
+			tag = KOR
+		}
+	}
+	option = {
+		name = newsk.14.d
+		trigger = {
+			tag = CHI
+		}
+	}
+}

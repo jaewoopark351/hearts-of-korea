@@ -1,0 +1,19 @@
+
+
+
+QEM = {
+   	male = {
+   		names = {
+			Gebre Mesqel Abebaw Tadasse Abebe Balcha Bekele Daba Dawit Desta Gebre Fikadu Girma Haile Hailu Jifar Kiros Moges Mulugeta Negash Roba Wolde Mekkonen Mesfin Zewde Worku Woldemichael Sisay Yohannes
+       }
+   	}
+   female = {
+       	names = {
+       		Abeba Berhane Haregewoin Kidist Meklit Seble Worknesh Yewubdar
+        }
+   }
+   surnames = {
+       Yaner Ayaner Abraham Ghebbi Lalibela Tadasse Abebaw Birru Bilen Zagwe Falash "Ad Agaw" Awi Xamta Qemant Keren Kayla
+   }
+   callsigns = { "Tana" "Semien" "Beta Israel" "Falash Mura" "Qwara" "Gondar" }
+}

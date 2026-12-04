@@ -1,0 +1,18 @@
+
+
+ASY = {
+	male = {
+		names = {
+			Aaron Aba Abai Abasja Abay Abbuschta Abbuschto Abdallah Abdelmassieh Abdelmassih Abdo Abdullahad Abedallat Abedjeschu Abedmschiho Abel Abgar "Adad-Nirari" "Ashur-Bani-Apli" Ashurbanipal Ninos Sennacherib Shalmaneser "Sharru-Ukin" "Shulmanu-Ashared" "Sin-Ahhi-Eriba" "Tiglath-Pileser" "Tukulti-Apil-Esharra" "Tukulti-Ninurta" Sargon Sankherov Ramsin Odisho Bakhira Narsai Envia Akhiqar Barsip Gelyana Denkha Zaya Hammurabi Takhelashur Takhelisho Ramsen Shimon Toma Yousip Yaqo Ashur Babel Gerges Giwarges Tatian Nabu Akad
+		}
+	}
+	female = {
+		names = {
+			Semiramis Shammuramat Oshana Shefrin Diyana Shamiram Shafira Izla Shapira Adorina
+		}
+	}
+	surnames = { 
+		Ablahat Aboona Abraham Amoo Aprim Ashurian Aziz Badal Bacchus Barkho Benyamin Chaldean Desho Duman Enwiga Farhad Geevargis Hormizd Hurmis Ibrahimi Karoukian Khubiar Lazar Malek Mirza Nuwworhaj Soleyman Urshan Warda Yawalaha Yohannan Yousif
+	}
+	callsigns = { }
+}

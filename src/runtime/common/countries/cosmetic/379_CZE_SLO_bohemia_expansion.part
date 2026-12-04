@@ -1,0 +1,6 @@
+
+
+CZE_SLO_bohemia_expansion = {
+	color = rgb { 255 166 2 }
+	color_ui = rgb { 255 166 2 }
+}

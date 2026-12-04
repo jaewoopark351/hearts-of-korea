@@ -1,0 +1,243 @@
+#20261203_kpopmodder: Separate diplomatic target processing while retaining scope and order.
+HOK_KOR_focus_grant_chinese_puppet_wargoals = {
+	create_wargoal = {
+		target = "CHI"
+		type = puppet_wargoal_focus
+		expire = 0
+	}
+	if = {
+		limit = { 
+			GXC = { NOT = { has_government = communism } }
+		}
+		create_wargoal = {
+			target = "GXC"
+			type = puppet_wargoal_focus
+			expire = 0
+		}
+	}
+	if = {
+		limit = { 
+			YUN = { NOT = { has_government = communism } }
+		}
+		create_wargoal = {
+			target = "YUN"
+			type = puppet_wargoal_focus
+			expire = 0
+		}
+	}
+	if = {
+		limit = { 
+			XSM = { NOT = { has_government = communism } }
+		}
+		create_wargoal = {
+			target = "XSM"
+			type = puppet_wargoal_focus
+			expire = 0
+		}
+	}
+	if = {
+		limit = { 
+			SIK = { NOT = { has_government = communism } }
+		}
+		create_wargoal = {
+			target = "SIK"
+			type = puppet_wargoal_focus
+			expire = 0
+		}
+	}
+	if = {
+		limit = { 
+			SHX = { NOT = { has_government = communism } }
+		}
+		create_wargoal = {
+			target = "SHX"
+			type = puppet_wargoal_focus
+			expire = 0
+		}
+	}
+}
+
+#20261203_kpopmodder: Separate diplomatic target processing while retaining scope and order.
+HOK_KOR_focus_grant_anti_colonial_wargoals = {
+	if = {
+		limit = {
+			ENG = {
+				exists = yes
+				not = { has_war_with = ROOT }
+				not = { is_in_faction_with = ROOT }
+				not = { has_completed_focus = ENG_decolonization }
+			}
+		}
+		every_country = {
+			limit = {
+				OR = {
+					original_tag = ENG
+					is_subject_of = ENG
+				}
+			}
+			ROOT = {
+				create_wargoal = {
+					target = PREV
+					type = puppet_wargoal_focus
+					expire = 0
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			ITA = {
+				exists = yes
+				not = { has_war_with = ROOT }
+				not = { is_in_faction_with = ROOT }
+				any_state = {
+					is_controlled_by = ITA
+					not = { is_core_of = ITA }
+				}
+			}
+		}
+		every_country = {
+			limit = {
+				OR = {
+					original_tag = ITA
+					is_subject_of = ITA
+				}
+			}
+			ROOT = {
+				create_wargoal = {
+					target = PREV
+					type = puppet_wargoal_focus
+					expire = 0
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			FRA = {
+				exists = yes
+				not = { has_war_with = ROOT }
+				not = { is_in_faction_with = ROOT }
+				any_state = {
+					is_controlled_by = FRA
+					not = { is_core_of = FRA }
+				}
+			}
+		}
+		every_country = {
+			limit = {
+				OR = {
+					original_tag = FRA
+					is_subject_of = FRA
+				}
+			}
+			ROOT = {
+				create_wargoal = {
+					target = PREV
+					type = puppet_wargoal_focus
+					expire = 0
+				}
+			}
+		}
+	}
+	if = {
+		limit = {
+			GER = {
+				exists = yes
+				not = { has_war_with = ROOT }
+				not = { is_in_faction_with = ROOT }
+				any_state = {
+					is_controlled_by = GER
+					not = { is_core_of = GER }
+				}
+			}
+		}
+		every_country = {
+			limit = {
+				OR = {
+					original_tag = GER
+					is_subject_of = GER
+				}
+			}
+			ROOT = {
+				create_wargoal = {
+					target = PREV
+					type = puppet_wargoal_focus
+					expire = 0
+				}
+			}
+		}
+	}
+}
+
+#20261203_kpopmodder: Separate diplomatic target processing while retaining scope and order.
+HOK_KOR_focus_grant_anti_fascist_wargoals = {
+	if = {
+		limit = {
+			GER = {
+				exists = yes
+				not = { has_war_with = ROOT }
+				not = { is_in_faction_with = ROOT }
+				has_government = fascism
+			}
+		}
+		ROOT = {
+			create_wargoal = {
+				target = GER
+				type = puppet_wargoal_focus
+				expire = 0
+			}
+		}
+	}
+	if = {
+		limit = {
+			ITA = {
+				exists = yes
+				not = { has_war_with = ROOT }
+				not = { is_in_faction_with = ROOT }
+				has_government = fascism
+			}
+		}
+		ROOT = {
+			create_wargoal = {
+				target = ITA
+				type = puppet_wargoal_focus
+				expire = 0
+			}
+		}
+	}
+	if = {
+		limit = {
+			FRA = {
+				exists = yes
+				not = { has_war_with = ROOT }
+				not = { is_in_faction_with = ROOT }
+				has_government = fascism
+			}
+		}
+		ROOT = {
+			create_wargoal = {
+				target = FRA
+				type = puppet_wargoal_focus
+				expire = 0
+			}
+		}
+	}
+	if = {
+		limit = {
+			ENG = {
+				exists = yes
+				not = { has_war_with = ROOT }
+				not = { is_in_faction_with = ROOT }
+				has_government = fascism
+			}
+		}
+		ROOT = {
+			create_wargoal = {
+				target = ENG
+				type = puppet_wargoal_focus
+				expire = 0
+			}
+		}
+	}
+}

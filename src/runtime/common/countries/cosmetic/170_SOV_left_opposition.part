@@ -1,0 +1,6 @@
+
+
+SOV_left_opposition = {
+    color = rgb { 224 5 5 }
+    color_ui = rgb { 193 81 81 }
+}

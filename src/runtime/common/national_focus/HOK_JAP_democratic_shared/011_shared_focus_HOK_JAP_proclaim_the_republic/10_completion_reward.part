@@ -1,0 +1,14 @@
+
+	completion_reward = {
+		add_country_leader_role = {
+			character = HOK_JAP_tatsuji_fuse
+			country_leader={
+				ideology=liberalism
+				traits={ JAP_champion }
+				expire="1965.1.1.1"
+			}
+			promote_leader = yes
+		}
+
+		country_event = { id = hok_jap_democratic.22 }
+	}

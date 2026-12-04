@@ -1,0 +1,31 @@
+
+
+##freedom to indochina(KOR)
+#20261108_kpopmodder: Carry Indochina independence and the existing Laos/Cambodia federation-core policy across current successor states.
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.62
+	title = kor_events.62.t
+	desc = kor_events.62.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	
+	option = { #accept
+		name = kor_events.62.a
+		ai_chance = {
+			factor = 60
+		}
+		HOK_KOR_refactor_event_kor_events_62_option_6_apply_1 = yes
+
+	}
+	
+	option = { #refuse
+		name = kor_events.62.b
+		ai_chance = {
+			factor = 40
+		}
+		HOK_KOR_refactor_event_kor_events_62_option_7_apply_1 = yes
+
+	}
+}

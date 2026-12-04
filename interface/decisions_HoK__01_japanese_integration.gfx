@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate independent presentation responsibilities while preserving sprite IDs, assets and block order.
+spriteTypes = {
+	spriteType = {
+		name = "GFX_decision_cat_jap_unite_karafuto"
+		texturefile = "gfx/interface/decisions/decision_cat_jap_unite_karafuto.dds"
+	}
+}

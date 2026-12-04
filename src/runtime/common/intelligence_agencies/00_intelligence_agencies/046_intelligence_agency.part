@@ -1,0 +1,14 @@
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_AST_investigation_branch
+	names = { "The Investigation Branch" }
+
+	default = {
+		original_tag = AST
+	}
+	available = {
+		original_tag = AST
+	}
+}

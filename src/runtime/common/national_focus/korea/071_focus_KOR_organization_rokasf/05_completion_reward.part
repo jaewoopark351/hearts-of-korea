@@ -1,0 +1,20 @@
+
+		completion_reward = {
+			add_ideas = special_forces
+			set_technology = { paratroopers = 1 }
+			show_unit_leaders_tooltip = KOR_Gongsu_Kim			
+			custom_effect_tooltip = KOR_organization_rokasf_tt
+			hidden_effect = {
+				#20261203_kpopmodder: Keep formation processing inside its existing hidden-effect boundary.
+				HOK_KOR_focus_form_airborne_divisions = yes
+			}
+			if = {
+				limit = {
+					AND = {
+						has_dlc = "Arms Against Tyranny"
+						KOR = { has_global_flag = kor_hok_gookppong_enabled_flag }
+					}
+				}
+				add_potential_special_forces_tree = yes
+			}			
+		}

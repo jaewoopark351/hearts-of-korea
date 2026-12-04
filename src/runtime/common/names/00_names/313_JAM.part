@@ -1,0 +1,24 @@
+
+
+JAM = {
+	male = {
+		names = {
+			Alexander Andrew Anthony Asafa Augustus Barrington Ben Bob Buju Brian Bruce Charlie Chili Claude Clive Colin Coxsone Damian Dennis Desmond Devon Donald Donovan Duke Eddies Edward Ekwueme Ernest Geoffrey George Henry
+			Ini Jean Jimmy John Kei Kwame Lee Lenford Linford Malachi Marcus Mervyn Michael Mike Neville Norman Oku Orville Osbourne Patrick Paul Peter Philip Ricardo Robert Roger Sean Selvin Shabba Steve Stuart Thomas Trevor
+			Usain Victor Winston Wynton Yohan Ziggy
+		}
+	}
+	female = {
+		names = {
+			Alecia Carla Carolyn Christine Claudia Courtney Dawn Diana Edna Erna "Jody-Anne" Kiffra Lisa Louise Lorna Marcia Margaret Marion Merlene Michelle Opal Pamela Patricia Portia Stacey Sylvia Tami Tessanne Velma Venice
+			Veronica
+		}
+	}
+	surnames = {
+		Adisa Bailey Banton Baugh "Bennett-Coverly" Blake Bolt Bogle Breeze Brodber Bucknor Burrell Bustamante Campbell "Cezair-Thompson" Channer Chaplin Chin Christie Chynn Cliff Cooper Craig Davis Dawes Dekker Dodd
+		Douglas Ewing Figueroa Gardner Garvey Girvan Glave Golding Goodison Goulbourne Hall Hanna Hardy Harvey Hastings Henriques Henry Holding Johnson Kamoze Kelly King Kingston Kong "Lee-Chin" Mais Manley Marley Maxwell
+		McCallum McKay McKenzie McNeill Meeks Miller Moore Mordecai Morris Munroe Neil Onuora Ottey Pablo Patterson Paul Denn Perry Philip Pollard Powell Quarrie Ranglin Rankine Ranks Reid Rodney Ruddock Salkey Saw Scott Seaga
+		"Simpson-Miller" Smith Solomon Thelwell Tosh Walsh Watson Wedderburn White Williamson Winkler Wynter
+	}
+	callsigns = { }
+}

@@ -1,0 +1,15 @@
+#20261203_kpopmodder: Separate event newsk 22 trigger without changing caller scope or effect order.
+HOK_KOR_refactor_event_newsk_22_trigger = {
+	KOR = { controls_province = 9843 }
+	OR = {
+		AND = {
+			608 = { is_owned_by = CHI }
+			KOR = { has_war_with = CHI }
+		}
+		AND = {
+			608 = { is_owned_by = HBC }
+			KOR = { has_war_with = HBC }
+		}
+	}
+	NOT = { has_global_flag = fall_of_beijing_kor }
+}

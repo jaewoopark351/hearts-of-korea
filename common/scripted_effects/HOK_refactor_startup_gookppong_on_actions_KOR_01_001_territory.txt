@@ -1,0 +1,20 @@
+#20261203_kpopmodder: Separate startup gookppong on actions KOR 01 001 territory without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_on_actions_KOR_01_001_territory = {
+	transfer_state = 716
+	transfer_state = 745
+	transfer_state = 328
+	transfer_state = 717
+	transfer_state = 714
+	transfer_state = 761
+	transfer_state = 715
+	transfer_state = 610
+
+	716 = { add_core_of = KOR }
+	745 = { add_core_of = KOR }
+	328 = { add_core_of = KOR }
+	717 = { add_core_of = KOR }
+	714 = { add_core_of = KOR }
+	761 = { add_core_of = KOR }
+	715 = { add_core_of = KOR }
+	610 = { add_core_of = KOR }
+}

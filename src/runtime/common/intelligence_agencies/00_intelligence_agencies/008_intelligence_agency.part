@@ -1,0 +1,19 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_JAP_Kempeitai
+	names = { "Kempeitai" }
+	
+	default = { 
+		tag = JAP 
+		has_completed_focus = JAP_establish_the_gunbatsu
+	}
+	available = { 
+		original_tag = JAP 
+		OR = {
+			has_government = neutrality
+			has_government = fascism
+		}
+	}
+}

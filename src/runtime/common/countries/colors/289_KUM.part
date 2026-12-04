@@ -1,0 +1,5 @@
+
+KUM = {
+	color = rgb { 255 230 128 }
+	color_ui = rgb { 153 122 0 }	
+}

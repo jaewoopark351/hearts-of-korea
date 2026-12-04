@@ -1,0 +1,6 @@
+
+
+CHI_panthay_empire = {
+	color = rgb { 0 102 153 }
+	color_ui = rgb { 0 51 77 }
+}

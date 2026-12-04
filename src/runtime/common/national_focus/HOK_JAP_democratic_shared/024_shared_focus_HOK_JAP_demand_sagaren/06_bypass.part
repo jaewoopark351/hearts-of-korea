@@ -1,0 +1,8 @@
+
+
+	bypass = {
+		OR = {
+			SOV = { exists = no }
+			owns_state = 655
+		}
+	}

@@ -1,0 +1,5 @@
+
+		completion_reward = {
+			#20261203_kpopmodder: Separate regional air-base construction without changing control gates.
+			HOK_KOR_focus_expand_regional_air_bases = yes
+		}

@@ -1,0 +1,6 @@
+
+
+ARG_independent_democracy_democratic = {
+	color = rgb { 170 169 173 }
+	color_ui = rgb { 170 169 173 }
+}

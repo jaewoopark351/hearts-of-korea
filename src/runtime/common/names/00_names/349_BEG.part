@@ -1,0 +1,19 @@
+
+
+
+BEG = {
+   	male = {
+   		names = {
+			Keegan Hassan Shadli Attom Abdu Ateyb Yaregal Ahmed Nasir Ashadli Hasen Noham Saare Semhar Senai Tesfalem Amanuel Anbessa Araya Bahta Berekhet Eyob
+       }
+   	}
+   female = {
+       	names = {
+       		Abeba Berhane Asmeret Bilet Daniat Haben Hadnet
+        }
+   }
+   surnames = {
+       Mustapha Ali Mohammed Ahmed Aysheshum Hasen Metekel Kamashi Asosa Welega
+   }
+   callsigns = { "Berta" "Gumuz" "Uduk" "Funj" "Benishangul" }
+}

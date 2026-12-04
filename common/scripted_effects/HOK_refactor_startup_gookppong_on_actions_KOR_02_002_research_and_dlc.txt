@@ -1,0 +1,11 @@
+#20261203_kpopmodder: Separate startup gookppong on actions KOR 02 002 research and dlc without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_on_actions_KOR_02_002_research_and_dlc = {
+	add_research_slot = 2
+
+	#INDUSTRY
+	set_technology = {
+		fuel_refining = 1
+		fuel_silos = 1
+		popup = no
+	}
+}

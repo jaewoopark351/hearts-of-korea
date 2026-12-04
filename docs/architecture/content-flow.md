@@ -2,6 +2,8 @@
 
 작성·소스 확인: **2026-11-19 (Asia/Seoul)**. 기준은 `feat/korean-focus-expansion-ai`, HEAD `0c19f58fa7a9ff898196dcdbe46edfd0ad5fdbbc` 위의 **현재 미커밋 작업 트리**다. 아래 그림은 선택한 소스의 연결을 설명하며, 새 런타임·UI·정상 진행·저장 검증 결과를 추가하지 않는다.
 
+**2026-12-03 호출 후속:** D05에 책임별 처리 helper를 반영했다. 기존 ID·분기·효과 순서는 유지하며 등록부와 처리를 나눈 것이다. 현재 정의 위치는 [편집 원본 안내](../HOK_RUNTIME_SOURCE_LAYOUT.md)와 [소스 이관 인덱스](../data/HOK_RUNTIME_SOURCE_INDEX.json)에서 찾는다. 나머지 중점 선행·배타·배치 관계 도표는 그 관계가 바뀌지 않아 유지한다. 실행 확인 범위는 [구현 기록](../incidents/2026-12-03-project-refactoring.md)을 따른다.
+
 [아키텍처 목차](README.md) · [프로젝트 README](../../README.md) · [도메인과 scope](domain-model.md) · [유지·갱신 안내](maintenance.md)
 
 <a id="d05-call-and-reference"></a>
@@ -27,33 +29,42 @@ flowchart TB
     Gate[scripted triggers<br/>can_form / can_transfer_state]
     Targets[scripted trigger<br/>HOK_KOR_is_chinese_democratic_support_target]
     Civic[scripted effect<br/>HOK_KOR_monthly_civic_update]
+    Transfer["영토 이전 처리 helper"]
+    SupportApply["지원 결정 적용 helper<br/>기존 hidden_effect 안에서 호출"]
+    Recognize["중국 인정 결정 적용 helper"]
+    EventApply["kor_events.62 수락 처리 helper"]
+    Drift["시민사회 월간 정책 변화 helper"]
+    Sync["HOK_KOR_sync_civic_state<br/>저장 상태의 보정 투영"]
     Data[(Country / State / Character 데이터)]
     Idea[기간제 idea<br/>KOR_democrat_sponsored_by_korea]
 
     F -->|completion_reward| Form
     Form -. limit와 후보 재확인 .-> Gate
     Gate -. 적격 관계 조회 .-> Data
-    Form -->|생성·영토 이전·소속 변경| Data
+    Form -->|create_dynamic_country| Data
+    Form --> Transfer -->|선택된 주의 transfer_state| Data
     Form --> Core
-    D -->|KCH 문맥의 helper 호출| Core
-    D -->|CHI 한정 annex_country| Data
+    D --> Recognize
+    Recognize -->|KCH 문맥의 helper 호출| Core
+    Recognize -->|CHI 한정 annex_country| Data
     Core -->|State scope의 add_core_of| Data
     S -. available와 지급 대상 필터 .-> Targets
     Targets -. 존재와 태그 조회 .-> Data
-    S -->|complete_effect의 add_timed_idea| Idea
+    S --> SupportApply -->|대상 필터 뒤 add_timed_idea| Idea
     Idea -->|대상국의 기간제 국민정신| Data
-    E -->|직접 transfer_state 등| Data
+    E --> EventApply -->|transfer_state 등| Data
     O -->|KOR scope로 명시 호출| Civic
-    Civic -->|월간 갱신| Data
+    Civic --> Drift -->|월간 변수 변화| Data
+    Civic --> Sync -->|정책·영향·부패 보정| Data
 ```
 
 | 그림의 경로 | 읽은 실제 정의 | 해석의 경계 |
 |---|---|---|
-| 중국 축출 중점 → 출범 helper | [한국 중점](../../common/national_focus/korea.txt)의 `KOR_overthrow_the_chinese_dictators`, [출범 효과](../../common/scripted_effects/HOK_KOR_chinese_government_effects.txt), [공용 주 트리거](../../common/scripted_triggers/HOK_KOR_chinese_government_state_triggers.txt) | `completion_reward` 안의 순서와 helper의 입력 scope를 확인한다. 툴팁만으로 효과 호출을 대신하지 않는다. |
-| 중국 인정 결정 → 공용 핵심주 helper | [한국 결정](../../common/decisions/KOR_decision.txt)의 `KOR_New_China_Government` | 인정 결정은 CHI 한정 합병과 공용 핵심주 부여를 사용한다. 출범 helper 전체를 재호출하지 않는다. |
-| 중국 지원 결정 → 필터·기간제 국민정신 | [지원 결정](../../common/decisions/HOK_KOR_democratic_support.txt), [16태그 필터](../../common/scripted_triggers/HOK_KOR_chinese_democratic_support_triggers.txt), [기존 국민정신](../../common/ideas/korea.txt) | 결정 효과는 당시 현존하는 적격 국가를 순회한다. 지원 이후 생긴 국가에 자동 소급 지급하는 반복 후크가 아니다. |
-| 사건 선택지 → 직접 효과 | [한국 사건](../../events/korea.txt)의 `kor_events.62` 수락 선택지 | 인도차이나 관련 별도 경로다. 산둥 출범이 이 사건을 호출한다는 선은 없다. |
-| 월간 후크 → 명시적 KOR scope → civic helper | [시민사회 후크](../../common/on_actions/HOK_KOR_civic_on_actions.txt), [시민사회 효과](../../common/scripted_effects/HOK_KOR_civic_effects.txt) | 월간 호출의 대표 예다. 다른 후크의 ROOT·FROM이나 호출 주기를 여기에서 추론하지 않는다. |
+| 중국 축출 중점 → 출범 helper | [한국 중점](../../common/national_focus/korea.txt)의 `KOR_overthrow_the_chinese_dictators`, [출범 조정 효과](../../common/scripted_effects/HOK_KOR_chinese_government_effects__003_HOK_KOR_form_chinese_democratic_government.txt), [영토 이전 처리](../../common/scripted_effects/HOK_KOR_refactor_chinese_government_transfer_selected_territory.txt) | `completion_reward` 안의 순서와 helper의 입력 scope를 확인한다. 툴팁만으로 효과 호출을 대신하지 않는다. |
+| 중국 인정 결정 → 공용 핵심주 helper | [인정 결정 등록](../../common/decisions/KOR_decision__020_KOR_New_China_Government.txt), [인정 적용](../../common/scripted_effects/HOK_KOR_refactor_decision_KOR_New_China_Government_complete_effect_apply_2.txt), [핵심주 부여](../../common/scripted_effects/HOK_KOR_chinese_government_effects.txt) | 인정 결정은 CHI 한정 합병과 공용 핵심주 부여를 사용한다. 출범 helper 전체를 재호출하지 않는다. |
+| 중국 지원 결정 → 필터·기간제 국민정신 | [지원 결정](../../common/decisions/HOK_KOR_democratic_support.txt), [16태그 필터](../../common/scripted_triggers/HOK_KOR_chinese_democratic_support_triggers.txt), [지원 적용](../../common/scripted_effects/HOK_KOR_refactor_decision_HOK_KOR_support_democracy_in_china_complete_effect_hidden_2.txt), [기존 국민정신](../../common/ideas/korea__001_country__023_KOR_democrat_sponsored_by_korea.txt) | 결정 효과는 당시 현존하는 적격 국가를 순회한다. 지원 이후 생긴 국가에 자동 소급 지급하는 반복 후크가 아니다. |
+| 사건 선택지 → 적용 helper | [한국 사건](../../events/korea__064_kor_events_62.txt)의 `kor_events.62` 수락 선택지, [수락 처리](../../common/scripted_effects/HOK_KOR_refactor_event_kor_events_62_option_6_apply_1.txt) | 인도차이나 관련 별도 경로다. 산둥 출범이 이 사건을 호출한다는 선은 없다. |
+| 월간 후크 → 명시적 KOR scope → civic helper | [시민사회 후크](../../common/on_actions/HOK_KOR_civic_on_actions.txt), [월간 조정](../../common/scripted_effects/HOK_KOR_civic_effects__018_HOK_KOR_monthly_civic_update.txt), [정책 변화](../../common/scripted_effects/HOK_KOR_refactor_civic_monthly_policy_drift.txt), [상태 투영](../../common/scripted_effects/HOK_KOR_civic_effects.txt) | 월간 호출의 대표 예다. 다른 후크의 ROOT·FROM이나 호출 주기를 여기에서 추론하지 않는다. |
 
 코드상의 이름 참조와 파일 로드는 구분한다. 같은 helper 이름의 참조가 있다는 사실만으로 파일 발견·정의 등록·올바른 scope 실행·실제 표시가 모두 확인된 것은 아니다. 활성 번역의 동일 파일명 덮어쓰기와 바닐라 상속도 기능별 명세에서 따로 추적한다.
 
@@ -136,4 +147,4 @@ flowchart TB
 
 공용 helper의 이름·호출부·scope가 바뀌면 D05를, 직접 선행·상호 배타가 바뀌면 D06을, `relative_position_id`·좌표·offset이 바뀌면 D07과 최신 배치 명세를 함께 갱신한다. 지원 결정의 노출·가용·비용·기간·지급 대상·재구매 규칙이 바뀌면 위 주기 설명도 함께 갱신한다. 플레이어 안내·지역 대상 변경을 하기 전에는 [변경 영향 검토 절차](../HOK_CHANGE_COVERAGE_REVIEW.md)와 관련 [현지화](../../.agents/skills/hok-localisation-review/SKILL.md)·[주 참조](../../.agents/skills/hok-state-reference-review/SKILL.md) 스킬을 먼저 읽는다.
 
-도면은 전체 중점 트리·모든 사건 체인·전역 후크의 전수 감사가 아니다. 실제 파일 로드, 효과 실행, 표시, 정상 진행, 새 저장 왕복과 기존 저장 호환은 해당 [기능 명세](../HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md)·사건 기록에서 따로 판정한다. 이번 문서 작업은 새 검사·스크립트·렌더러·게임 실행을 포함하지 않는다.
+도면은 전체 중점 트리·모든 사건 체인·전역 후크의 전수 감사가 아니다. 실제 파일 로드, 효과 실행, 표시, 정상 진행, 새 저장 왕복과 기존 저장 호환은 해당 [기능 명세](../HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md)·사건 기록에서 따로 판정한다. 2026-11-19 최초 문서화는 새 검사·스크립트·렌더러·게임 실행을 포함하지 않았다. 2026-12-03의 D05 실제 렌더와 엔진 초기 로드 비교는 위 후속 구현 기록으로 구분한다.

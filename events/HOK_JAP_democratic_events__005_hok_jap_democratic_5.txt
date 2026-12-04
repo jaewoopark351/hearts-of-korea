@@ -1,0 +1,22 @@
+
+
+#20260909_kpopmodder: 원작 민주 내전을 이식하며 MAN·MEN·CHI가 없으면 해당 후속 scope 호출을 건너뜁니다.
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = hok_jap_democratic.5
+	title = hok_jap_democratic.5.t
+	desc = hok_jap_democratic.5.d
+	picture = GFX_report_event_japanese_soldiers_02
+	is_triggered_only = yes
+
+	option = {
+		name = hok_jap_democratic.5.a
+		ai_chance = { base = 10 }
+		HOK_refactor_event_hok_jap_democratic_5_option_6_apply_1 = yes
+
+
+		hidden_effect = {
+			HOK_refactor_event_hok_jap_democratic_5_option_6_hidden_7 = yes
+		}
+	}
+}

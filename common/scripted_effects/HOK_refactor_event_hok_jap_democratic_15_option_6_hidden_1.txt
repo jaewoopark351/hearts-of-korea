@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate event hok jap democratic 15 option 6 hidden 1 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_15_option_6_hidden_1 = {
+	random_list = {
+		50 = { country_event = { id = hok_jap_democratic.16 days = 1 } }
+		50 = { country_event = { id = hok_jap_democratic.17 days = 1 } }
+	}
+}

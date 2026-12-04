@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate decision HOK KOR yeo labor compact project cancel effect hidden 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_yeo_labor_compact_project_cancel_effect_hidden_1 = {
+	clr_country_flag = HOK_KOR_communist_governance_active
+	set_country_flag = { flag = HOK_KOR_communist_governance_cooldown value = 1 days = 90 }
+}

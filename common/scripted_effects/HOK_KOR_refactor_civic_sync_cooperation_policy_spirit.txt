@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate civic sync cooperation policy spirit without changing caller scope or effect order.
+HOK_KOR_refactor_civic_sync_cooperation_policy_spirit = {
+	if = {
+		limit = { has_country_flag = HOK_KOR_policy_cooperation }
+		if = { limit = { NOT = { has_idea = HOK_KOR_chaebol_cooperation } } add_ideas = HOK_KOR_chaebol_cooperation }
+	} else = { remove_ideas = HOK_KOR_chaebol_cooperation }
+}

@@ -1,0 +1,5 @@
+
+
+	bypass = {
+		KOR = { is_in_faction_with = JAP }
+	}

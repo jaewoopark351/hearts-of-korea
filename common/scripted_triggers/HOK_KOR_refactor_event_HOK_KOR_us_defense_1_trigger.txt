@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate event HOK KOR us defense 1 trigger without changing caller scope or effect order.
+HOK_KOR_refactor_event_HOK_KOR_us_defense_1_trigger = {
+	KOR = {
+		exists = yes
+		has_country_flag = HOK_KOR_us_defense_station_requested
+		NOT = { has_country_flag = HOK_KOR_us_defense_station_resolved }
+	}
+}

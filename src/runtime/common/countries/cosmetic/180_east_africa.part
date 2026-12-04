@@ -1,0 +1,6 @@
+
+
+east_africa = {
+ color = rgb { 204 51 0 }
+ color_ui = rgb { 102 26 0 }
+}

@@ -1,0 +1,12 @@
+#20261203_kpopmodder: Separate event hok jap democratic 6 option 6 apply 1 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_6_option_6_apply_1 = {
+	if = {
+		limit = { has_idea = MAN_kwantung_veto }
+		remove_ideas = MAN_kwantung_veto
+	}
+	#20260909_kpopmodder: 원작의 man_restored 표기를 현행 MAN_restored cosmetic tag로 수정합니다.
+	set_cosmetic_tag = MAN_restored
+	add_country_leader_trait = nationalist_symbol
+	set_rule = { can_create_factions = yes }
+	create_faction = HoK_faction_name_greater_qing_empire
+}

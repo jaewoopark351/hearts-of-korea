@@ -1,0 +1,27 @@
+
+
+#coronation of lee eun(hwan)
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+news_event = {
+	id = newsk.16
+	title = newsk.16.title
+	desc = newsk.16.desc
+	picture = GFX_newsk_event_014
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.16.a
+		trigger = {
+			HOK_KOR_refactor_event_newsk_16_option_7_option_gate = yes
+		}
+	}
+	option = {
+		name = newsk.16.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

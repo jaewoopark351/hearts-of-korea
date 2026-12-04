@@ -1,0 +1,38 @@
+
+
+#20261119_kpopmodder: Form one supervised democratic government from protected Shandong seeds and connected support-based defections, without starting wars.
+#20261203_kpopmodder: Keep this stable helper contract in its own responsibility file.
+HOK_KOR_form_chinese_democratic_government = {
+	if = {
+		limit = { HOK_KOR_chinese_government_can_form = yes }
+		save_event_target_as = HOK_KOR_chinese_government_sponsor
+		HOK_KOR_refactor_chinese_government_collect_candidate_budgets = yes
+
+		HOK_KOR_refactor_chinese_government_select_founding_territory = yes
+
+		HOK_KOR_refactor_chinese_government_expand_connected_selection = yes
+
+		create_dynamic_country = {
+			original_tag = KCH
+			#20261119_kpopmodder: Carry the created country across its separate effect context and clear this target before returning.
+			save_global_event_target_as = HOK_KOR_chinese_democratic_government
+			HOK_KOR_refactor_chinese_government_initialize_leadership = yes
+
+			HOK_KOR_chinese_government_grant_mainland_cores = yes
+			HOK_KOR_refactor_chinese_government_bootstrap_capital = yes
+
+		}
+		HOK_KOR_refactor_chinese_government_prepare_airbase_receiver = yes
+
+		HOK_KOR_refactor_chinese_government_transfer_supported_forces = yes
+
+		HOK_KOR_refactor_chinese_government_suppress_expiring_donor_loot = yes
+
+		HOK_KOR_refactor_chinese_government_transfer_selected_territory = yes
+
+		HOK_KOR_refactor_chinese_government_establish_dominion_relationship = yes
+
+		HOK_KOR_refactor_chinese_government_cleanup_formation_session = yes
+
+	}
+}

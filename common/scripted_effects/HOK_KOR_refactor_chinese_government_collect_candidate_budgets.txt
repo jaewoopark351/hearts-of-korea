@@ -1,0 +1,16 @@
+#20261203_kpopmodder: Separate chinese government collect candidate budgets without changing caller scope or effect order.
+HOK_KOR_refactor_chinese_government_collect_candidate_budgets = {
+	every_country = {
+		limit = { HOK_KOR_chinese_government_is_donor = yes }
+		set_country_flag = HOK_KOR_chinese_government_snapshot
+		set_variable = { HOK_KOR_chinese_government_land_budget = 0 }
+		set_variable = { HOK_KOR_chinese_government_share = party_popularity@democratic }
+		clamp_variable = { var = HOK_KOR_chinese_government_share min = 0 max = 0.90 }
+		every_owned_state = {
+			limit = { HOK_KOR_chinese_government_can_transfer_state = yes }
+			set_state_flag = HOK_KOR_chinese_government_candidate
+			PREV = { add_to_variable = { HOK_KOR_chinese_government_land_budget = 1 } }
+		}
+		multiply_variable = { HOK_KOR_chinese_government_land_budget = HOK_KOR_chinese_government_share }
+	}
+}

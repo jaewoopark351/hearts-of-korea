@@ -1,0 +1,18 @@
+
+		SIC = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = {
+				SIC_push_back_the_tibetans
+				SIC_sichuan_still_stands
+				SIC_the_armies_of_yang_sen
+			}
+		}

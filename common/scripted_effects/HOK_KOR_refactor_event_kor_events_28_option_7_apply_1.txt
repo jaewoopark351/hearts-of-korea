@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate event kor events 28 option 7 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_28_option_7_apply_1 = {
+	KOR = {
+		country_event = { id = KOR_events.30 days = 1 }
+	}
+}

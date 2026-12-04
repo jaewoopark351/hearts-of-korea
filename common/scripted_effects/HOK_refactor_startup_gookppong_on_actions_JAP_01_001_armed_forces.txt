@@ -1,0 +1,11 @@
+#20261203_kpopmodder: Separate startup gookppong on actions JAP 01 001 armed forces without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_on_actions_JAP_01_001_armed_forces = {
+	delete_unit = { state = 716 }
+	delete_unit = { state = 745 }
+	delete_unit = { state = 328 }
+	delete_unit = { state = 717 }
+	delete_unit = { state = 714 }
+	delete_unit = { state = 761 }
+	delete_unit = { state = 715 }
+	delete_unit = { state = 610 }
+}

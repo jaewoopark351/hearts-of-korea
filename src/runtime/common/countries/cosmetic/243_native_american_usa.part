@@ -1,0 +1,6 @@
+
+
+native_american_usa = {
+	color = rgb { 153 153 102 }
+	color_ui = rgb { 46 46 31 }
+}

@@ -1,0 +1,21 @@
+
+	completion_reward = {
+		add_political_power = 120
+		add_timed_idea = { idea = JAP_strengthen_civilian_government days = 1095 }
+		custom_effect_tooltip = available_political_advisor
+		show_ideas_tooltip = kijuro_shidehara
+		hidden_effect = {
+			#20260909_kpopmodder: focus 완료 판정 전에도 같은 reward의 relayout이 HoK 선택을 읽도록 flag를 먼저 설정합니다.
+			set_country_flag = HOK_JAP_democratic_branch_selected
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				mark_focus_tree_layout_dirty = yes
+			}
+			#20261106_kpopmodder: Character registration now runs once in Japan history; later focus unlocks are unchanged.
+		}
+	}

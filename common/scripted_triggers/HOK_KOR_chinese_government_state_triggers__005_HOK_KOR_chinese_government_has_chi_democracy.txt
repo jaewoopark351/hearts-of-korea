@@ -1,0 +1,10 @@
+
+
+#20261119_kpopmodder: Share the inclusive CHI democratic-majority requirement between focus eligibility and formation.
+#20261203_kpopmodder: Keep this stable helper contract in its own responsibility file.
+HOK_KOR_chinese_government_has_chi_democracy = {
+	CHI = {
+		exists = yes
+		NOT = { democratic < 0.50 }
+	}
+}

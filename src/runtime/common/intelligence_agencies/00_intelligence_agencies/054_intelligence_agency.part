@@ -1,0 +1,22 @@
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_AFG_neutrality
+	names = { "Istikhbarat" } 
+	
+	default = { 
+		tag = AFG 
+		OR = {
+			has_government = neutrality
+			has_government = fascism
+		}
+	} 
+	available = { 
+		original_tag = AFG 
+		OR = {
+			has_government = neutrality
+			has_government = fascism
+		}
+	}
+}

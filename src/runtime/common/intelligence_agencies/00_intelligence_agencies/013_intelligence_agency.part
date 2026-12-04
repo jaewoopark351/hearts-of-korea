@@ -1,0 +1,16 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_BEL_vsse
+	names = { "VSSE" }
+	
+	default = { 
+		tag = BEL 
+		always = no
+	}
+	available = { 
+		original_tag = BEL 
+		has_dlc = "Gotterdammerung"
+	}
+}

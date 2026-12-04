@@ -1,0 +1,12 @@
+
+
+		completion_reward = {
+			#20261203_kpopmodder: Separate colonial construction without changing random choices or advisor notices.
+			HOK_JAP_focus_construct_colonial_industry = yes
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = available_industrial_concern
+			show_ideas_tooltip = oriental_development_company
+			
+		}

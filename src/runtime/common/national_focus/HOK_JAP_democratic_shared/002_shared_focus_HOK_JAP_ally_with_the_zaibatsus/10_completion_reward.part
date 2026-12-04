@@ -1,0 +1,10 @@
+
+
+	completion_reward = {
+		#20261203_kpopmodder: Separate ordered construction grants from research and spirit rewards.
+		HOK_JAP_focus_construct_zaibatsu_factories = yes
+		swap_ideas = {
+			add_idea = JAP_zaibatsus_empowered
+			remove_idea = JAP_zaibatsus
+		}
+	}

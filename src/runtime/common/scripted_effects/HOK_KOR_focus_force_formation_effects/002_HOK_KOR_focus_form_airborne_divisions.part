@@ -1,0 +1,44 @@
+
+
+#20261203_kpopmodder: Keep formation processing inside its existing hidden-effect boundary.
+HOK_KOR_focus_form_airborne_divisions = {
+	division_template = {
+		name = "Gongsu-Sadan"
+		priority = 2
+		division_names_group = KOR_PAR_01
+		regiments = {
+			paratrooper = { x = 0 y = 0 }
+			paratrooper = { x = 0 y = 1 }
+			paratrooper = { x = 0 y = 2 }
+				
+		    	   		 	paratrooper = { x = 1 y = 0 }
+			paratrooper = { x = 1 y = 1 }
+			paratrooper = { x = 1 y = 2 }
+				
+		    	   		 	paratrooper = { x = 2 y = 0 }
+			paratrooper = { x = 2 y = 1 }
+			paratrooper = { x = 2 y = 2 }
+		}
+		support = {
+			recon = { x = 0 y = 0 }      		
+			artillery = { x = 0 y = 1 }
+			engineer = { x = 0 y = 2 }
+		}
+	}
+	random_owned_controlled_state = {
+		limit = { ROOT = { has_full_control_of_state = PREV } }
+		prioritize = { 525 }#Gyeonggi
+		create_unit = {
+			division = "division_template = \"Gongsu-Sadan\" start_experience_factor = 0.3" 
+			owner = KOR
+		}
+		create_unit = {
+			division = "division_template = \"Gongsu-Sadan\" start_experience_factor = 0.3" 
+			owner = KOR
+		}
+		create_unit = {
+			division = "division_template = \"Gongsu-Sadan\" start_experience_factor = 0.3" 
+			owner = KOR
+		}
+	}
+}

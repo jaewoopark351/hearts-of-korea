@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate decision HOK KOR cndp develop gyeongsangnam visible without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_cndp_develop_gyeongsangnam_visible = {
+	has_country_flag = HOK_KOR_cndp_state_projects_v1
+	has_completed_focus = KOR_comprehensive_national_development_plan
+	1086 = { NOT = { has_state_flag = HOK_KOR_cndp_developed_v1 } }
+}

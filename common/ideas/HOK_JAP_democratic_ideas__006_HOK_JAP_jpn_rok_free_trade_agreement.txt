@@ -1,0 +1,21 @@
+#20260909_kpopmodder: 원작 HoK 일본 민주주의 분기의 전용 국민정신 7개를 namespaced 파일로 이식합니다.
+ideas = {
+	country = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+
+		HOK_JAP_jpn_rok_free_trade_agreement = {
+			allowed = { original_tag = JAP }
+			allowed_civil_war = { always = yes }
+			picture = kor_jaeryeong_plain_agricultural_products_idea
+			removal_cost = -1
+
+			modifier = {
+				attrition = -0.025
+				supply_factor = 0.05
+				supply_combat_penalties_on_core_factor = -0.05
+				out_of_supply_factor = -0.05
+			}
+		}
+	}
+}

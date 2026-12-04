@@ -1,0 +1,6 @@
+
+
+EST_FIN = {
+    color = rgb { 45 190 235 }
+    color_ui = rgb { 45 190 235 }
+}

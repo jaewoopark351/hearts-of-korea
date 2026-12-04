@@ -1,0 +1,14 @@
+
+
+#20261011_kpopmodder: Clear queued-state flags even if conditions change, then activate exactly one warned crisis.
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = HOK_KOR_CIVIC.20
+	hidden = yes
+	is_triggered_only = yes
+	trigger = { HOK_KOR_refactor_event_HOK_KOR_CIVIC_20_trigger = yes }
+	immediate = {
+		HOK_KOR_refactor_event_HOK_KOR_CIVIC_20_immediate_apply_1 = yes
+
+	}
+}

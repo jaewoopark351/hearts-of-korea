@@ -1,0 +1,6 @@
+
+
+FIN_kingdom_of_finland = { #Purple
+	color = rgb { 126 59 110 }
+	color_ui = rgb { 126 59 110 }
+}

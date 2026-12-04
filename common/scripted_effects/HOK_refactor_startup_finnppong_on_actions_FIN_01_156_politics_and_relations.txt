@@ -1,0 +1,11 @@
+#20261203_kpopmodder: Separate startup finnppong on actions FIN 01 156 politics and relations without changing caller scope or effect order.
+HOK_refactor_startup_finnppong_on_actions_FIN_01_156_politics_and_relations = {
+	if = {
+		limit = { NOT = { has_any_grand_doctrine = land } }
+		set_grand_doctrine = grand_battleplan
+	}
+	if = {
+		limit = { NOT = { has_any_grand_doctrine = naval } }
+		set_grand_doctrine = new_fleet_in_being
+	}
+}

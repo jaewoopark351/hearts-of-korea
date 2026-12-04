@@ -1,0 +1,6 @@
+ # focus = JAP_nationalize_war_industry 
+		x = 1
+		y = 1
+		relative_position_id = JAP_imperial_arsenals
+
+		cost = 10

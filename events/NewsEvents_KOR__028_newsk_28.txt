@@ -1,0 +1,37 @@
+
+
+#The Liberation of Seoul (KOR)
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+news_event = {
+	id = newsk.28
+	title = newsk.28.title
+	desc = newsk.28.desc
+	picture = GFX_newsk_event_020
+	
+	major = yes
+	
+	is_triggered_only = yes
+
+	trigger = {
+		HOK_KOR_refactor_event_newsk_28_trigger = yes
+	}
+	
+	immediate = {
+		set_global_flag = liberation_of_seoul
+	}
+	
+	option = {
+		name = newsk.28.a
+		trigger = {
+			HOK_KOR_refactor_event_newsk_28_option_9_option_gate = yes
+		}
+	}
+	option = {
+		name = newsk.28.b
+		trigger = { TAG = KOR }
+	}
+	option = {
+		name = newsk.28.c
+		trigger = { TAG = JAP }
+	}
+}

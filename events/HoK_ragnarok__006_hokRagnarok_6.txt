@@ -1,0 +1,23 @@
+
+
+#the great korean war begins! (step 5)
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = hokRagnarok.6
+	title = hokRagnarok.6.t
+	desc = hokRagnarok.6.d
+	picture = GFX_report_event_kor_intro
+	
+	fire_only_once = yes
+	
+	is_triggered_only = yes
+	
+	option = {	#bring it on!
+		name = hokRagnarok.6.a
+		ai_chance = {
+			base = 10
+		}
+		HOK_refactor_event_hokRagnarok_6_option_7_apply_1 = yes
+
+	}
+}

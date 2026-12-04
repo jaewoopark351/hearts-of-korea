@@ -1,0 +1,10 @@
+
+
+	available = {
+		has_government = democratic
+		is_subject = no
+		MAN = {
+			exists = yes
+			NOT = { has_government = democratic }
+		}
+	}

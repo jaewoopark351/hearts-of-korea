@@ -1,0 +1,6 @@
+
+		
+		completion_reward = {
+			#20261203_kpopmodder: Separate diplomatic target processing while retaining scope and order.
+			HOK_KOR_focus_grant_anti_fascist_wargoals = yes
+		}

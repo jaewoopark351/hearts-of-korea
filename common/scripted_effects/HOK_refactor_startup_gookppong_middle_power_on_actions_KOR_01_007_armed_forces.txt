@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate startup gookppong middle power on actions KOR 01 007 armed forces without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_middle_power_on_actions_KOR_01_007_armed_forces = {
+	delete_unit_template_and_units = { division_template = "Mountaineer-Division" }
+}

@@ -1,0 +1,15 @@
+
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_PAK_ISI
+	names = { "Inter-Services Intelligence" } 
+	
+	default = { 
+		tag = PAK 
+	} 
+	available = { 
+		original_tag = PAK 
+	}
+}

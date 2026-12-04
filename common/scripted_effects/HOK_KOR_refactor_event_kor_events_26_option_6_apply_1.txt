@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate event kor events 26 option 6 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_26_option_6_apply_1 = {
+	KOR = {
+		transfer_state = 597
+		transfer_state = 743
+	}
+}

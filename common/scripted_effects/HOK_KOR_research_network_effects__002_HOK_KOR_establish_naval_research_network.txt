@@ -1,0 +1,16 @@
+
+
+#20261031_kpopmodder: Connect the existing naval research focus to a facility and one independent scientist level.
+#20261203_kpopmodder: Keep this stable helper contract in its own responsibility file.
+HOK_KOR_establish_naval_research_network = {
+	if = {
+		limit = { has_dlc = "Gotterdammerung" }
+		custom_effect_tooltip = HOK_KOR_naval_research_network_tt
+		hidden_effect = {
+			HOK_KOR_refactor_research_naval_facility = yes
+
+			HOK_KOR_refactor_research_naval_scientist_training = yes
+
+		}
+	}
+}

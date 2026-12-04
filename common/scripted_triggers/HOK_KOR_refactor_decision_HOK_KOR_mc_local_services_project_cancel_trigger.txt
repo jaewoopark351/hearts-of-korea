@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision HOK KOR mc local services project cancel trigger without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_mc_local_services_project_cancel_trigger = {
+	OR = { has_civil_war = yes NOT = { tag = KOR } has_capitulated = yes NOT = { has_completed_focus = HOK_KOR_mc_service_calendar } 328 = { OR = { NOT = { is_owned_by = ROOT } NOT = { is_fully_controlled_by = ROOT } } } } 
+}

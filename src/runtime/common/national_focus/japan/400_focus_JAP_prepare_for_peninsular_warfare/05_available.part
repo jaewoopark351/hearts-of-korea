@@ -1,0 +1,21 @@
+
+
+		available = {
+			OR = {
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				AND = { controls_state = 527 controls_state = 1089 }
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				AND = { controls_state = 1028 controls_state = 1090 }
+				AND = {
+					has_subject = KOR
+					KOR = {
+						OR = {
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 527 controls_state = 1089 }
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 1028 controls_state = 1090 }
+						}
+					}
+				}
+			}
+		}

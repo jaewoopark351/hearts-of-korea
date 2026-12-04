@@ -1,0 +1,20 @@
+#20261203_kpopmodder: Separate independent presentation responsibilities while preserving sprite IDs, assets and block order.
+spriteTypes = {
+	
+	spriteType = {
+		name = "GFX_newsj_event_001"
+		texturefile = "gfx/event_pictures/newsj_event_001.dds"
+	}
+	spriteType = {
+		name = "GFX_newsj_event_002"
+		texturefile = "gfx/event_pictures/newsj_event_002.dds"
+	}
+	spriteType = {
+		name = "GFX_newsj_event_003"
+		texturefile = "gfx/event_pictures/newsj_event_003.dds"
+	}
+	spriteType = {
+		name = "GFX_newsj_event_004"
+		texturefile = "gfx/event_pictures/newsj_event_004.dds"
+	}
+}

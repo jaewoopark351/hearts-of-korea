@@ -1,0 +1,6 @@
+
+
+LGF_UNIFIED = {
+	color = rgb { 205 69 69 }
+	color_ui = rgb { 205 69 69 }
+}

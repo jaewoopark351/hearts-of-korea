@@ -1,0 +1,6 @@
+
+
+italo_ethiopian_empire = {
+	color = rgb { 71 209 71 }
+	color_ui = rgb { 71 209 71 }
+}

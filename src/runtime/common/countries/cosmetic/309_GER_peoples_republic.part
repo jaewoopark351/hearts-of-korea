@@ -1,0 +1,6 @@
+
+
+GER_peoples_republic = {
+	color = rgb { 175 20 60 }
+	color_ui = rgb { 175 20 60 }
+}

@@ -1,0 +1,33 @@
+
+
+MON_CAV_01 = 
+{
+	name = "Cavalry Divisions"
+
+	for_countries = { MON }
+
+	can_use = { always = yes }
+
+	division_types = { "cavalry" }
+
+	# Number reservation system will tie to another group.
+	link_numbering_with = { MON_INF_01 }
+
+	fallback_name = "%d-p Morin Diviz"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%d-r Morin Diviz" }
+		2 = { "%d-p Morin Diviz" }
+		3 = { "%d-p Morin Diviz" }
+		4 = { "%d-p Morin Diviz" }
+		5 = { "%d-p Morin Diviz" }
+		6 = { "%d-p Morin Diviz" }
+		7 = { "%d-p Morin Diviz" }
+		8 = { "%d-p Morin Diviz" }
+		9 = { "%d-p Morin Diviz" }
+		10 = { "%d-p Morin Diviz" }
+	}
+}

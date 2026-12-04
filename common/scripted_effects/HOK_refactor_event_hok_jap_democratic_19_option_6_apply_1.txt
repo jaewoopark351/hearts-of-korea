@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate event hok jap democratic 19 option 6 apply 1 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_19_option_6_apply_1 = {
+	#20260909_kpopmodder: 수락 시에도 소련 소유를 재검사해 제3국의 state 655를 빼앗지 않습니다.
+	if = {
+		limit = { 655 = { is_owned_by = SOV } }
+		transfer_state = 655
+	}
+}

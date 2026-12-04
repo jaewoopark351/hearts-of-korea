@@ -1,0 +1,31 @@
+﻿MON_INF_01 = 
+{
+	name = "Infantry Divisions"
+
+	for_countries = { MON }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { MON_GAR_01 }
+
+	fallback_name = "%d-p Yavgan Tsereg Diviz"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%d-r Yavgan Tsereg Diviz" }
+		2 = { "%d-p Yavgan Tsereg Diviz" }
+		3 = { "%d-p Yavgan Tsereg Diviz" }
+		4 = { "%d-p Yavgan Tsereg Diviz" }
+		5 = { "%d-p Yavgan Tsereg Diviz" }
+		6 = { "%d-p Yavgan Tsereg Diviz" }
+		7 = { "%d-p Yavgan Tsereg Diviz" }
+		8 = { "%d-p Yavgan Tsereg Diviz" }
+		9 = { "%d-p Yavgan Tsereg Diviz" }
+		10 = { "%d-p Yavgan Tsereg Diviz" }
+	}
+}

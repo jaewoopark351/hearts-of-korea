@@ -1,0 +1,24 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+	
+	industrial_concern = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+
+		samsung = {
+			
+			picture = kor_samsung
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				electronics = 0.15
+			}
+			
+			traits = { electronics_concern }
+		}
+	}
+}

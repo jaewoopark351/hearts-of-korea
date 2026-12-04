@@ -1,0 +1,20 @@
+
+
+#Maldives
+MLD = {
+	male = {
+		names = {
+			Abbas Abdulla Ahmed Azneem Bodufenvalhuge Fathulla Hassan Husain Hussain Ibrahim Ilyas Imad Ismail Koimala Maumoon Mohamed Mohammed Moosa Muhammad Naushad Qasim Qazi Reeko Saikuraa Saleem Sultan Ustaz Visam
+		}
+	}
+	female = {
+		names = {
+			Afa Amina Aminath Dunya Fathimath Ilham Jennifer Laila Mariyam Naseema Nasrenna
+		}
+	}
+	surnames = {
+		Abdulla Ahmed Ali "Al Auzam" Deen Didi Faiz Faiza Faseeh Gayoom Hameed Hussain Ibrahim Ismail Jaleel Jameel "Kabafa'anu" Kilege Kilegefan Latheef Manik Marzooq Maumoon MOhamed Moosa Munawar Naeem Nasheed Nazim
+		Rasheed Saeed Salaahuddin Shaheed Shamaal Shamsuddin Shareef Shibab Shiyam Sidi Thukkala Ugail Waheed Zahir Zaki
+	}
+	callsigns = { }
+}

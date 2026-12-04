@@ -1,0 +1,11 @@
+category =
+{
+	name = "Voices"
+	soundeffects = {
+		KOR_infantry_idle
+		KOR_infantry_neutral_combat
+		KOR_infantry_positive_combat
+		KOR_infantry_retreat
+		KOR_infantry_move_out
+	}
+}

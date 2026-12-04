@@ -1,0 +1,17 @@
+leader_traits = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+	
+	KOR_korean_fascist = {
+		random = no
+		
+		war_support_factor = 0.1
+		justify_war_goal_time = -0.25
+		fascism_acceptance = 50
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+}

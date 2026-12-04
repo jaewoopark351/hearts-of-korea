@@ -1,0 +1,16 @@
+
+	completion_reward = {
+		build_railway = {	#From Nakasaji to Kyoto
+			level = 2
+			path = {
+				9950 7110 1025 11985 10052 1092 11946 7212 12031 7072 11960
+			}
+		}
+		build_railway = {	#From Kyoto to Tokyo
+			level = 2
+			path = {
+				11960 4142 4172 7187 10125 12097 7087 7157 9998 1182
+			}
+		}
+		custom_effect_tooltip = HOK_JAP_sinkansen_tooltip
+	}

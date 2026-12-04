@@ -1,0 +1,21 @@
+
+		completion_reward = {
+			add_stability = -0.1
+			716 = { remove_dynamic_modifier = { modifier = chinese_separatism } }
+			745 = { remove_dynamic_modifier = { modifier = chinese_separatism } }
+			328 = { remove_dynamic_modifier = { modifier = chinese_separatism } }
+			717 = { remove_dynamic_modifier = { modifier = chinese_separatism } }
+			714 = { remove_dynamic_modifier = { modifier = chinese_separatism } }
+			761 = { remove_dynamic_modifier = { modifier = chinese_separatism } }
+			715 = { remove_dynamic_modifier = { modifier = chinese_separatism } }
+			610 = { remove_dynamic_modifier = { modifier = chinese_separatism } }
+			
+			716 = { add_dynamic_modifier = { modifier = weakened_chinese_separatism } }
+			745 = { add_dynamic_modifier = { modifier = weakened_chinese_separatism } }
+			328 = { add_dynamic_modifier = { modifier = weakened_chinese_separatism } }
+			717 = { add_dynamic_modifier = { modifier = weakened_chinese_separatism } }
+			714 = { add_dynamic_modifier = { modifier = weakened_chinese_separatism } }
+			761 = { add_dynamic_modifier = { modifier = weakened_chinese_separatism } }
+			715 = { add_dynamic_modifier = { modifier = weakened_chinese_separatism } }
+			610 = { add_dynamic_modifier = { modifier = weakened_chinese_separatism } }
+		}

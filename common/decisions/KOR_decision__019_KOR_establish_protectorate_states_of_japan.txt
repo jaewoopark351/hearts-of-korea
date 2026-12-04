@@ -1,0 +1,32 @@
+
+
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+KOR_fall_of_the_sun_category = {
+
+
+	#20261108_kpopmodder: Include the three current mainland successors in protectorate gates, cores and transfers; retain separate Tsushima content.
+	KOR_establish_protectorate_states_of_japan = {
+
+		icon = generic_form_nation
+
+		allowed = { original_tag = KOR }
+
+		available = {
+			HOK_KOR_refactor_decision_KOR_establish_protectorate_states_of_japan_available = yes
+		}
+		
+		cost = 0
+		
+		visible = {
+			HOK_KOR_refactor_decision_KOR_establish_protectorate_states_of_japan_visible = yes
+		}
+		
+		fire_only_once = yes
+		
+		complete_effect = {
+			hidden_effect = { HOK_KOR_refactor_decision_KOR_establish_protectorate_states_of_japan_complete_effect_hidden_1 = yes }
+			HOK_KOR_refactor_decision_KOR_establish_protectorate_states_of_japan_complete_effect_apply_2 = yes
+
+		}
+	}
+}

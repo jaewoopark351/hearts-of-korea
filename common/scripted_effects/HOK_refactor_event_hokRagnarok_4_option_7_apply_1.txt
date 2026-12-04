@@ -1,0 +1,29 @@
+#20261203_kpopmodder: Separate event hokRagnarok 4 option 7 apply 1 without changing caller scope or effect order.
+HOK_refactor_event_hokRagnarok_4_option_7_apply_1 = {
+	every_country = {
+		limit = {
+			OR = {
+				original_tag = IRQ
+				original_tag = PER
+				original_tag = SAU
+				original_tag = YEM
+				original_tag = OMA
+				original_tag = NEP
+				original_tag = BHU
+				original_tag = TIB
+				original_tag = MON
+				original_tag = TAN
+				original_tag = SIA
+				original_tag = AFG
+			}
+		}
+		create_wargoal = {
+			type = annex_everything
+			target = KOR
+		}
+	}
+
+	KOR = {
+		country_event = { id = hokRagnarok.5 days = 7 }
+	}
+}

@@ -1,0 +1,9 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+	
+	naval_manufacturer = { 
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+	
+	}
+}

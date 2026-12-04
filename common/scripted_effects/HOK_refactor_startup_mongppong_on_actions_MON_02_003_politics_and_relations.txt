@@ -1,0 +1,15 @@
+#20261203_kpopmodder: Separate startup mongppong on actions MON 02 003 politics and relations without changing caller scope or effect order.
+HOK_refactor_startup_mongppong_on_actions_MON_02_003_politics_and_relations = {
+	add_ideas = soldiers_of_the_steppe
+	set_politics = {
+		ruling_party = neutrality
+		elections_allowed = no
+	}
+	set_popularities = {
+		democratic = 10
+		neutrality = 70
+		fascism = 10
+		communism = 10
+	}
+	leave_faction = yes
+}

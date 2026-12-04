@@ -1,0 +1,9 @@
+
+
+intelligence_agency = { # Hearts of Korea
+	picture = GFX_intelligence_agency_logo_kor
+	names = { "Gukgun-Jeongbo-Saryeongbu" }
+	available = { always = yes }
+	default = { tag = KOR }
+	available = { original_tag = KOR }
+}

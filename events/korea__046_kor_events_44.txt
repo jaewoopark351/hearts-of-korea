@@ -1,0 +1,19 @@
+
+
+#savotage of koreans
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.44
+	title = kor_events.44.t
+	desc = kor_events.44.d
+	picture = GFX_
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kor_events.44.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}

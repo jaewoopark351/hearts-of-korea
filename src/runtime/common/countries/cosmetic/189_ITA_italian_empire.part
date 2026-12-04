@@ -1,0 +1,6 @@
+
+
+ITA_italian_empire = {
+	color = rgb { 10 100 70 }
+	color_ui = rgb { 10 30 50 }
+}

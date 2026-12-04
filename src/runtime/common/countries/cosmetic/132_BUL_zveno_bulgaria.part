@@ -1,0 +1,6 @@
+
+
+BUL_zveno_bulgaria = {
+	color = rgb { 215  210  204 }
+	color_ui = rgb { 215  210  204 }
+}

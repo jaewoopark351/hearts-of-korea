@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate event hok jap democratic 6 option 6 hidden 6 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_6_option_6_hidden_6 = {
+	remove_ideas = MAN_low_legitimacy_5
+	remove_ideas = MAN_low_legitimacy_4
+	remove_ideas = MAN_low_legitimacy_3
+	remove_ideas = MAN_low_legitimacy_2
+	remove_ideas = MAN_low_legitimacy_1
+}

@@ -1,0 +1,24 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+KOR_decision_CNDP_category = {
+
+	KOR_develop_chungcheong = {
+		icon = GFX_decision_generic_construction
+		allowed = {
+			tag = KOR
+		}
+		available = {
+			HOK_KOR_refactor_decision_KOR_develop_chungcheong_available = yes
+		}
+		fire_only_once = yes
+		cost = 150
+		days_remove = 180
+		modifier = { civilian_factory_use = 5 }
+		
+		remove_effect = {
+			HOK_KOR_refactor_decision_KOR_develop_chungcheong_remove_effect_apply_1 = yes
+
+		}
+		#20261108_kpopmodder: Keep original regional contracts exclusively for unversioned saves.
+		visible = { HOK_KOR_refactor_decision_KOR_develop_chungcheong_visible = yes }
+	}
+}

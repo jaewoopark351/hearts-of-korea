@@ -1,0 +1,18 @@
+#20261203_kpopmodder: Separate decision HOK KOR expand gangwon coal mines remove effect apply 2 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_expand_gangwon_coal_mines_remove_effect_apply_2 = {
+	if = {
+		limit = {
+			has_capitulated = no
+			1029 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+			}
+		}
+		1029 = {
+			add_resource = {
+				type = coal
+				amount = 9
+			}
+		}
+	}
+}

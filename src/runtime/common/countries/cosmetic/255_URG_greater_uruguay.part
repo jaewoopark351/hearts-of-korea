@@ -1,0 +1,6 @@
+
+
+URG_greater_uruguay = {
+	color = rgb { 46 96 115 }
+	color_ui = rgb { 46 96 115  }
+}

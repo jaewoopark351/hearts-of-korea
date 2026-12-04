@@ -1,0 +1,15 @@
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_PER_savak
+	names = { "SAVAK" } 
+	
+	default = { 
+		tag = PER 
+	} 
+	available = { 
+		original_tag = PER 
+		NOT = { has_government = communism }
+	}
+}

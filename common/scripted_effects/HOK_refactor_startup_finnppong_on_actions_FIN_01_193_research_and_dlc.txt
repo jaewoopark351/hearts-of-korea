@@ -1,0 +1,401 @@
+#20261203_kpopmodder: Separate startup finnppong on actions FIN 01 193 research and dlc without changing caller scope or effect order.
+HOK_refactor_startup_finnppong_on_actions_FIN_01_193_research_and_dlc = {
+	if = {
+		limit = { has_dlc = "Man the Guns" }
+
+		create_ship = {
+			type = ship_hull_heavy_2
+			equipment_variant = "Suomi Class"
+			name = "Suomi"
+		}
+		create_ship = {
+			type = ship_hull_heavy_2
+			equipment_variant = "Suomi Class"
+			name = "Kainuu"
+		}
+		create_ship = {
+			type = ship_hull_heavy_1
+			equipment_variant = "Karjala Class"
+			name = "Karjala"
+		}
+		create_ship = {
+			type = ship_hull_heavy_1
+			equipment_variant = "Karjala Class"
+			name = "Lappi"
+		}
+		create_ship = {
+			type = ship_hull_heavy_1
+			equipment_variant = "Karjala Class"
+			name = "Pohjanmaa"
+		}
+		create_ship = {
+			type = ship_hull_carrier_conversion_bb
+			equipment_variant = "Riilahti Class"
+			name = "Riilahti"
+		}
+		create_ship = {
+			type = ship_hull_carrier_conversion_bb
+			equipment_variant = "Riilahti Class"
+			name = "Ruotsinsalmi"
+		}
+		create_ship = {
+			type = ship_hull_carrier_conversion_bb
+			equipment_variant = "Riilahti Class"
+			name = "Pohjanmaa"
+		}
+		create_ship = {
+			type = ship_hull_carrier_conversion_bb
+			equipment_variant = "Riilahti Class"
+			name = "Keihässalmi"
+		}
+		create_ship = {
+			type = ship_hull_heavy_1
+			equipment_variant = "Väinämöinen Class"
+			name = "Väinämöinen"
+		}
+		create_ship = {
+			type = ship_hull_heavy_1
+			equipment_variant = "Väinämöinen Class"
+			name = "Ilmarinen"
+		}
+		create_ship = {
+			type = ship_hull_heavy_1
+			equipment_variant = "Väinämöinen Class"
+			name = "Lemminkäinen"
+		}
+		create_ship = {
+			type = ship_hull_heavy_1
+			equipment_variant = "Väinämöinen Class"
+			name = "Joukahainen"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Helsinki Class" 
+			name = "Helsinki"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Helsinki Class" 
+			name = "Espoo"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Helsinki Class" 
+			name = "Tampere"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Helsinki Class" 
+			name = "Vantaa"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Helsinki Class" 
+			name = "Oulu"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Helsinki Class" 
+			name = "Turku"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Helsinki Class" 
+			name = "Jyväskylä"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_2
+			equipment_variant = "Kajaani Class" 
+			name = "Kajaani"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_2
+			equipment_variant = "Kajaani Class" 
+			name = "Kerava"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_2
+			equipment_variant = "Kajaani Class" 
+			name = "Savonlinna"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_2
+			equipment_variant = "Kajaani Class" 
+			name = "Nokia"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_2
+			equipment_variant = "Kajaani Class" 
+			name = "Kaarina"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_2
+			equipment_variant = "Kajaani Class" 
+			name = "Ylöjärvi"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_2
+			equipment_variant = "Kajaani Class" 
+			name = "Kangasala"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_2
+			equipment_variant = "Kajaani Class" 
+			name = "Riihimäki"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_2
+			equipment_variant = "Kajaani Class" 
+			name = "Raasepori"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Salo Class" 
+			name = "Salo"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Salo Class" 
+			name = "Porvoo"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Salo Class" 
+			name = "Kokkola"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Salo Class" 
+			name = "Hyvinkää"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Salo Class" 
+			name = "Lohja"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Salo Class" 
+			name = "Järvenpää"
+		}
+		create_ship = {
+			type = ship_hull_cruiser_1
+			equipment_variant = "Salo Class" 
+			name = "Rauma"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Hämeenmaa"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Matti Kurki"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Uusimaa"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Karjala"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Turunmaa"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Sisu"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Hurja"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Isku"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Syöksy"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Nuoli"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Vinha"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Raju"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Vasama"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Vihuri"
+		}
+		create_ship = {
+			type = ship_hull_light_1
+			equipment_variant = "Hämeenmaa Class" 
+			name = "Viima"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Pommi"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Miina"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Lieska"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Loimu"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Paukku"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Porkkala"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Pukkio"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Pansio"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Frej"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Poseidon"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Ajonpää"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Kallanpää"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Purunpää"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Vahterpää"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Tammenpää"
+		}
+		create_ship = {
+			type = ship_hull_light_2
+			equipment_variant = "Pommi Class" 
+			name = "Katanpää"
+		}
+
+
+		else = {
+
+		}
+	}
+
+	if = {
+		limit = { has_dlc = "By Blood Alone" }
+		add_equipment_to_stockpile = {
+			type = small_plane_airframe_0
+			amount = 500
+			producer = FIN
+			variant_name = "VL Humu"
+		}
+		add_equipment_to_stockpile = {
+			type = small_plane_cas_airframe_0
+			amount = 300
+			producer = FIN
+			variant_name = "VL Tuisku"
+		}
+		#for aircraft carrier
+		add_equipment_to_stockpile = {
+			type = cv_small_plane_airframe_0
+			amount = 120
+			producer = FRA
+			variant_name = "D.371"
+		}
+		add_equipment_to_stockpile = {
+			#20261106_kpopmodder: Request the concrete French PL.7 airframe variant instead of an unresolved archetype.
+			type = cv_small_plane_naval_bomber_airframe_0
+			amount = 120
+			producer = FRA
+			variant_name = "PL.7"
+		}
+
+		else = {
+			add_equipment_to_stockpile = {
+				type = fighter_equipment_0
+				amount = 500
+				producer = FIN
+			}
+			add_equipment_to_stockpile = {
+				type = CAS_equipment_1
+				amount = 300
+				producer = FIN
+			}
+			#for aircraft carrier
+			add_equipment_to_stockpile = {
+				type = cv_fighter_equipment_0
+				amount = 120
+				producer = FRA
+			}
+			add_equipment_to_stockpile = {
+				type = cv_nav_bomber_equipment_1
+				amount = 120
+				producer = FRA
+			}
+		}
+	}
+}

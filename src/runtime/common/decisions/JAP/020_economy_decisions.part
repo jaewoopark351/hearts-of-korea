@@ -1,0 +1,258 @@
+
+
+# Economic Policy 
+economy_decisions = { 
+
+	# Open State-run Factories in X
+	JAP_open_factory_in_state_decision = {
+		icon = GFX_decision_generic_factory
+	
+		allowed = {
+			original_tag = JAP
+			has_dlc = "No Compromise, No Surrender"
+		}
+		
+		visible = {
+			OR = {
+				has_completed_focus = JAP_give_it_your_all_for_the_emperor
+				has_completed_focus = JAP_ganbarou
+			}
+		}
+		
+		available = {
+		}
+
+		state_target = yes
+
+		target_array = ROOT.core_states
+	    
+	    target_trigger = {
+	        FROM = {
+	        	JAP_is_home_islands_state = yes
+	        	is_fully_controlled_by = ROOT
+	        	infrastructure > 3 # It needs to be 4 or higher 
+	        	free_building_slots = {
+	        		building = industrial_complex
+	        		size > 1
+	        		include_locked = yes
+	        	}	
+	        }
+	    }
+	    on_map_mode = map_and_decisions_view 
+
+	    cost = 50 	
+
+		fire_only_once = yes # Can only be done once per state
+
+		days_remove = 70
+
+		modifier = {
+			consumer_goods_factor = 0.05
+		}
+
+		complete_effect = {
+		}
+
+		remove_effect = {
+			FROM = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}	
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				NOT = { is_fully_controlled_by = ROOT }
+			}
+		}
+
+		cancel_effect = {
+		}
+
+	}
+
+	# Invest in the Urbanization of §Y[FROM.GetName]§!
+	JAP_improve_the_category_of_state_decision = {
+		icon = GFX_decision_generic_construction
+	
+		allowed = {
+			original_tag = JAP
+			has_dlc = "No Compromise, No Surrender"
+		}
+		
+		visible = {
+			has_completed_focus = JAP_further_rural_investments
+		}
+		
+		available = {
+		}
+
+		state_target = any_owned_state
+	    
+	    target_trigger = {
+	        FROM = {
+	        	is_core_of = ROOT
+	        	is_owned_and_controlled_by = ROOT
+	        	infrastructure > 3 # It needs to be 4 or higher 
+	        	has_state_flag = JAP_can_upgrade_this_states_level_flag
+	        }
+	    }
+	    on_map_mode = map_and_decisions_view 
+
+	    cost = 35	
+
+		fire_only_once = yes # Can only be done once per state
+
+		days_remove = 14
+
+		modifier = {
+			consumer_goods_factor = 0.05
+		}
+
+		complete_effect = {
+		}
+
+		remove_effect = {
+			FROM = {
+				ETH_upgrade_state_category = yes
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				NOT = { is_controlled_by = ROOT }
+			}
+		}
+
+		cancel_effect = {
+		}
+
+	}
+
+	# Redistribute Wealth and Collectivize Farms
+	JAP_redistribute_wealth_and_collectivize_farms_decision = {
+		icon = GFX_decision_generic_welfare
+	
+		allowed = {
+			original_tag = JAP
+			has_dlc = "No Compromise, No Surrender"
+		}
+		
+		visible = {
+			has_completed_focus = JAP_fukumotoism
+			check_variable = { JAP_economic_redistribtuion_level < JAP_economic_redistribtuion_max }
+		}
+		
+		available = {
+			check_variable = { JAP_economic_redistribtuion_level < JAP_economic_redistribtuion_max }
+			custom_trigger_tooltip = {
+				tooltip = JAP_redistribute_wealth_tt
+				check_variable = { JAP_economic_redistribtuion_level < JAP_economic_redistribtuion_max }
+			}
+		}
+
+	    cost = 75	
+
+		fire_only_once = no
+
+		days_remove = 35 
+
+		modifier = {
+			consumer_goods_factor = 0.1
+		}
+
+		complete_effect = {
+		}
+
+		remove_effect = {
+
+			JAP_add_or_modify_early_industrialization = yes
+			add_to_variable = { JAP_industry_consumer_goods_factor = -0.025 tooltip = consumer_goods_factor_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}	
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}	
+			}
+
+			hidden_effect = {
+				add_to_variable = { JAP_economic_redistribtuion_level = 1 }
+				clamp_variable = {
+					var = JAP_economic_redistribtuion_level
+					min = JAP_economic_redistribtuion_min
+					max = JAP_economic_redistribtuion_max
+				}
+			}
+
+		}
+
+		cancel_trigger = {
+			
+		}
+
+		cancel_effect = {
+		}
+
+	}
+
+
+	### MISSIONS ###
+
+	# Implementing Kōzō Uno's Economic Reforms
+	JAP_implementing_unos_economic_reforms_mission = {
+
+		priority = 250
+
+		icon = GFX_decision_generic_consumer_goods
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 360
+
+		fire_only_once = no
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			tag = JAP
+			has_government = communism
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = yes
+
+		timeout_effect = {
+			
+			JAP_add_or_modify_early_industrialization = yes
+
+			add_to_variable = { JAP_industry_consumer_goods_factor = -0.025 tooltip = consumer_goods_factor_tt }
+
+			hidden_effect = { activate_mission = JAP_implementing_unos_economic_reforms_mission }
+			
+		}
+	}
+
+
+
+
+}

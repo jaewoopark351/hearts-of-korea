@@ -1,0 +1,17 @@
+
+		PAR = {
+			minor = yes
+			history = PAR_GATHERING_STORM_DESC
+			ideology = democratic
+			required_dlc = { "Trial of Allegiance" }
+			version = trial_of_allegiance
+			ideas = {
+				BOL_toll_of_the_chaco_war
+				idea_PAR_the_aftershock_of_the_tripple_alliance
+			}
+			focuses = {
+				PAR_fedrerista_land_reforms
+				PAR_reach_out_to_european_contacts
+				PAR_align_with_the_guion_rojo
+			}
+		}

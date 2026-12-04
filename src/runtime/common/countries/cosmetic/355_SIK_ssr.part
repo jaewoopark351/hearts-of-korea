@@ -1,0 +1,6 @@
+
+
+SIK_ssr = {
+	color = rgb { 105 28 28 }
+	color_ui = rgb { 75 20 20 }
+}

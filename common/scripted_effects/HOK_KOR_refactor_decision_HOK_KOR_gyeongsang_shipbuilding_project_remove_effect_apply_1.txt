@@ -1,0 +1,23 @@
+#20261203_kpopmodder: Separate decision HOK KOR gyeongsang shipbuilding project remove effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_gyeongsang_shipbuilding_project_remove_effect_apply_1 = {
+	if = {
+		limit = {
+			has_capitulated = no
+			1086 = {
+				is_owned_by = ROOT
+				is_fully_controlled_by = ROOT
+				is_coastal = yes
+				free_building_slots = { building = dockyard size > 0 include_locked = yes }
+			}
+		}
+		1086 = {
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = {
+				type = dockyard
+				level = 1
+				instant_build = yes
+			}
+		}
+		set_country_flag = HOK_KOR_gyeongsang_shipbuilding_project_completed
+	}
+}

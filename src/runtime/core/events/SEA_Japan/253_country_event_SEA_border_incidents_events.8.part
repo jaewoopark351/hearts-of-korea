@@ -1,0 +1,24 @@
+
+
+# [FROM.GetNameDefCap] Backs Down - event for MON 
+country_event = {
+	id = SEA_border_incidents_events.8
+	title = SEA_border_incidents_events.8.t
+	desc = SEA_border_incidents_events.8.desc
+	picture = GFX_report_event_japanese_soldiers_03
+
+	is_triggered_only = yes
+
+	option = {
+		name = SEA_border_incidents_events.8.a
+		
+		add_ideas = MON_income_from_hulunbuir_idea 
+
+		custom_effect_tooltip = generic_skip_one_line_tt
+
+		761 = {
+			add_core_of = MON
+		}
+
+	}
+}

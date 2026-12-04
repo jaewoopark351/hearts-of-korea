@@ -1,0 +1,8 @@
+
+	completion_reward = {
+		show_unit_leaders_tooltip = HOK_JAP_tadamichi_kuribayashi
+		show_unit_leaders_tooltip = HOK_JAP_sigesaburo_miyazaki
+		show_unit_leaders_tooltip = HOK_JAP_shin_yoshida
+		show_unit_leaders_tooltip = HOK_JAP_masatomi_kimura
+		show_unit_leaders_tooltip = HOK_JAP_renya_mutaguchi
+	}

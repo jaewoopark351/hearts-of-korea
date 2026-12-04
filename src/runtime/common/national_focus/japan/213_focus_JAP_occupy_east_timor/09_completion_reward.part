@@ -1,0 +1,39 @@
+
+
+		completion_reward = {
+			
+			IF = {
+				limit = {
+					721 = {
+						is_owned_by = TML
+					}
+				}
+				create_wargoal = {
+					type = puppet_wargoal_focus
+					target = TML
+					expire = 0
+				}	
+			}
+			ELSE_IF = {
+				limit = {
+					721 = {
+						is_owned_by = POR
+					}
+				}
+				custom_effect_tooltip = JAP_occupy_east_timor_tt
+				POR = {
+					country_event = { 
+						id = SEA_japan_foreign_policy.13
+						days = 1
+						random_days = 2
+					}	
+				} 
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				721 = {
+					transfer_state_to = ROOT
+				}
+			}
+			
+		}

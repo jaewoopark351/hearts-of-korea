@@ -1,0 +1,22 @@
+#20261203_kpopmodder: Separate decision HOK KOR support democracy in china available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_support_democracy_in_china_available = {
+	has_government = democratic
+	is_subject = no
+	custom_trigger_tooltip = {
+		tooltip = HOK_KOR_democratic_support_china_recipient_exists_tt
+		#20261119_kpopmodder: Require an existing member of the shared sixteen-country target set.
+		any_country = {
+			HOK_KOR_is_chinese_democratic_support_target = yes
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = HOK_KOR_democratic_support_china_no_existing_support_tt
+		#20261119_kpopmodder: Preserve every existing target's support timer before another grouped purchase.
+		NOT = {
+			any_country = {
+				HOK_KOR_is_chinese_democratic_support_target = yes
+				has_idea = KOR_democrat_sponsored_by_korea
+			}
+		}
+	}
+}

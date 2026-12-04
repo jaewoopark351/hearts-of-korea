@@ -1,0 +1,12 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_rom
+	names = { "Serviciul Special de Informatii" }
+	
+	available = { always = yes }
+	
+	default = { tag = ROM }
+	available = { original_tag = ROM }
+}

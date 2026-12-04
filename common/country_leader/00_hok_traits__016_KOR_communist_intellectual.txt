@@ -1,0 +1,17 @@
+leader_traits = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+	
+	KOR_communist_intellectual = {
+		random = no
+		sprite = 13
+		
+		research_speed_factor = 0.05
+		communism_drift = 0.05
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+}

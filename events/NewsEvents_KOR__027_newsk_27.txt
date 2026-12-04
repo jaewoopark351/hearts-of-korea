@@ -1,0 +1,38 @@
+
+
+#The Second Hwan-Finn Hyperwar
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+news_event = {
+	id = newsk.27
+	title = newsk.27.title
+	desc = newsk.27.desc
+	picture = GFX_newsk_event_022
+	
+	major = yes
+
+	trigger = {
+		HOK_KOR_refactor_event_newsk_27_trigger = yes
+	}
+	
+	immediate = {
+		set_global_flag = Second_Hwan_Finn_Hyperwar
+	}
+
+	mean_time_to_happen = {
+		days = 2
+	}
+	option = {
+		name = newsk.27.a
+		trigger = {
+			HOK_KOR_refactor_event_newsk_27_option_9_option_gate = yes
+		}
+	}
+	option = {
+		name = newsk.27.b
+		trigger = { TAG = FIN }
+	}
+	option = {
+		name = newsk.27.c
+		trigger = { TAG = KOR }
+	}
+}

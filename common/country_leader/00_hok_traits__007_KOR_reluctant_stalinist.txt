@@ -1,0 +1,17 @@
+leader_traits = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+	
+	KOR_reluctant_stalinist = {
+		random = no
+		
+		war_support_factor = 0.1
+		industrial_capacity_factory = 0.1
+		conversion_cost_civ_to_mil_factor = -0.25
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+}

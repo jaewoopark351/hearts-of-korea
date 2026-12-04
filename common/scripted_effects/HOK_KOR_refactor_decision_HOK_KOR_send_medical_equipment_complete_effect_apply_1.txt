@@ -1,0 +1,18 @@
+#20261203_kpopmodder: Separate decision HOK KOR send medical equipment complete effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_send_medical_equipment_complete_effect_apply_1 = {
+	if = {
+		limit = {
+			has_equipment = { support_equipment > 49 }
+			FROM = {
+				exists = yes
+				has_war = yes
+				NOT = { has_war_with = ROOT }
+				OR = {
+					is_in_faction_with = ROOT
+					has_volunteers_amount_from = { tag = ROOT count > 0 }
+				}
+			}
+		}
+		send_equipment = { type = support_equipment amount = 50 target = FROM }
+	}
+}

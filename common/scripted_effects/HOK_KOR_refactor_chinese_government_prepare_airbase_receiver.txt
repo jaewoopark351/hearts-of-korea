@@ -1,0 +1,32 @@
+#20261203_kpopmodder: Separate chinese government prepare airbase receiver without changing caller scope or effect order.
+HOK_KOR_refactor_chinese_government_prepare_airbase_receiver = {
+	#20261119_kpopmodder: Air defections require an owned airbase; use selected existing land first and provide one level only when needed.
+	if = {
+		limit = {
+			any_country = {
+				has_country_flag = HOK_KOR_chinese_government_participant
+				check_variable = { var = HOK_KOR_chinese_government_share value = 0 compare = greater_than }
+				check_variable = { var = num_deployed_planes value = 0 compare = greater_than }
+			}
+		}
+		every_state = {
+			limit = {
+				has_state_flag = HOK_KOR_chinese_government_selected
+				HOK_KOR_chinese_government_can_bootstrap_state = yes
+				air_base > 0
+				event_target:HOK_KOR_chinese_democratic_government = {
+					NOT = { any_owned_state = { air_base > 0 } }
+				}
+			}
+			event_target:HOK_KOR_chinese_democratic_government = { transfer_state = PREV }
+		}
+		event_target:HOK_KOR_chinese_democratic_government = {
+			if = {
+				limit = { NOT = { any_owned_state = { air_base > 0 } } }
+				capital_scope = {
+					add_building_construction = { type = air_base level = 1 instant_build = yes }
+				}
+			}
+		}
+	}
+}

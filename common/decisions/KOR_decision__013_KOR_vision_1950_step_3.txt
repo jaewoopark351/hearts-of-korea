@@ -1,0 +1,26 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+KOR_vision_1950_category = {
+
+	
+	KOR_vision_1950_step_3 = {
+		
+		icon = generic_naval
+		
+		available = {
+			HOK_KOR_refactor_decision_KOR_vision_1950_step_3_available = yes
+		}
+		
+		fire_only_once = yes
+		is_good = no
+		visible = {
+			has_global_flag = kor_vision_1950_step_2_complete_flag
+		}
+		complete_effect = {
+			HOK_KOR_refactor_decision_KOR_vision_1950_step_3_complete_effect_apply_1 = yes
+
+			hidden_effect = {
+				HOK_KOR_refactor_decision_KOR_vision_1950_step_3_complete_effect_hidden_3 = yes
+			}
+		}
+	}
+}

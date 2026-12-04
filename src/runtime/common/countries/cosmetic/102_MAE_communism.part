@@ -1,0 +1,6 @@
+
+
+MAE_communism = {
+	color = rgb { 35 65 153 }
+	color_ui = rgb { 35 65 153 }
+}

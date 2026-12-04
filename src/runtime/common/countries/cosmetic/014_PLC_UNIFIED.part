@@ -1,0 +1,6 @@
+
+
+PLC_UNIFIED = {
+	color = rgb { 176 81 111 }
+	color_ui = rgb { 176 81 111 }
+}

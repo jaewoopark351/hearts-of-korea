@@ -1,0 +1,6 @@
+
+
+BRA_america_do_sul = {
+	color = rgb { 69 192 201 }
+	color_ui = rgb { 69 192 201 }
+}

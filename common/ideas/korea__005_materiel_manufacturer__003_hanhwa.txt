@@ -1,0 +1,24 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+
+	materiel_manufacturer = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		
+		hanhwa = {
+			
+			picture = kor_hanhwa
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				artillery = 0.15
+			}
+			
+			traits = { artillery_manufacturer }
+		}
+	}
+}

@@ -1,0 +1,14 @@
+#20261203_kpopmodder: Separate civic monthly policy drift without changing caller scope or effect order.
+HOK_KOR_refactor_civic_monthly_policy_drift = {
+	if = {
+		limit = { has_country_flag = HOK_KOR_policy_cooperation check_variable = { var = HOK_KOR_chaebol_influence value = 75 compare = greater_than_or_equals } }
+		add_to_variable = { HOK_KOR_procurement_corruption = 2 }
+		add_to_variable = { HOK_KOR_institutional_capture = 1 }
+	}
+	if = {
+		limit = { has_country_flag = HOK_KOR_policy_civic_reform NOT = { has_country_flag = HOK_KOR_prosecutorial_takeover } }
+		add_to_variable = { HOK_KOR_procurement_corruption = -1 }
+		if = { limit = { has_country_flag = HOK_KOR_civic_reform_pressure } add_to_variable = { HOK_KOR_institutional_capture = 1 } }
+	}
+	if = { limit = { has_country_flag = HOK_KOR_policy_public_ownership } add_to_variable = { HOK_KOR_procurement_corruption = -1 } }
+}

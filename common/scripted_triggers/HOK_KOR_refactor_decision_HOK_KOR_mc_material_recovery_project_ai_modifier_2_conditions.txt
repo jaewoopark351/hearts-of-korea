@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision HOK KOR mc material recovery project ai modifier 2 conditions without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_mc_material_recovery_project_ai_modifier_2_conditions = {
+	NOT = { has_political_power > 149 }
+}

@@ -1,0 +1,19 @@
+
+
+#Evenkia
+EVE = {
+   	male = {
+   		names = {
+			Dular Alitet Khadiul Kostoku Nikita Semyon Kim
+		}
+   	}
+   female = {
+       	names = {
+       		Garpancha Ogdo Tymancha Galina Keptuke Tamara Matriona
+        }
+   }
+   surnames = {
+      Bombogor Osor Chaoke Ureltu Nulgynet Nemtushkin Sakharov Nomokonov Kolesov Nomokonov
+   }
+   callsigns = {  }
+}

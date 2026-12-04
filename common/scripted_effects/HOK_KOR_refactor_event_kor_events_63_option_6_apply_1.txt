@@ -1,0 +1,22 @@
+#20261203_kpopmodder: Separate event kor events 63 option 6 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_63_option_6_apply_1 = {
+	MAL = {
+		#20261108_kpopmodder: Transfer only British-owned and fully controlled Malayan Straits cores without clearing foreign occupation.
+		if = {
+			limit = { 1021 = { is_owned_by = ENG is_core_of = MAL is_fully_controlled_by = ENG } }
+			transfer_state = 1021
+		}
+		if = {
+			limit = { 1065 = { is_owned_by = ENG is_core_of = MAL is_fully_controlled_by = ENG } }
+			transfer_state = 1065
+		}
+		set_cosmetic_tag = MAL_democratic
+
+		add_timed_idea = {
+			idea = KOR_democrat_sponsored_by_korea
+			days = 720
+		}
+	}
+
+	KOR = { country_event = { id = kor_events.66 days = 1 } puppet = MAL }
+}

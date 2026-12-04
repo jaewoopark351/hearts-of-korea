@@ -1,0 +1,17 @@
+
+		
+		"LAT"={
+			minor = yes
+			history = "LAT_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = base_game
+			ideas = {
+				LAT_perkonkrust_idea
+				democratic_opposition
+			}
+			focuses = {
+				LAT_military_dictatorship
+				LAT_womens_aizsargi
+				LAT_the_old_ways
+			}
+		}

@@ -1,0 +1,17 @@
+#20261203_kpopmodder: Separate us defense spawn three divisions without changing caller scope or effect order.
+HOK_KOR_refactor_us_defense_spawn_three_divisions = {
+	create_unit = {
+		division = "name = \"1st 'Yongsan' USFK Division\" division_template = \"USFK Division\" start_experience_factor = 0.3"
+		owner = KOR
+	}
+	create_unit = {
+		division = "name = \"2nd 'Pyeongtaek' USFK Division\" division_template = \"USFK Division\" start_experience_factor = 0.3"
+		owner = KOR
+	}
+	create_unit = {
+		division = "name = \"3rd 'Osan' USFK Division\" division_template = \"USFK Division\" start_experience_factor = 0.3"
+		owner = KOR
+	}
+	#20261111_kpopmodder: Mark deployment only inside the state iterator that actually creates the three divisions.
+	KOR = { set_country_flag = HOK_KOR_us_defense_units_granted }
+}

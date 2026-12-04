@@ -1,0 +1,6 @@
+
+
+AUS_true_liechtenstein = {
+	color = rgb { 39 46 160 }
+	color_ui = rgb { 39 46 160 }
+}

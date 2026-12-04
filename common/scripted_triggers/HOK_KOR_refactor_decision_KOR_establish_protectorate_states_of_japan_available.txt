@@ -1,0 +1,40 @@
+#20261203_kpopmodder: Separate decision KOR establish protectorate states of japan available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_establish_protectorate_states_of_japan_available = {
+	is_subject = no
+
+	OR = {
+		AND = {
+			controls_state = 282
+			controls_state = 528
+			controls_state = 529
+			controls_state = 530
+			controls_state = 531
+			controls_state = 532
+			controls_state = 533
+			controls_state = 534
+			controls_state = 535
+			controls_state = 536
+			controls_state = 1018
+			controls_state = 1019
+			controls_state = 1020
+		}
+		AND = {
+			JAP = { is_subject_of = KOR }
+			JAP = {
+				controls_state = 282
+				controls_state = 528
+				controls_state = 529
+				controls_state = 530
+				controls_state = 531
+				controls_state = 532
+				controls_state = 533
+				controls_state = 534
+				controls_state = 535
+				controls_state = 536
+				controls_state = 1018
+				controls_state = 1019
+				controls_state = 1020
+			}
+		}
+	}
+}

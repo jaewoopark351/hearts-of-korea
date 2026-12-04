@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision HOK KOR suppress civic available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_suppress_civic_available = {
+	HOK_KOR_civic_action_available = yes check_variable = { HOK_KOR_civic_influence > 0 tooltip = HOK_KOR_civic_influence_above_tt } 
+}

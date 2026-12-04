@@ -1,0 +1,6 @@
+
+
+COG_kingdom_of_rwanda = {
+	color = rgb { 0 179 89 }
+	color_ui = rgb { 0 102 51 }
+}

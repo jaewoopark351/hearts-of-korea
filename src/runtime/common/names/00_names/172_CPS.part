@@ -1,0 +1,17 @@
+
+
+# Champasak
+CPS = {
+	male = {
+		names = {
+			Anousone Athit Ban Bandith Bounchanh Buakham Chanh Houmpheng Humphan Khamla Khamphone Khanhti Lattana Oudom Payloth Racha Sakda Siha Sombath Souriya Vichith Xay Vixay Visith Vilaphanh Xaypaseuth Xok
+		}
+	}
+	female = {
+		names = { Anousone Ban Bounchanh Buakham Chanh Dalasamai Lattana }
+	}
+	surnames = {
+		Inthavong Chanthavong Yang Lee Thammavong Xiong Vang Noy Manivong Phanthavong Lao Kham Keo Nguyen Phommachanh Lor Sayavong Vongphachanh Xayavong Phommavong Chanthalangsy
+	}
+	callsigns = { }
+}

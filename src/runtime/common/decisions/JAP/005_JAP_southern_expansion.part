@@ -1,0 +1,155 @@
+
+
+#Category allowed for JAP
+#Not visible if puppet
+JAP_southern_expansion = {
+
+	#JAP_pressure_france = { 
+#
+	#	available = {
+	#		16 = { NOT = { is_controlled_by = FRA } } #Paris has fallen
+	#		286 = { 
+	#			CONTROLLER = { 
+	#				NOT = {
+	#					has_war_with = ROOT
+	#					is_in_faction_with = ROOT
+	#				}
+	#			} 
+	#		}
+	#		670 = { 
+	#			CONTROLLER = { 
+	#				NOT = {
+	#					has_war_with = ROOT
+	#					is_in_faction_with = ROOT
+	#				}
+	#			} 
+	#		}
+	#		671 = { 
+	#			CONTROLLER = { 
+	#				NOT = {
+	#					has_war_with = ROOT
+	#					is_in_faction_with = ROOT
+	#				}
+	#			} 
+	#		}
+	#		1017 = { 
+	#			CONTROLLER = { 
+	#				NOT = {
+	#					has_war_with = ROOT
+	#					is_in_faction_with = ROOT
+	#				}
+	#			} 
+	#		}
+	#		custom_trigger_tooltip = {
+	#			tooltip = demand_indochina_focus_tt
+	#			OR = {
+	#				286 = { 
+	#					CONTROLLER = { 
+	#						OR = { 
+	#							tag = FRA 
+	#							tag = VIC
+	#							is_subject_of = FRA
+	#							is_subject_of = VIC 
+	#						} 
+	#					}
+	#				}
+	#				670 = { 
+	#					CONTROLLER = { 
+	#						OR = { 
+	#							tag = FRA 
+	#							tag = VIC 
+	#							is_subject_of = FRA
+	#							is_subject_of = VIC
+	#						} 
+	#					}
+	#				}
+	#				671 = { 
+	#					CONTROLLER = { 
+	#						OR = { 
+	#							tag = FRA 
+	#							tag = VIC 
+	#							is_subject_of = FRA
+	#							is_subject_of = VIC
+	#						} 
+	#					}
+	#				}
+	#				1017 = { 
+	#					CONTROLLER = { 
+	#						OR = { 
+	#							tag = FRA 
+	#							tag = VIC 
+	#							is_subject_of = FRA
+	#							is_subject_of = VIC
+	#						} 
+	#					}
+	#				}
+	#			}
+	#		}
+	#	}
+#
+	#	visible = {
+	#		has_completed_focus = JAP_strike_south_doctrine
+	#	}
+#
+	#	fire_only_once = yes
+#
+	#	modifier = {
+	#	}
+#
+	#	cost = 50
+#
+	#	ai_will_do = {
+	#		base = 5
+	#		modifier = {
+	#			factor = 0
+	#			FRA = { has_war = no }
+	#		}			
+	#		modifier = {
+	#			factor = 5
+	#			FRA = { has_war = yes } 
+	#			strength_ratio = {
+	#				tag = FRA
+	#				ratio > 0.9
+	#			}
+	#		}
+	#	}
+#
+	#	complete_effect = {
+	#		IF = {
+	#			limit = {
+	#				FRA = {
+	#					OR = {
+	#						controls_state = 671
+	#						671 = { CONTROLLER = { is_subject_of = FRA } }
+	#						controls_state = 670
+	#						670 = { CONTROLLER = { is_subject_of = FRA } }
+	#						controls_state = 286
+	#						286 = { CONTROLLER = { is_subject_of = FRA } }
+	#						controls_state = 1017
+	#						1017 = { CONTROLLER = { is_subject_of = FRA } }
+	#					}
+	#				}
+	#			}
+	#			FRA = { country_event = { id = france.1 } }
+	#		}
+	#		ELSE_IF = {
+	#			limit = {
+	#				VIC = {
+	#					OR = {
+	#						controls_state = 671
+	#						controls_state = 670
+	#						controls_state = 286
+	#						controls_state = 1017
+	#						671 = { CONTROLLER = { is_subject_of = VIC } }
+	#						670 = { CONTROLLER = { is_subject_of = VIC } }
+	#						286 = { CONTROLLER = { is_subject_of = VIC } }
+	#						1017 = { CONTROLLER = { is_subject_of = VIC } }
+	#					}
+	#				}
+	#			}
+	#			VIC = { country_event = { id = france.1 } }
+	#		}
+	#	}
+#
+	#}
+}

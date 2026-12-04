@@ -1,0 +1,18 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_SWI_swi_buero_ha
+	names = { "Federal Police" }
+	
+	available = { 
+		tag = SWI
+		has_completed_focus = SWI_federal_police
+
+	}
+	
+	default = { 		
+		tag = SWI
+		has_completed_focus = SWI_federal_police
+	} 
+}

@@ -1,0 +1,12 @@
+#20261203_kpopmodder: Separate chinese government bootstrap capital without changing caller scope or effect order.
+HOK_KOR_refactor_chinese_government_bootstrap_capital = {
+	if = {
+		limit = { 597 = { HOK_KOR_chinese_government_can_bootstrap_state = yes } }
+		transfer_state = 597
+		set_capital = { state = 597 remember_old_capital = no }
+	}
+	else = {
+		transfer_state = 743
+		set_capital = { state = 743 remember_old_capital = no }
+	}
+}

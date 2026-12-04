@@ -1,0 +1,21 @@
+
+
+GYA = {
+	male = {
+		names = {
+			Akoyah Andre Basil Bernard Bert Bertie Billy Bonny Boysie Carl Cheddi Clairmonte Clement Clive Colin David Denis Eddie Edgar Eon Francis Frank Henry Hugh Ian Ivan James Jan John Johnny Keith Lance Linden Loris Michael
+			Nathaniel Peter Phillip  Rafiq Ramjohn Ras Roger Rohan Roland Roy Rudolph Rudy Ruel Sean Sheik Terry Trev Ustad Victor Walter Wayne Winston Wrickford
+		}
+	}
+	female = {
+		names = {
+			Andrea Aubrey Dame Helen Juliet Linda Pat Pritha Rajkumari Sandra Sister Verna Vesta
+		}
+	}
+	surnames = {
+		Alves Bishop "Bob-Semple" Braff Braithwaite Burnham Burrows Butcher Cameron Carew Chancellor Critchlow Croft Cumming Dabydeen Dalgetty Davson Douglas Drepaul Emanuel Farrier Forrester Forsythe Fredericks Gajraj Gibbs
+		Gilkes Grant Griffith Harper Hazlewood Heath Heydorn Hinds Holder Holland Hoppie Hoyte Jagan Johnson Kanhai Kempadoo Khan Lloyd "Lopes-Seale" Lowe Magdeline Martins McDonald Menezes Mittelholzer Moore Muttoo Nichols
+		Phillips Pilgrim Primus Proctor Ramdhani Richmond Rickford Rodney Rodrigues Rogers Rudder Sadeek Sage Sam Seymour Shaw Sinclair Singh Sobryan "Sue-A-Quan" Taitt Thomas Valz Sertima Waithe Walcott Williams
+	}
+	callsigns = { }
+}

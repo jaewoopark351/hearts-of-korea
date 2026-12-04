@@ -1,0 +1,13 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_tur
+	names = { "Millî Emniyet Hizmeti" }
+
+	
+	available = { always = yes }
+	
+	default = { tag = TUR }
+	available = { original_tag = TUR }
+}

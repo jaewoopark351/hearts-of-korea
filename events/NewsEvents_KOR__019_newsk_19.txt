@@ -1,0 +1,31 @@
+
+
+#Greater Empire of Hwan
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+news_event = {
+	id = newsk.19
+	title = newsk.19.title
+	desc = newsk.19.desc
+	picture = GFX_newsk_event_016
+
+	major = yes
+	
+	is_triggered_only = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	option = {
+		name = newsk.19.a
+		trigger = {
+			HOK_KOR_refactor_event_newsk_19_option_8_option_gate = yes
+		}
+	}
+	option = {
+		name = newsk.19.b
+		trigger = {
+			tag = KOR
+		}
+	}
+}

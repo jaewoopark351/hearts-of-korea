@@ -1,0 +1,23 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+	country = { 
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		
+		KOR_spirit_of_goguryo = {
+			picture = kor_spirit_of_goguryo
+			allowed = {
+				always = no
+			}
+			
+			modifier = {
+				war_support_factor = 0.2
+				training_time_factor = -0.2
+				cavalry_attack_factor = 0.2
+				cavalry_defence_factor = 0.2
+			}
+		}
+		
+		
+	}
+}

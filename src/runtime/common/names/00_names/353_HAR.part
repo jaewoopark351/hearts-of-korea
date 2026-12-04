@@ -1,0 +1,18 @@
+
+
+HAR = {
+   	male = {
+   		names = {
+			Gatur Gotu Idris Ibrahim Abdulahi Gazali Fuad Murad Ordin Baati Nur Talha Nassir Mahamed Mansur Hashim Khalaf Abubakar Hamid Yusuf Ahmed Abdullah
+       }
+   	}
+   female = {
+       	names = {
+       		Nuria
+        }
+   }
+   surnames = {
+      "Abba Did" "Abba Gidir" "Abba Haqqa" Abob Abogn Abokar Abram Afandi Amari Aqil Arab Bahar Banji Bashi Bomba Bonda Dus Fallo Faqi Farah Garad Gey Gonis Mash Hay Imam Ishete Jan Kabir Kharab Khaxib Khayro Lazim Liban Marda Mawi Qallo Nure Nasroy Qamus Qanxa Qorram Qumash Rauf Samod Sawakin Say Shami Sharif Shaxi Siddisto Subhan Tartu Ugaz Wabar Waqo Warfa Wazir Xinna Yare Yifate Zahid Zaydi Zimalkagn Bedri Abdulahi
+   }
+   callsigns = { "Dire Dawa" "Harar" "Hararghe" "Amir" "Wal Wal" "Isaaq" "Sultan" "Hajji" }
+}

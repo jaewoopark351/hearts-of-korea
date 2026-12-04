@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate event kor events 19 option 7 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_19_option_7_apply_1 = {
+	set_capital = {
+		state = 328 # Guknaeseong province 9803 is in target state 328
+		remember_old_capital = no
+	}
+}

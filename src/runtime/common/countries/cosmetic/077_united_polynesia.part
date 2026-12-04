@@ -1,0 +1,6 @@
+
+
+united_polynesia = {
+	color = rgb { 220  105  70 }
+	color_ui = rgb { 220  105  70 }
+}

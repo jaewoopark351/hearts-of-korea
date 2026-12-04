@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate soyang chuncheon flood marker without changing caller scope or effect order.
+HOK_KOR_refactor_soyang_chuncheon_flood_marker = {
+	add_province_modifier = {
+		static_modifiers = { HOK_KOR_soyang_flooded }
+		province = { id = 13418 }
+	}
+}

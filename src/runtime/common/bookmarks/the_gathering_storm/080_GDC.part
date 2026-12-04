@@ -1,0 +1,18 @@
+
+		GDC = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = {
+				GXC_formation_of_the_nraja
+				GXC_rumors_of_deposition
+				GXC_declare_opposition
+			}
+		}

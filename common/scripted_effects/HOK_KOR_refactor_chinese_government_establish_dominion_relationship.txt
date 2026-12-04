@@ -1,0 +1,11 @@
+#20261203_kpopmodder: Separate chinese government establish dominion relationship without changing caller scope or effect order.
+HOK_KOR_refactor_chinese_government_establish_dominion_relationship = {
+	#20261119_kpopmodder: Establish Shandong as Korea's dominion while preserving its existing wars.
+	set_autonomy = {
+		target = event_target:HOK_KOR_chinese_democratic_government
+		autonomy_state = autonomy_dominion
+		end_wars = no
+		end_civil_wars = no
+	}
+	add_to_faction = event_target:HOK_KOR_chinese_democratic_government
+}

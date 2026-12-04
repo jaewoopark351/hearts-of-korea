@@ -1,0 +1,16 @@
+#20261203_kpopmodder: Separate decision KOR assemble rokrf gyeongsang remove effect hidden 2 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_assemble_rokrf_gyeongsang_remove_effect_hidden_2 = {
+	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+	1030 = {
+		create_unit = {
+		    division = "name = \"Je 6 Yugyeok-Yeodan 'Gyeongsang'\" division_template = \"Yugyeok-Yeodan\" start_experience_factor = 0.3 start_equipment_factor = 1"
+		    owner = ROOT
+		}
+	}
+	1086 = {
+		create_unit = {
+		    division = "name = \"Je 7 Yugyeok-Yeodan 'Gyeongsang'\" division_template = \"Yugyeok-Yeodan\" start_experience_factor = 0.3 start_equipment_factor = 1"
+		    owner = ROOT
+		}
+	}
+}

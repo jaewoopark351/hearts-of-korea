@@ -1,0 +1,13 @@
+#20261203_kpopmodder: Separate research nuclear scientist training without changing caller scope or effect order.
+HOK_KOR_refactor_research_nuclear_scientist_training = {
+	if = {
+		limit = {
+			has_character = KOR_Sanglok_Do
+			NOT = { has_country_flag = HOK_KOR_nuclear_scientist_training_awarded }
+		}
+		KOR_Sanglok_Do = {
+			add_scientist_level = { specialization = specialization_nuclear level = 1 }
+		}
+		set_country_flag = HOK_KOR_nuclear_scientist_training_awarded
+	}
+}

@@ -1,0 +1,18 @@
+leader_traits = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+	
+	
+	
+	JAP_japanese_national_liberation_committee_trait = {
+		random = no
+		
+		army_core_attack_factor = 0.2
+		army_core_defence_factor = 0.2
+		
+		ai_will_do = {
+			factor = 1
+		}
+	}
+	
+}

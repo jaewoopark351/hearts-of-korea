@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate event kor events 14 option 6 hidden 5 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_14_option_6_hidden_5 = {
+	KOR = { set_global_flag = kor_defeat_japanese_army }
+}

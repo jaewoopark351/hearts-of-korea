@@ -1,0 +1,18 @@
+
+
+#Dagestan
+DAG = {
+	male = {
+		names = {  Abdula Abdulatip Abdulbek Abdulsalam Abusupyan Ahmadkhan Akhmed Aliaskhab Alibek Anvar Apanni Bazigit Butta Dzhabar Dzhalal Elkhan Elmurza Gabib Gadzhi Gadzhimagomed “Gamzat-bek” Gaydar Gaydardarbek Gumyush Hamzat Imanshapi Islamnur Israil Kamalutdin Kerim Khabib Khadzhimurad Khadzimurat Khasbulat Khazhi Kuramagomed Kurban Labazan Lavkha Lifri Magomedali Mahammadali Mahammat Makhach Maksud Mavlet Mehmed Mekhti Muhu Nakchir Nariman Nazhumudin Rabadan Razanbek Razhab Rivzan Sagid Said Serder Seyfula Shapi Shirvani Tagir Taimas Tarlan Taymaz Taimaz Tamirlan Taymas Timirlan Vagab Yakhiya Vezirkhan Zagir Zhovdar
+		}
+	}
+	female = {
+		names = {
+			Abidat Afiyat Aminat Asiyat Ayzanat Balakyz Bariyat Bartsalay Basirat Benevsha Boranbiyke Destekhanum 	Dzhavgarat Dzhuvayriyat Fazu Ganifat Genzhe Guldzhanat Gyogurchun Gyuzgyush Hadijat Icher Ichinkelem Khadizhat Khalimat Kveri Kyubre Zumrud Zarema Zalbika
+ 		}
+	}
+	surnames = {
+		Ismailkov “ad-Daghestani” Amirilayev Abdulayev Dzhalilova Yagudaev Gavrilov Atnilov Puterbrot Aliev Afandi Shamil Tsvaygenbaum Bakhshiev Dadashev Gamzatov Novruzova “al-Chirkawi” Meylanov Semenduev Gaydarbekov Isaev Khaybulaev Idrisov Mustafaev Salinkov Kopylov Han Imadaev Ramazanov Suleymanov Udunyan Mukhammad Abakarova Aliyev Sahin Uguev
+	}
+	callsigns = {  }
+}

@@ -1,0 +1,14 @@
+
+
+MAN = {
+	male = {
+		names = {
+			Ma Deng Zhao Tong Guan Oboi Sonin Songgotu Suksaha Mingzhu Nalan Fu Hesehn Changlin
+		}
+	}
+	female = {
+		names = { Fen Jian Wen Hejing Hejia Hexiao Zhuangjing }
+	}
+	surnames = { Zhanshan Tiemei Shangzhi Linge Xiangying Xingde Kang'an }
+	callsigns = { }
+}

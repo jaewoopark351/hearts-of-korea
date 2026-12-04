@@ -1,0 +1,21 @@
+
+
+#britain agree to sell destroyers!(KOR)
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.49
+	title = kor_events.49.t
+	desc = kor_events.49.d
+	picture = GFX_report_event_usa_destroyers
+	
+	is_triggered_only = yes
+	
+	option = {	#good.
+		name = kor_events.49.a
+		ai_chance = {
+			base = 10
+		}
+		HOK_KOR_refactor_event_kor_events_49_option_6_apply_1 = yes
+
+	}
+}

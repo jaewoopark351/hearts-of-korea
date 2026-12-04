@@ -1,0 +1,1861 @@
+
+
+# The Co-Prosperity Sphere
+JAP_the_co_prosperity_sphere_decisions = {
+	
+	# Hand Mongol States over to the [MEN.GetAdjective] Administration
+	JAP_hand_mongol_states_to_mengkukuo_decision  = {
+
+		priority = 5
+
+		icon = GFX_decision_SWI_support_humanitarian_efforts
+
+		target_root_trigger = { original_tag = JAP }
+
+		target_trigger = {
+			#Target is FROM
+			FROM = {
+				tag = MEN
+				is_subject_of = ROOT
+			}
+		}
+
+		ai_will_do = {
+			base = 100
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_mongol_autonomous_state
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+			any_controlled_state = {
+				OR = {
+					state = 818
+					state = 817
+					state = 330
+					state = 820
+					state = 819
+					state = 564
+					state = 329
+					state = 654
+					state = 760
+					state = 756
+					state = 621
+					state = 746
+					state = 612
+					state = 611
+					state = 761
+					state = 563
+					state = 566
+					state = 616
+				}
+			}
+		}
+	
+		available = {
+			any_controlled_state = {
+				OR = {
+					state = 818
+					state = 817
+					state = 330
+					state = 820
+					state = 819
+					state = 564
+					state = 329
+					state = 654
+					state = 760
+					state = 756
+					state = 621
+					state = 746
+					state = 612
+					state = 611
+					state = 761
+					state = 563
+					state = 566
+					state = 616
+				}
+			}
+			has_completed_focus = JAP_mongol_autonomous_state # To Show people why they have it
+		}
+
+		#days_remove = 70
+
+		days_re_enable = 70
+
+		cost = 15
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			FROM = {
+				country_event = {
+					id = SEA_japan_foreign_policy.28
+					hours = 5
+				}	
+			}	
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				every_controlled_state = {
+					limit = {
+						OR = {
+							state = 818
+							state = 817
+							state = 330
+							state = 820
+							state = 819
+							state = 564
+							state = 329
+							state = 654
+							state = 760
+							state = 756
+							state = 621
+							state = 746
+							state = 612
+							state = 611
+							state = 761
+							state = 563
+							state = 566
+							state = 616
+						}
+					}
+					transfer_state_to = FROM
+				}
+			}
+
+		}
+
+		fire_only_once = no
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Offer Economic Integration to §Y[FROM.GetName]§!
+	JAP_GEACPS_economic_integration_decision = {
+		priority = 3
+		icon = GFX_decision_eng_trade_unions_support 
+
+		ai_will_do = {
+			base = 5
+			modifier = {
+				factor = 2
+				any_enemy_country = {
+					has_war_with = FROM
+				}
+			}
+			modifier = {
+				factor = 0.5
+				FROM = {
+					is_enemy_ideology = yes
+				}
+			}
+			modifier = {
+				factor = 2
+				FROM = {
+					has_government = ROOT
+				}
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+				    tag = FROM
+				    ratio < 0.75
+				}
+			}
+			modifier = {
+				factor = 2
+				strength_ratio = {
+				    tag = FROM
+				    ratio < 0.5
+				}
+			}
+		}
+
+		target_array = ROOT.allies
+
+		target_trigger = {
+			FROM = {
+				NOT = {
+					original_tag = JAP
+				}
+				capital_scope = { 
+					OR = {
+						is_on_continent = asia 
+						is_on_continent = australia
+					}
+				}
+				is_subject = no
+				has_idea = JAP_yen_bloc_idea
+				NOT = {
+					has_country_flag = JAP_has_sent_invitation_for_integration_once_already_flag
+					has_country_flag = JAP_country_that_rejected_economic_integration_flag
+				}
+			}
+		}
+
+		available = {
+			fighting_army_strength_ratio = {
+			    tag = FROM
+			    ratio > 2
+			}
+		}
+
+		visible = {	
+			has_completed_focus = JAP_develop_the_yen_bloc
+		}
+
+		fire_only_once = yes
+
+		cost = 100
+
+		complete_effect = {
+			FROM = {
+				country_event = { id = SEA_japan_foreign_policy.45 days = 1 } 
+				set_country_flag = JAP_has_sent_invitation_for_integration_once_already_flag
+			}
+
+			custom_effect_tooltip = if_they_accept_tt
+
+			effect_tooltip = {
+				puppet = {
+					target = FROM
+					end_wars = no
+					end_civil_wars = no
+				}		 
+			}
+		}
+	}
+
+	# Develop §Y[FROM.GetAdjective]§! Industries
+	JAP_GEACPS_develop_member_industry_decision = {
+		priority = 1
+		icon = GFX_decision_hol_attract_foreign_investors 
+
+		ai_will_do = {
+			base = 10
+		}
+
+		target_array = ROOT.allies
+
+		target_trigger = {
+			FROM = {
+				NOT = {
+					original_tag = JAP
+				}
+				capital_scope = { 
+					OR = {
+						is_on_continent = asia 
+						is_on_continent = australia
+					}
+				}
+				NOT = {
+					has_country_flag = JAP_has_developed_froms_industry_once_already_flag
+				}
+			}
+		}
+
+		available = {
+			
+		}
+
+		visible = {	
+			has_completed_focus = JAP_east_asia_development_board
+		}
+
+		fire_only_once = yes
+
+		cost = 50
+
+		complete_effect = {
+			FROM = {
+				country_event = { id = SEA_japan_foreign_policy.48 days = 1 } 
+				set_country_flag = JAP_has_developed_froms_industry_once_already_flag
+			}
+
+			custom_effect_tooltip = if_they_accept_tt
+			
+			FROM = {
+				effect_tooltip = {
+					add_tech_bonus = {
+						bonus = 0.5
+						uses = 2
+						category = industry
+					}
+				}
+				random_core_state = {
+					limit = {
+						is_owned_and_controlled_by = FROM
+						free_building_slots = {
+							building = industrial_complex
+							size > 1
+							include_locked = yes
+						}
+					}
+					set_state_flag = JAP_state_development_target
+					effect_tooltip = {
+						add_extra_state_shared_building_slots = 2
+						add_building_construction = {
+							type = industrial_complex
+							level = 2
+							instant_build = yes
+						}	
+						IF = {
+							limit = {
+								infrastructure < 5
+							}
+							add_building_construction = {
+								type = infrastructure
+								level = 1
+								instant_build = yes
+							}	
+						}
+					}
+				}
+			}
+			
+		}
+	}
+
+	# Integrate the §Y[FROM.GetAdjective]§! Civilian Administration
+	JAP_annex_developed_puppet_decision = {
+		icon = GFX_decision_eng_trade_unions_demand
+		priority = 2
+
+		ai_will_do = {
+			base = 50
+		}
+		
+		fire_only_once = yes
+
+		target_array = ROOT.subjects
+
+		target_trigger = {
+			FROM = {
+				capital_scope = { 
+					OR = {
+						is_on_continent = asia
+						is_on_continent = australia
+						is_on_continent = middle_east
+					}
+				}
+				has_country_flag = JAP_has_developed_froms_industry_once_already_flag
+				has_idea = JAP_yen_bloc_idea
+			}
+		}
+
+		visible = {
+			has_completed_focus = JAP_promote_pan_asianism
+		}
+
+		available = {
+			is_subject = no
+			is_faction_leader = yes
+		}
+
+		days_remove = 35
+
+		cost = 100
+
+		complete_effect = {
+		}
+
+		remove_effect = {
+			FROM = {
+				country_event = {
+					id = SEA_japan_foreign_policy.50
+					hours = 12
+				}
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				annex_country = {
+					target = FROM
+					transfer_troops = yes
+				}	
+				custom_effect_tooltip = JAP_annex_developed_puppet_decision_tt
+			}
+			
+		}
+	}
+
+	# Hand Chinese States over to the [RNG.GetAdjective] Administration
+	JAP_hand_chinese_states_to_the_reorganized_government_decision  = {
+
+		priority = 8
+
+		icon = GFX_decision_SWI_support_humanitarian_efforts
+
+		target_root_trigger = { original_tag = JAP }
+
+		targets = { RNG }
+
+		target_trigger = {
+			#Target is FROM
+			FROM = {
+				is_subject_of = ROOT
+			}
+		}
+
+		ai_will_do = {
+			base = 150
+			modifier = {
+				factor = 0
+				has_political_power < 100
+			}
+			modifier = {
+				factor = 0.5
+				has_political_power < 125
+			}
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_reorganized_national_government
+			any_controlled_state = {
+				is_core_of = CHI
+				is_fully_controlled_by = ROOT
+				NOT = {
+					is_owned_by = RNG
+				}
+				NOT = {
+					state = 745 # Kwantung Leased Territory
+					state = 609 # Easty Hebei
+					state = 611 # South Chahar
+					state = 612 # Chahar
+					region = 155 # West Manchuria
+					region = 242 # North Manchuria
+					region = 243 # East Manchuria
+					state = 728 # Gouangzhouwan
+					state = 729 # Macau
+					state = 326 # Hong Kong
+					state = 743 # Qingdao
+					state = 524 # Taiwan
+					state = 1039 # Hebei-Chahar
+					state = 591 # Hainan
+				}
+			}
+		}
+	
+		available = {
+			has_subject = RNG
+		}
+
+		days_re_enable = 70
+
+		cost = 50
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			FROM = {
+				country_event = {
+					id = SEA_japan_foreign_policy.58
+					hours = 2
+				}	
+			}	
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				every_controlled_state = {
+					limit = {
+						is_core_of = CHI
+						is_fully_controlled_by = ROOT
+						NOT = {
+							is_owned_by = RNG
+							is_owned_by = ROOT
+						}
+						NOT = {
+							state = 745 # Kwantung Leased Territory
+							state = 609 # Easty Hebei
+							state = 611 # South Chahar
+							state = 612 # Chahar
+							region = 155 # West Manchuria
+							region = 242 # North Manchuria
+							region = 243 # East Manchuria
+							state = 728 # Gouangzhouwan
+							state = 729 # Macau
+							state = 326 # Hong Kong
+							state = 743 # Qingdao
+							state = 524 # Taiwan
+						}
+					}
+					#FROM = {
+						set_state_controller_to = RNG
+						add_contested_owner = RNG
+						add_claim_by = RNG
+					#}
+				}
+
+				custom_effect_tooltip = generic_skip_one_line_tt
+
+				every_owned_state = {
+					limit = {
+						is_fully_controlled_by = ROOT
+						is_core_of = CHI
+						NOT = {
+							is_owned_by = RNG
+						}
+						NOT = {
+							state = 745 # Kwantung Leased Territory
+							state = 609 # Easty Hebei
+							state = 611 # South Chahar
+							state = 612 # Chahar
+							region = 155 # West Manchuria
+							region = 242 # North Manchuria
+							region = 243 # East Manchuria
+							state = 728 # Gouangzhouwan
+							state = 729 # Macau
+							state = 326 # Hong Kong
+							state = 743 # Qingdao
+							state = 524 # Taiwan
+						}
+					}
+					FROM = {
+						transfer_state = PREV
+					}
+				}
+			}
+
+		}
+
+		fire_only_once = no
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Merging the Chinese Puppet Administrations
+	JAP_merge_our_chinese_puppets_decision = {
+
+		priority = 7
+
+		icon = GFX_decision_eng_trade_unions_support
+
+		ai_will_do = {
+			base = 250
+			modifier = {
+				factor = 0
+				has_political_power < 150
+			}
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_reorganized_national_government
+			has_subject = RNG
+			any_country = {
+				is_literally_china = yes
+				NOT = {
+					original_tag = RNG
+				}
+				is_subject_of = ROOT
+				is_ai = yes
+			}
+		}
+	
+		available = {
+			is_subject = no
+		}
+
+		days_re_enable = 180
+
+		cost = 100
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			every_country = {
+				limit = {
+					is_literally_china = yes
+					NOT = {
+						original_tag = RNG
+					}
+					is_subject_of = ROOT
+					is_ai = yes
+				}
+				country_event = {
+					id = SEA_japan_foreign_policy.63
+					hours = 8
+					random_hours = 12
+				}	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				every_country = {
+					limit = {
+						is_literally_china = yes
+						NOT = {
+							original_tag = RNG
+						}
+						is_subject_of = ROOT
+						is_ai = yes
+					}
+					RNG = {
+						annex_country = {
+							target = PREV
+							transfer_troops = yes
+						}	
+					}	
+					every_state = {
+						limit = {
+							is_core_of = PREV
+						}
+						add_core_of = RNG
+					}
+				}
+			}
+
+		}
+
+		fire_only_once = no
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Establish the State of Burma
+	JAP_establish_the_state_of_burma_decision = {
+	
+		priority = 50
+	
+		icon = GFX_decision_generic_nationalism
+	
+		ai_will_do = {
+			base = 800
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 993
+				state = 999
+				state = 998
+				state = 288
+				state = 640
+				state = 997
+				state = 996
+				state = 995
+				state = 994
+			}
+		}
+	
+		allowed = {  
+			original_tag = JAP
+		}
+	
+		visible = { 
+			has_completed_focus = JAP_strike_the_southern_road
+			NOT = { has_country_flag = JAP_created_state_of_burma_flag }
+		} 
+	
+		available = {
+			is_subject = no
+			OR = {
+				BRM = {
+					exists = no
+				}
+				BRM = {
+					is_subject = yes
+					has_war_with = ROOT
+					has_civil_war = no
+				}
+			}
+			BRM = {
+				any_core_state = {
+					is_fully_controlled_by = ROOT
+				}
+			}
+		}
+	
+		cost = 25
+
+		complete_effect = {
+
+			IF = {
+				limit = {
+					BRM = {
+						exists = no
+					}
+				}
+				BRM = {
+					every_core_state = {
+						limit = {
+							is_controlled_by_ROOT_or_subject = yes
+						}
+						transfer_state_to = BRM
+					}
+				}
+				set_autonomy = {
+					target = BRM
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+				BRM = {
+					country_event = {
+						id = SEA_japan_foreign_policy.59
+						hours = 2
+					}	
+				}
+			}
+			ELSE = {
+				hidden_effect = {
+					BRM = {
+						every_core_state = {
+							limit = {
+								controller = {
+									OR = {
+										original_tag = ROOT
+										is_subject_of = ROOT
+									}
+								}
+							}
+							set_state_flag = is_state_that_should_go_to_japanese_burma_flag 
+						}
+					}
+				}
+				BRM = {
+					country_event = {
+						id = SEA_japan_foreign_policy.60
+						hours = 1
+					}	
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_created_state_of_burma_flag 
+			}
+		}
+	
+	}
+
+	# Establish the Provisional Government of Free India
+	JAP_establish_the_provisional_government_of_free_india_decision = {
+	
+		priority = 45
+	
+		icon = GFX_decision_generic_nationalism
+	
+		ai_will_do = {
+			base = 800
+		}
+	
+		allowed = {  
+			original_tag = JAP
+		}
+	
+		visible = { 
+			has_completed_focus = JAP_strike_the_southern_road
+			NOT = { has_country_flag = JAP_created_provisional_government_of_free_india_flag }
+		} 
+	
+		available = {
+			is_subject = no
+			OR = {
+				RAJ = {
+					exists = no
+				}
+				RAJ = {
+					is_subject = yes
+					has_war_with = ROOT
+					has_civil_war = no
+				}
+			}
+			RAJ = {
+				any_core_state = {
+					is_fully_controlled_by = ROOT
+				}
+			}
+		}
+	
+		cost = 25
+
+		complete_effect = {
+
+			IF = {
+				limit = {
+					RAJ = {
+						exists = no
+					}
+				}
+				RAJ = {
+					every_core_state = {
+						limit = {
+							is_controlled_by_ROOT_or_subject = yes
+						}
+						transfer_state_to = RAJ
+					}
+				}
+				set_autonomy = {
+					target = RAJ
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+				RAJ = {
+					country_event = {
+						id = SEA_japan_foreign_policy.66
+						hours = 2
+					}	
+				}
+			}
+			ELSE = {
+				hidden_effect = {
+					RAJ = {
+						every_core_state = {
+							limit = {
+								controller = {
+									OR = {
+										original_tag = ROOT
+										is_subject_of = ROOT
+									}
+								}
+							}
+							set_state_flag = is_state_that_should_go_to_japanese_azad_hind_flag 
+						}
+					}
+					every_state = {
+						limit = {
+							is_in_array = {
+							    array = RAJ.owned_states_at_game_start
+							    value = THIS
+							}
+							controller = {
+								OR = {
+									original_tag = ROOT
+									is_subject_of = ROOT
+								}
+							}
+						}
+						set_state_flag = is_state_that_should_go_to_japanese_azad_hind_flag 
+					}
+				}
+				RAJ = {
+					country_event = {
+						id = SEA_japan_foreign_policy.67
+						hours = 1
+					}	
+				}
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_created_provisional_government_of_free_india_flag 
+			}
+		}
+	
+	}
+
+	# Establish the Second Philippine Republic
+	JAP_establish_the_second_philippine_republic_decision = {
+	
+		priority = 40
+	
+		icon = GFX_decision_generic_nationalism
+	
+		ai_will_do = {
+			base = 800
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 623
+				state = 1027
+				state = 327
+				state = 626
+				state = 624
+				state = 625
+				state = 628
+				state = 1026
+				state = 627
+				state = 1025
+			}
+		}
+	
+		allowed = {  
+			original_tag = JAP
+		}
+	
+		visible = { 
+			has_completed_focus = JAP_strike_the_southern_road
+			NOT = { has_country_flag = JAP_created_second_philippine_republic_flag }
+		} 
+	
+		available = {
+			is_subject = no
+			OR = {
+				PHI = {
+					exists = no
+				}
+				PHI = {
+					is_subject = yes
+					has_war_with = ROOT
+					has_civil_war = no
+				}
+			}
+			PHI = {
+				any_core_state = {
+					is_fully_controlled_by = ROOT
+				}
+			}
+		}
+	
+		cost = 25
+
+		complete_effect = {
+
+			IF = {
+				limit = {
+					PHI = {
+						exists = no
+					}
+				}
+				PHI = {
+					every_core_state = {
+						limit = {
+							is_controlled_by_ROOT_or_subject = yes
+						}
+						transfer_state_to = PHI
+					}
+				}
+				set_autonomy = {
+					target = PHI
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+				PHI = {
+					country_event = {
+						id = SEA_japan_foreign_policy.68
+						hours = 2
+					}	
+				}
+			}
+			ELSE = {
+				random_state = {
+					limit = {
+						is_core_of = PHI
+						is_controlled_by = ROOT
+					}
+					transfer_state_to = PSR
+					add_core_of = PSR
+				}
+				PHI = {
+					every_core_state = {
+						add_claim_by = PSR
+					}
+				}
+				every_state = {
+					limit = {
+						is_core_of = PHI
+						is_controlled_by = ROOT
+					}
+					set_state_controller_to = PSR
+				}
+
+				custom_effect_tooltip =  generic_skip_one_line_tt
+
+				set_autonomy = {
+					target = PSR
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+
+				IF = {
+					limit = {
+						PHI = {
+							NOT = {
+								has_country_leader = {
+									ruling_only = yes
+									character = PHI_jose_laurel
+								}	
+							}
+						}
+					}
+				    PHI = {  
+			            PHI_jose_laurel = {
+			                set_nationality = PSR
+			                # Transfers to breakaway
+			            }
+		        	}
+				}
+				ELSE = {
+				    PHI = {  
+			            PHI_artemio_ricarte = {
+			                set_nationality = PSR
+			                # Transfers to breakaway
+			            }
+		        	}
+				}
+
+				PSR = {
+					country_event = {
+						id = SEA_japan_foreign_policy.135
+						hours = 1
+					}
+				}
+
+				#PHI = {
+				#	country_event = {
+				#		id = SEA_japan_foreign_policy.69
+				#		hours = 1
+				#	}	
+				#}
+			}
+
+			hidden_effect = {
+				set_country_flag = JAP_created_second_philippine_republic_flag 
+			}
+		}
+	
+	}
+
+	JAP_establish_kingdoms_of_annam_and_cambodia_decision = {
+
+		icon = GFX_decision_generic_operation
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 671
+				state = 1017
+				state = 670
+				state = 741
+				state = 286
+				state = 1066 
+				state = 1067 
+				state = 1068 
+				state = 1069 
+			}
+		}
+
+		priority = 30
+
+		fire_only_once = yes
+
+		cost = 30
+
+		visible = {
+			has_completed_focus = JAP_sea_greater_east_asian_co_properity_sphere
+			VIN = {
+				exists = no
+			}
+			CAM = {
+				exists = no
+			}
+			NOT = {
+				has_country_flag = JAP_disposed_of_initial_indochina_land_disposal_plan_flag
+			}
+		}
+
+		available = {
+			
+			671 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+			1017 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+			670 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+			741 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+			286 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+			1066 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+			1067 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+			1068 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+			1069 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = kingdoms_of_annam_and_cambodia_tt
+
+			hidden_effect = {
+
+				# Vietnamese+ States
+				every_state = {
+					limit = {
+						OR = {
+							state = 671
+							state = 1017
+							state = 670
+							state = 1069 
+						}
+					}
+					transfer_state_to = VIN
+					add_core_of = VIN
+				}
+
+				# Cambodian States
+				every_state = {
+					limit = {
+						OR = {
+							state = 741
+							state = 286
+							state = 1066 
+							state = 1067 
+							state = 1068 
+						}
+					}
+					transfer_state_to = CAM
+					add_core_of = CAM
+				}
+
+				set_autonomy = {
+					target = VIN
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+
+				set_autonomy = {
+					target = CAM
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+
+				VIN = {
+					set_cosmetic_tag = VIN_kingdom_of_annam_tag
+					JAP_setup_faction_wide_aoe_effects_root_this = yes
+					set_capital = {
+						state = 1017
+						remember_old_capital = yes
+					}
+				}
+
+				CAM = {
+					set_cosmetic_tag = CAM_kingdom_of_cambodia_tag
+					JAP_setup_faction_wide_aoe_effects_root_this = yes
+				}
+
+				set_country_flag = JAP_went_with_initial_sea_land_disposition_plan_flag
+				
+			}
+		}
+
+		ai_will_do = {
+			base = 500 
+			modifier = {
+				add = -500
+				is_historical_focus_on = yes # This was the initial but discarded plan for division
+			}
+			modifier = {
+				factor = 0
+				date < 1942.01.01 # Don't click this immediatly 
+			}
+		}
+	}
+
+	JAP_establish_empire_of_vietnam_decision = {
+
+		icon = GFX_decision_JAP_establish_empire_of_vietnam
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 671
+				state = 1017
+				state = 286
+				state = 1066 
+			}
+		}
+
+		priority = 29
+
+		fire_only_once = yes
+
+		cost = 10
+
+		visible = {
+			has_completed_focus = JAP_sea_greater_east_asian_co_properity_sphere
+			VIN = {
+				exists = no
+			}
+		}
+
+		available = {
+			
+			671 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+			1017 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+			286 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+			1066 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = empire_of_vietnam_tt
+
+			hidden_effect = {
+
+				# Vietnamese States
+				every_state = {
+					limit = {
+						OR = {
+							state = 671
+							state = 1017
+							state = 286
+							state = 1066
+						}
+					}
+					transfer_state_to = VIN
+					add_core_of = VIN
+				}
+
+				set_autonomy = {
+					target = VIN
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+
+				VIN = {
+					set_cosmetic_tag = VIN_empire_of_vietnam_tag
+					JAP_setup_faction_wide_aoe_effects_root_this = yes
+					set_capital = {
+						state = 1017
+						remember_old_capital = yes
+					}
+				}
+
+				IF = {
+					limit = {
+						NOT = {
+							has_country_flag = JAP_disposed_of_initial_indochina_land_disposal_plan_flag
+						}
+					}
+					set_country_flag = JAP_disposed_of_initial_indochina_land_disposal_plan_flag
+				}
+				
+			}
+		}
+
+		ai_will_do = {
+			base = 500 
+			modifier = {
+				factor = 0
+				date < 1942.01.01 # Don't click this immediatly 
+			}
+		}
+
+	}
+
+	JAP_establish_kingdom_of_kampuchea_decision = {
+
+		icon = GFX_decision_JAP_establish_kingdom_of_kampuchea
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 741
+				state = 1067
+			}
+		}
+
+		priority = 28
+
+		fire_only_once = yes
+
+		cost = 10
+
+		visible = {
+			has_completed_focus = JAP_sea_greater_east_asian_co_properity_sphere
+			CAM = {
+				exists = no
+			}
+		}
+
+		available = {
+			
+			741 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = kingdom_of_kampuchea_tt
+
+			hidden_effect = {
+
+				# Cambodian States
+				741 = {
+					transfer_state_to = CAM
+					add_core_of = CAM
+				}
+				1067 = {
+					transfer_state_to = CAM
+					add_core_of = CAM
+				}
+
+				set_autonomy = {
+					target = CAM
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+
+				CAM = {
+					set_cosmetic_tag = CAM_kingdom_of_kampuchea_tag
+					JAP_setup_faction_wide_aoe_effects_root_this = yes
+				}
+
+				IF = {
+					limit = {
+						NOT = {
+							has_country_flag = JAP_disposed_of_initial_indochina_land_disposal_plan_flag
+						}
+					}
+					set_country_flag = JAP_disposed_of_initial_indochina_land_disposal_plan_flag
+				}
+				
+			}
+		}
+
+		ai_will_do = {
+			base = 500 
+			modifier = {
+				factor = 0
+				date < 1942.01.01 # Don't click this immediatly 
+			}
+		}
+
+	}
+
+	JAP_establish_kingdom_of_luang_prabang_decision = {
+
+		icon = GFX_decision_JAP_establish_kingdom_of_luang_prabang
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 670
+				state = 1068 
+				state = 1069 
+			}
+		}
+
+		priority = 27
+
+		fire_only_once = yes
+
+		cost = 10
+
+		visible = {
+			has_completed_focus = JAP_sea_greater_east_asian_co_properity_sphere
+			LAO = {
+				exists = no
+			}
+			NOT = {
+				has_country_flag = JAP_went_with_initial_sea_land_disposition_plan_flag
+			}
+		}
+
+		available = {
+			
+			670 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+
+			1068 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+
+			1069 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = kingdom_of_luang_prabang_tt
+
+			hidden_effect = {
+
+				# Laotian States
+				670 = {
+					transfer_state_to = LAO
+					add_core_of = LAO
+				}
+				1068 = {
+					transfer_state_to = LAO
+					add_core_of = LAO
+				}
+				1069 = {
+					transfer_state_to = LAO
+					add_core_of = LAO
+				}
+
+				set_autonomy = {
+					target = LAO
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+
+				LAO = {
+					set_cosmetic_tag = LAO_kingdom_of_luang_prabang_tag
+					JAP_setup_faction_wide_aoe_effects_root_this = yes
+				}
+
+				IF = {
+					limit = {
+						NOT = {
+							has_country_flag = JAP_disposed_of_initial_indochina_land_disposal_plan_flag
+						}
+					}
+					set_country_flag = JAP_disposed_of_initial_indochina_land_disposal_plan_flag
+				}
+				
+			}
+		}
+
+		ai_will_do = {
+			base = 500 
+			modifier = {
+				factor = 0
+				date < 1942.01.01 # Don't click this immediatly 
+			}
+		}
+
+	}
+
+	JAP_establish_state_of_ceylon_decision = {
+
+		icon = GFX_decision_JAP_establish_state_of_ceylon
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 422
+			}
+		}
+
+		priority = 26
+
+		fire_only_once = yes
+
+		cost = 10
+
+		visible = {
+			has_completed_focus = JAP_sea_greater_east_asian_co_properity_sphere
+			SRL = {
+				exists = no
+			}
+		}
+
+		available = {
+			
+			422 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+
+		}
+
+		complete_effect = {
+
+			custom_effect_tooltip = state_of_ceylon_tt
+
+			hidden_effect = {
+
+				# Sri Lankan States
+				422 = {
+					transfer_state_to = SRL
+					add_core_of = SRL
+				}
+
+				set_autonomy = {
+					target = SRL
+					autonomous_state = autonomy_wtt_imperial_protectorate
+					end_wars = no
+					end_civil_wars = no
+				}
+
+				SRL = {
+					set_cosmetic_tag = SRL_state_of_ceylon_tag
+					JAP_setup_faction_wide_aoe_effects_root_this = yes
+				}
+				
+			}
+		}
+
+		ai_will_do = {
+			base = 500 
+		}
+
+	}
+
+	# Organize the Timorese Black Columns
+	JAP_organize_timorese_black_columns_decision  = {
+
+		priority = 25
+
+		icon = GFX_decision_SWE_set_army_budget
+
+		ai_will_do = {
+			base = 10
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			OR = {
+				721 = {
+					is_controlled_by = ROOT
+				}
+				AND = {
+					has_subject = TML
+					TML = {
+						controls_state = 721
+					}
+				}
+			}
+		}
+	
+		available = {
+			has_war = yes
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 15
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			IF = {
+				limit = {
+					721 = {
+						is_controlled_by = ROOT
+					}
+				}
+
+				hidden_effect = {
+
+					delete_unit_template_and_units = {
+						division_template = "Colunas Negras"
+						disband = yes #if yes, will refund equipment/manpower.
+					}
+
+					division_template = {
+						name = "Colunas Negras"
+						division_names_group = POR_INF_01
+						role = garrison
+						#template_counter = 90
+						is_locked = no
+						regiments = {
+							infantry = { x = 0 y = 0 }
+							infantry = { x = 0 y = 1 }
+							infantry = { x = 0 y = 2 }
+							infantry = { x = 1 y = 0 }
+						}
+						support = {
+						}
+					}
+
+				}
+
+				721 = {
+					create_unit = {
+					    division = "name = \"1. Colunas Negras\" division_template = \"Colunas Negras\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+					    owner = ROOT
+					}
+					create_unit = {
+					    division = "name = \"2. Colunas Negras\" division_template = \"Colunas Negras\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+					    owner = ROOT
+					}
+				}
+			}	
+			ELSE_IF = {
+				limit = {
+					has_subject = TML
+					TML = {
+						controls_state = 721
+					}
+				}
+
+				TML = {
+
+					hidden_effect = {
+
+						delete_unit_template_and_units = {
+							division_template = "Colunas Negras"
+							disband = yes #if yes, will refund equipment/manpower.
+						}
+
+						division_template = {
+							name = "Colunas Negras"
+							division_names_group = POR_INF_01
+							role = garrison
+							#template_counter = 90
+							is_locked = no
+							regiments = {
+								infantry = { x = 0 y = 0 }
+								infantry = { x = 0 y = 1 }
+								infantry = { x = 0 y = 2 }
+								infantry = { x = 1 y = 0 }
+							}
+							support = {
+							}
+						}
+
+					}
+
+					721 = {
+						create_unit = {
+						    division = "name = \"1. Colunas Negras\" division_template = \"Colunas Negras\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+						    owner = ROOT
+						}
+						create_unit = {
+						    division = "name = \"2. Colunas Negras\" division_template = \"Colunas Negras\" start_experience_factor = 0.3 start_equipment_factor = 0.5"
+						    owner = ROOT
+						}
+					}
+
+				}
+
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Integrate Northern Karafuto
+	JAP_integrate_northern_karafuto_decision  = {
+
+		priority = 20
+
+		icon = GFX_decision_generic_form_nation
+
+		ai_will_do = {
+			base = 10
+		}
+
+		highlight_states = {
+			highlight_states_trigger = {
+				state = 655
+			}
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			655 = {
+				OR = {
+					is_owned_by = JAP
+					is_controlled_by = JAP
+				}
+				NOT = {
+					is_core_of = ROOT
+				}
+			}
+		}
+	
+		available = {
+			controls_state = 655
+		}
+
+		cost = 30
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			655 = {
+				add_core_of = ROOT
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+	# Empower the Yi Dynasty
+	JAP_empower_the_yi_dynasty_decision  = {
+
+		priority = 10
+
+		icon = GFX_decision_generic_monarchy
+
+		ai_will_do = {
+			base = 10
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			has_completed_focus = JAP_sea_greater_east_asian_co_properity_sphere
+			has_subject = KOR
+			KOR = {
+				NOT = {
+					has_government = fascism
+				}
+			}
+		}
+	
+		available = {
+			
+		}
+
+		#days_remove = 70
+
+		#days_re_enable = 180
+
+		cost = 25
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+
+			KOR = {
+				country_event = {
+					id = SEA_japan_popup_events.35
+					hours = 6
+				}	
+			}
+			custom_effect_tooltip = if_they_accept_tt
+			effect_tooltip = {
+				KOR = {
+					set_politics = {
+						ruling_party = fascism
+						elections_allowed = no
+					}	
+					add_popularity = {
+						ideology = fascism
+						popularity = 0.3
+					}	
+					add_political_power = 100
+				}
+			}
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+		}
+
+	}
+
+}

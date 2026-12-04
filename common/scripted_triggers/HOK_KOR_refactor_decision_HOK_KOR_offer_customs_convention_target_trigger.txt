@@ -1,0 +1,11 @@
+#20261203_kpopmodder: Separate decision HOK KOR offer customs convention target trigger without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_offer_customs_convention_target_trigger = {
+	FROM = {
+		exists = yes
+		NOT = { tag = KOR }
+		is_in_faction_with = ROOT
+		NOT = { has_war_with = ROOT }
+		NOT = { has_idea = HOK_KOR_customs_participant_idea }
+		NOT = { has_country_flag = HOK_KOR_customs_offer_cooldown }
+	}
+}

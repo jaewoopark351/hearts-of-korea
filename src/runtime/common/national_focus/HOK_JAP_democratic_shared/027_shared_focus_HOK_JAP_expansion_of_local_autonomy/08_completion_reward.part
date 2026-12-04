@@ -1,0 +1,8 @@
+
+	completion_reward = {
+		528 = { add_extra_state_shared_building_slots = 1 }
+		529 = { add_extra_state_shared_building_slots = 1 }
+		530 = { add_extra_state_shared_building_slots = 1 }
+		531 = { add_extra_state_shared_building_slots = 1 }
+		532 = { add_extra_state_shared_building_slots = 1 }
+	}

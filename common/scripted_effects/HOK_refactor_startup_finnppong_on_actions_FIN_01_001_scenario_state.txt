@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate startup finnppong on actions FIN 01 001 scenario state without changing caller scope or effect order.
+HOK_refactor_startup_finnppong_on_actions_FIN_01_001_scenario_state = {
+	#basic setup
+	set_global_flag = fin_finnppong_option_enabled
+	set_global_flag = form_nordic_league_flag
+}

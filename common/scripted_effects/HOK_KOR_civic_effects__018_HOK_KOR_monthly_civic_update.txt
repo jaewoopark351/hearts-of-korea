@@ -1,0 +1,12 @@
+
+
+#20261011_kpopmodder: Run bounded monthly drift only after policy selection and queue one warned institutional crisis.
+#20261203_kpopmodder: Keep this stable helper contract in its own responsibility file.
+HOK_KOR_monthly_civic_update = {
+	HOK_KOR_register_legacy_civic_state = yes
+	HOK_KOR_refactor_civic_monthly_policy_drift = yes
+
+	HOK_KOR_sync_civic_state = yes
+	HOK_KOR_refactor_civic_monthly_crisis_dispatch = yes
+
+}

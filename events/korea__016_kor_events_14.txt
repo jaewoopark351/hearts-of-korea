@@ -1,0 +1,24 @@
+
+
+#JAP or MAN accept manschlus
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.14
+	title = kor_events.14.t
+	desc = kor_events.14.d
+	picture = GFX_report_event_K002
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = kor_events.14.a	#great
+		ai_chance = {
+			factor = 100
+		}
+		HOK_KOR_refactor_event_kor_events_14_option_6_apply_1 = yes
+
+		hidden_effect = {
+			HOK_KOR_refactor_event_kor_events_14_option_6_hidden_5 = yes
+		}
+	}
+}

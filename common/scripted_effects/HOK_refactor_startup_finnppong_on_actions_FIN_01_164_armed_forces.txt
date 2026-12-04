@@ -1,0 +1,500 @@
+#20261203_kpopmodder: Separate startup finnppong on actions FIN 01 164 armed forces without changing caller scope or effect order.
+HOK_refactor_startup_finnppong_on_actions_FIN_01_164_armed_forces = {
+	#finnppong OOB
+
+	delete_unit_template_and_units = { division_template = "Jalkaväkidivisioona" }
+	delete_unit_template_and_units = { division_template = "Ratsuväkiprikaati" }
+	delete_unit_template_and_units = { division_template = "Mountaineer-Division" }
+	delete_unit_template_and_units = { division_template = "Armored-Division" }
+	delete_unit_template_and_units = { division_template = "Motorized-Division" }
+
+	division_template = {
+		name = "Jalkaväkidivisioona"
+		priority = 1
+		division_names_group = FIN_INF_01
+		regiments = {
+			infantry = { x = 0 y = 0 }
+			infantry = { x = 0 y = 1 }
+			infantry = { x = 0 y = 2 }
+
+			infantry = { x = 1 y = 0 }
+			infantry = { x = 1 y = 1 }
+			infantry = { x = 1 y = 2 }
+
+			infantry = { x = 2 y = 0 }
+			infantry = { x = 2 y = 1 }
+			infantry = { x = 2 y = 2 }
+		}
+		support = {
+			recon = { x = 0 y = 0 }      		
+			artillery = { x = 0 y = 1 }
+			engineer = { x = 0 y = 2 }
+		}
+	}
+	division_template = {
+		name = "Sissidivisioona"
+		priority = 2
+		division_names_group = FIN_MTN_01
+		regiments = {
+			mountaineers = { x = 0 y = 0 }
+			mountaineers = { x = 0 y = 1 }
+			mountaineers = { x = 0 y = 2 }
+
+			mountaineers = { x = 1 y = 0 }
+			mountaineers = { x = 1 y = 1 }
+			mountaineers = { x = 1 y = 2 }
+
+			mountaineers = { x = 2 y = 0 }
+			mountaineers = { x = 2 y = 1 }
+			mountaineers = { x = 2 y = 2 }
+		}
+		support = {
+			recon = { x = 0 y = 0 }      		
+			artillery = { x = 0 y = 1 }
+			engineer = { x = 0 y = 2 }
+		}
+	}
+	division_template = {
+		name = "Panssaridivisioona" 	
+		division_names_group = FIN_ARM_01
+
+		regiments = {
+			light_armor = { x = 0 y = 0 }		
+			light_armor = { x = 0 y = 1 }
+			light_armor = { x = 0 y = 2 }							
+			light_armor = { x = 1 y = 0 }		
+			light_armor = { x = 1 y = 1 }
+			light_armor = { x = 1 y = 2 }
+			motorized = { x = 2 y = 0 }			
+			motorized = { x = 2 y = 1 }
+			motorized = { x = 2 y = 2 }
+			motorized = { x = 2 y = 3 }
+		}
+		support = {
+			engineer = { x = 0 y = 0 }
+		}
+	}
+
+	111 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Panssaridivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Panssaridivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Sissidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Sissidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	149 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Sissidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	150 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Sissidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	146 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Sissidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	215 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Sissidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	216 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Sissidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	148 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	213 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	144 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	666 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	38 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	141 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	139 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	138 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Panssaridivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Panssaridivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Panssaridivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Panssaridivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	110 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Panssaridivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Panssaridivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	142 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	143 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	99 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	37 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	907 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Panssaridivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Panssaridivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+	447 = {
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+		create_unit = {
+			division = "division_template = \"Jalkaväkidivisioona\" start_experience_factor = 0.3" 
+			owner = FIN
+		}
+	}
+}

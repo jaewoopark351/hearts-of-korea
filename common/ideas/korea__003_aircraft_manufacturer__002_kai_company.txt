@@ -1,0 +1,31 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+
+	aircraft_manufacturer = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		
+		kai_company = {
+			picture = kor_kai
+
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			available = {
+				has_completed_focus = KOR_korea_aerospace_industry
+			}
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			
+			traits = { fuel_efficient_aircraft_manufacturer }
+						
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+}

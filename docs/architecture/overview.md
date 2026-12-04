@@ -2,6 +2,8 @@
 
 기준: **2026-11-19**, `feat/korean-focus-expansion-ai` / `0c19f58`와 당시 미커밋 작업 소스. 상태: **현행 디렉터리·대표 연결의 소스 읽기 설명**. 이번 문서 작성으로 게임 로드·UI·효과·저장을 새로 검증하지 않았다.
 
+**2026-12-03 구조 후속:** 책임별 편집 원본과 런타임 조립 경로를 D01에 추가했다. 현재 파일 편집 전에는 [편집 원본 안내](../HOK_RUNTIME_SOURCE_LAYOUT.md)와 [리팩토링 구현 기록](../incidents/2026-12-03-project-refactoring.md)을 읽는다. 아래 기존 대표 경로 중 등록 껍데기로 남은 파일은 새 정의 위치를 안내하는 출발점이며, 생성 출력은 `src/runtime_manifest.json`에서 편집 원본을 찾는다.
+
 ## 확인한 범위
 
 HOK는 HOI4 엔진이 읽는 스크립트·이력·지도·표시 자산의 묶음이다. 엔진 소스 자체나 Java/C++ 클래스 프로젝트로 표현하지 않는다. 다음 도표의 폴더 묶음은 역할을 나눈 것이며 위에서 아래로 모든 파일이 실행되는 파이프라인이 아니다.
@@ -16,6 +18,10 @@ config:
   theme: dark
 ---
 flowchart LR
+    Source["src/runtime/ · 책임별 편집 원본"] -->|"순서대로 바이트 결합"| Builder["tools/build_runtime.py · 조립 입구"]
+    Manifest["src/runtime_manifest.json · 출력 경로와 조각 순서"] -->|"허용된 입력·출력 목록"| Builder
+    Builder -->|"고정 경로의 생성 출력"| Outputs["common / events / history / localisation / interface / gfx 등"]
+    Outputs -->|"게임 시작 전에 생성해 둔 파일"| Engine["HOI4 엔진"]
     Descriptor["descriptor.mod · 모드 선언"] -->|"선택·의존 정보"| Engine["HOI4 엔진"]
     Common["common/ · 콘텐츠·공유 정의"] -->|"등록·조건 평가·효과 실행에 사용"| Engine
     Events["events/ · 사건 정의"] -->|"사건 등록·호출 시 처리"| Engine

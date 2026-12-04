@@ -1,0 +1,63 @@
+
+
+# Communist Majority
+country_event = {
+	id = election.12
+	title = election.12.t
+	desc = election.12.d
+	picture = GFX_report_event_gathering_protest
+	
+	is_triggered_only = yes
+
+	trigger = {
+
+		has_government = democratic
+		communism > 0.5
+		is_puppet = no
+		DEN_aat = no #Denmark has custom election events
+		NOR_AAT = no 
+		AST_taog = no #Australia has custom election events
+		NOT = {
+			AND = {
+				original_tag = GRE
+				has_dlc = "Battle for the Bosporus"
+			}
+			AND = {
+				original_tag = TUR
+				has_dlc = "Battle for the Bosporus"
+			}
+			AND = {
+				has_dlc = "Trial of Allegiance"
+				tag = BRA
+			}
+		}
+		NOT = {	#Hearts of Korea MOD
+			AND = {
+				tag = KOR
+				has_completed_focus = KOR_democracy_advance_forward 
+			}
+		}
+	}
+	
+	option = {
+		name = election.12.a
+		ai_chance = {
+			base = 75
+		}
+		set_politics = {
+			ruling_party = communism
+			elections_allowed = no
+		}
+	}
+
+	option = {
+		name = election.12.b
+		ai_chance = {
+			base = 35			
+		}
+		start_civil_war = {
+			ideology = communism
+			size = 0.5
+		}
+	}
+}

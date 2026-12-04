@@ -1,0 +1,6 @@
+
+
+	available = {
+		has_government = democratic
+		524 = { is_owned_or_subject_trigger = yes }
+	}

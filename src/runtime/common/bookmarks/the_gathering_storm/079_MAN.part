@@ -1,0 +1,18 @@
+
+		MAN = {
+			minor = yes
+			history = "MAN_TSR_GATHERING_STORM_DESC"
+			required_dlc = { "No Compromise, No Surrender" }
+			ideology = fascism
+			version = no_compromise_no_surrender
+			ideas = {
+				MAN_banditry
+				MAN_the_kangde_emperor
+				MAN_low_legitimacy_5
+			}
+			focuses = {
+				MAN_tsr_obedience
+				MAN_tsr_depose_puyi
+				MAN_tsr_claim_the_mandate_of_heaven
+			}
+		}

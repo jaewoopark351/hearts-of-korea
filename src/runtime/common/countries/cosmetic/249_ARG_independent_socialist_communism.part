@@ -1,0 +1,6 @@
+
+
+ARG_independent_socialist_communism = {
+	color = rgb { 80 00 20 }
+	color_ui = rgb { 80 00 20 }
+}

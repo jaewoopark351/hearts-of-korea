@@ -1,0 +1,6 @@
+
+
+CAN_FREE = {
+	color = rgb { 233  59  59 }
+	color_ui = rgb { 155 62 51 }
+}

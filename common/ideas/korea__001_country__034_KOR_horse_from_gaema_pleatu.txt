@@ -1,0 +1,23 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+	country = { 
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		
+		KOR_horse_from_gaema_pleatu = {
+			picture = ETH_national_studs
+			
+			allowed = {
+				original_tag = KOR
+			}
+			removal_cost = -1
+			
+			modifier = {
+				winter_attrition_factor = -0.1
+				supply_node_range = 0.1
+			}
+		}
+		
+		
+	}
+}

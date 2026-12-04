@@ -1,0 +1,168 @@
+
+
+# Event for MAN that Japan wants to surrender
+country_event = {
+	id = wtt_japan.129
+	title = wtt_japan.126.t
+	desc = wtt_japan.126.desc
+	picture = GFX_report_event_japanese_chinese_surrender
+
+	is_triggered_only = yes
+	
+	# We accept their surrender.
+	option = {
+		name = wtt_japan.126.a
+		ai_chance = {
+			factor = 1
+		}
+		effect_tooltip = {
+			if = {
+				limit = {
+					NOT = {
+						any_country = {
+							is_literally_china = yes
+							controls_state = 525
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 527 controls_state = 1089 }
+							controls_state = 1029
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 1031 controls_state = 1087 }
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 1082 controls_state = 1088 } # HoK: Jeolla
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 1083 controls_state = 1091 } # HoK: Hwanghae
+							controls_state = 1084 # HoK: Jeju
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 1030 controls_state = 1086 }
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 1028 controls_state = 1090 }
+						}
+					}
+					JAP = {
+						owns_state = 525
+						#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+						AND = { owns_state = 527 owns_state = 1089 }
+						owns_state = 1029
+						#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+						AND = { owns_state = 1031 owns_state = 1087 }
+						#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+						AND = { owns_state = 1082 owns_state = 1088 } # HoK: Jeolla
+						#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+						AND = { owns_state = 1083 owns_state = 1091 } # HoK: Hwanghae
+						owns_state = 1084 # HoK: Jeju
+						#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+						AND = { owns_state = 1030 owns_state = 1086 }
+						#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+						AND = { owns_state = 1028 owns_state = 1090 }
+					}
+				}
+				FROM = { release = KOR }
+				KOR = {
+					transfer_state = 525
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					transfer_state = 527
+					transfer_state = 1089
+					transfer_state = 1029
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					transfer_state = 1031
+					transfer_state = 1087
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					transfer_state = 1082
+					transfer_state = 1088 # HoK: Jeolla
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					transfer_state = 1083
+					transfer_state = 1091 # HoK: Hwanghae
+					transfer_state = 1084 # HoK: Jeju
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					transfer_state = 1030
+					transfer_state = 1086
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					transfer_state = 1028
+					transfer_state = 1090
+				}
+				MAN = {
+					puppet = KOR
+				}
+			}
+			else_if = {
+				limit = {
+					KOR = {
+						exists = yes
+						is_subject_of = JAP
+					}
+				}
+				JAP = {
+					set_autonomy = {
+						target = KOR
+						autonomy_state = autonomy_free
+						end_wars  = yes 
+						end_civil_wars = yes
+					}	
+				}
+				MAN = {
+					puppet = KOR
+				}
+			}
+			if = {
+				limit = {
+					524 = {
+						is_controlled_by = JAP
+					}
+				}
+				transfer_state = 524
+			}
+			MAN = {
+				every_controlled_state = {
+					limit = {
+						OR = {
+							is_owned_by = JAP
+							AND = {
+								is_owned_by = MEN
+								MEN = { is_subject_of = JAP }
+							}
+						}
+						NOT = {
+							state = 525
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							OR = { state = 527 state = 1089 }
+							state = 1029
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							OR = { state = 1031 state = 1087 }
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							OR = { state = 1082 state = 1088 } # HoK: Jeolla
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							OR = { state = 1083 state = 1091 } # HoK: Hwanghae
+							state = 1084 # HoK: Jeju
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							OR = { state = 1030 state = 1086 }
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							OR = { state = 1028 state = 1090 }
+						}
+					}
+					every_country = {
+						limit = {
+							original_tag = MAN
+							controls_state = PREV
+						}
+						transfer_state = PREV
+					}
+				}
+				white_peace = JAP
+			}
+		}
+		FROM = {
+			country_event = { id = wtt_japan.130 }
+		}
+	}
+
+	# No surrender! We want total victory!
+	option = {
+		name = wtt_japan.126.b
+		ai_chance = {
+			factor = 0
+		}
+		FROM = {
+			country_event = { id = wtt_japan.128 }
+		}
+	}
+}

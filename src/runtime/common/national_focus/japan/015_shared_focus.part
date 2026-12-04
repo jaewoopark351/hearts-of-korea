@@ -1,0 +1,5 @@
+
+
+	#20260909_kpopmodder: 바닐라 448개 중점을 유지하며 HoK 민주 shared root와 정치 잠금을 연결합니다.
+	#20260909_kpopmodder: shared→ordinary 앵커 폐기 뒤 이 hook은 위치 참조 없이 shared branch 연결만 담당합니다.
+	shared_focus = HOK_JAP_strengthen_civilian_government

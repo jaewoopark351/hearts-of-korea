@@ -1,0 +1,16 @@
+#20261203_kpopmodder: Separate chinese government initialize leadership without changing caller scope or effect order.
+HOK_KOR_refactor_chinese_government_initialize_leadership = {
+	set_politics = { ruling_party = democratic elections_allowed = yes }
+	#20261119_kpopmodder: Recruit and promote Shandong's separate Weng Wenhao in the actual newly created country.
+	#20261119_kpopmodder: Keep recruitment in startup history and transfer the dedicated character through its current owner at runtime.
+	every_possible_country = {
+		limit = { has_character = HOK_KCH_weng_wenhao }
+		HOK_KCH_weng_wenhao = {
+			set_nationality = PREV.PREV
+		}
+	}
+	promote_character = {
+		character = HOK_KCH_weng_wenhao
+		ideology = socialism
+	}
+}

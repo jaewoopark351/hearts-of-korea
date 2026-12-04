@@ -1,0 +1,27 @@
+
+
+#Rise of Taebaekgyo
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+news_event = {
+	id = newsk.26
+	title = newsk.26.title
+	desc = newsk.26.desc
+	picture = GFX_newsk_event_017
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.26.a
+		trigger = {
+			HOK_KOR_refactor_event_newsk_26_option_7_option_gate = yes
+		}
+	}
+	option = {
+		name = newsk.26.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

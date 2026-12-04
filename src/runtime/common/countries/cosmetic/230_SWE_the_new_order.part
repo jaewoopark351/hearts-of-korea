@@ -1,0 +1,6 @@
+
+
+SWE_the_new_order = {
+	color = rgb { 152 107 16 }
+	color_ui = rgb  { 152 107 16  }		
+}

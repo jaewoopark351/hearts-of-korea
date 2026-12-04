@@ -1,0 +1,16 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_GER_stasi
+	names = { "Stasi" }
+	
+	default = { 
+		tag = GER 
+		has_government = communism 
+	}
+	available = { 
+		original_tag = GER 
+		has_government = communism 
+	}
+}

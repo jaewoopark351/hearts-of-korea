@@ -1,0 +1,22 @@
+
+		#20261110_kpopmodder: Restore the original two shared slots in each southern successor state.
+		completion_reward = {
+			1082 = {
+					add_extra_state_shared_building_slots = 2
+			}
+			1088 = {
+					add_extra_state_shared_building_slots = 2
+			}
+			1030 = {
+					add_extra_state_shared_building_slots = 2
+			}
+			1086 = {
+					add_extra_state_shared_building_slots = 2
+			}
+			1031 = {
+					add_extra_state_shared_building_slots = 2
+			}
+			1087 = {
+					add_extra_state_shared_building_slots = 2
+			}
+		}

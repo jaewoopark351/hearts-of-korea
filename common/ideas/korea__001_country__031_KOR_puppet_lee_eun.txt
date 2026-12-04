@@ -1,0 +1,23 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+	country = { 
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		
+		KOR_puppet_lee_eun = {
+			picture = kor_emperor_lee_eun
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.10
+			}
+		}
+		
+		
+	}
+}

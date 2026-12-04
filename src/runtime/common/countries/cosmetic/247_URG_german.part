@@ -1,0 +1,6 @@
+
+
+URG_german = {
+	color = rgb { 102 102 153 }
+	color_ui = rgb { 71 71 107 }
+}

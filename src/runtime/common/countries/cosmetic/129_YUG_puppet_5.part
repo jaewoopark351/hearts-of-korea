@@ -1,0 +1,6 @@
+
+
+YUG_puppet_5 = {
+	color = rgb { 68  67  96 }
+	color_ui = rgb { 68  67  96 }
+}

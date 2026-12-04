@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision HOK KOR send relief equipment ai modifier 2 conditions without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_send_relief_equipment_ai_modifier_2_conditions = {
+	NOT = { has_equipment = { infantry_equipment > 999 } }
+}

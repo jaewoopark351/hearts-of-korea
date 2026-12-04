@@ -1,0 +1,18 @@
+
+
+# Ainu
+ANU = {
+	male = {
+		names = {
+			Apasam-kamuy Atuy Bikki Chikap Cikap-kamuy Hakumakle Harukor Hitasho Isonash Kamuima Kamuy Kandakoro-Kamuy Kim-un-kamuy Kinalabukk Kina-sut-kamuy Koa-kanno Kotan-kar-kamuy Kuuchinklo Kuuklekle Mosirkara-kamuy Narasu Nusa-kor-kamuy Pauchi-kamuy Poiyaunpe Repun-kamuy Shinda Shiramba-kamuy Turushino Turushno 
+		}
+	}
+	female = {
+		names = {
+			Abenanka Hakumakle Hasinaw-uk-kamuy Imekanu Kakula Kenas-unarpe Kimyo Muisashimats Niutanimats Peramonkoro Resunotek Tanelankemats Tokapcup-kamuy Waka-ush-kamuy Yushkep-kamuy 
+		}
+	}
+	surnames = {
+		Petei Bete Akibe Chinna Chiri Hei Niyuki Shitaku Kaizawa Boshidomari Naesawa Inube Ikabe Atsubetsu Arikushi Ikashi Ikashiki Isori Itakari Itaku Iboshi Urokogawa Kawanano Kotanba Konobu Sakaori Sashima Saruma Sanbara Shiiku Shike Shikocha Shiranushi Suebe Sorachi Chiriki Tsukimoto Tsubosawa Teguwa Temuro Togani Tomina Torikishi Naehata Namako Nukishio Hauta Hashibami Hatozawa Barado Fuchine Benkai Hōnen Hodoki Horomura Mamiya Miteki Miharu Mue Monbetsu Ratsu Rikube Anchikar Kamui Morueran Naiporo Nitai Nupurpet Petkotan Rusut Satporopet Shikot Toya Upash
+	}
+}

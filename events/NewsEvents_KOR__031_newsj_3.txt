@@ -1,0 +1,39 @@
+
+
+#Showa democracy (JAP)
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+news_event = {
+	id = newsj.3
+	title = newsj.3.title
+	desc = newsj.3.desc
+	picture = GFX_newsj_event_003
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	option = {
+		name = newsj.3.a
+		trigger = {
+			HOK_KOR_refactor_event_newsj_3_option_7_option_gate = yes
+		}
+	}
+	option = {
+		name = newsj.3.b
+		trigger = {
+			tag = JAP
+		}
+	}
+	option = {
+		name = newsj.3.c
+		trigger = {
+			tag = KOR
+		}
+	}
+	option = {
+		name = newsj.3.d
+		trigger = {
+			tag = CHI
+		}
+	}
+}

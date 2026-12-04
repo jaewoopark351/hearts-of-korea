@@ -1,0 +1,6 @@
+
+		
+		completion_reward = {
+			#20261203_kpopmodder: Separate penal-force formation from focus registration.
+			HOK_KOR_focus_form_penal_regions = yes
+		}

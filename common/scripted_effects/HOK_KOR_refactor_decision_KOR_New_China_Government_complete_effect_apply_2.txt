@@ -1,0 +1,9 @@
+#20261203_kpopmodder: Separate decision KOR New China Government complete effect apply 2 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_New_China_Government_complete_effect_apply_2 = {
+	KCH = {
+		annex_country = { target = CHI }
+		set_cosmetic_tag = KCH_china
+		#20261119_kpopmodder: Reuse the formation core region while retaining the existing annexation, recognition, and requirements.
+		hidden_effect = { HOK_KOR_chinese_government_grant_mainland_cores = yes }
+	}
+}

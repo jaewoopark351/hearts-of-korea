@@ -1,0 +1,14 @@
+
+
+#20261111_kpopmodder: Refuse only stationing and preserve the existing treaty and paired economic spirits.
+#20261203_kpopmodder: Keep this stable helper contract in its own responsibility file.
+HOK_KOR_refuse_us_defense_stationing = {
+	if = {
+		limit = {
+			has_country_flag = HOK_KOR_us_defense_station_requested
+			NOT = { has_country_flag = HOK_KOR_us_defense_station_resolved }
+		}
+		set_country_flag = HOK_KOR_us_defense_station_resolved
+		country_event = { id = HOK_KOR_us_defense.4 days = 1 }
+	}
+}

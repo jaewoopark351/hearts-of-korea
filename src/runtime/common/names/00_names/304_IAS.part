@@ -1,0 +1,17 @@
+
+IAS = {
+	male = {
+		names = {
+			Hunzahúa Melo Luis Agustín Agualongo Aquiminzaque India Mokaná Nairo Egan Harín Bernal Quintín Lame Lorenzo Muelas Nemerayema Feliciano Valencia Medina Mariano
+		}
+	}
+	female = {
+		names = {
+			Lido María Clemencia Licenia Dolores
+		}
+	}
+	surnames = {
+		Aapushana Epieyu Iguana Jayaliyuu Jusayuu Pausayuu Sapuana Tijuana Uliana Uliyuu Uraliyuu Ulewana Walepushana Walapuana Velásquez Pimienta Diaz Pütchipü'ü Sipu Arhuaco Ika Kogi Kágaba Cogui Chantre
+	}
+	callsigns = { Colombia Venezuela Panama "Costa Rica" Totoró Bochica Guna Wayúu }
+}

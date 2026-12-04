@@ -1,0 +1,6 @@
+
+
+GRE_stalinist = {
+	color = rgb { 165 0 0 }
+	color_ui = rgb { 165 0 0 }
+}

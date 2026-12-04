@@ -1,0 +1,6 @@
+
+
+RAJ_FREE = {
+	color = rgb { 80  165  10 }
+	color_ui = rgb { 80  165  10 }
+}

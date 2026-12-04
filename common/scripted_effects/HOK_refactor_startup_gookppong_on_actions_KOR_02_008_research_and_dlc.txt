@@ -1,0 +1,265 @@
+#20261203_kpopmodder: Separate startup gookppong on actions KOR 02 008 research and dlc without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_on_actions_KOR_02_008_research_and_dlc = {
+	#Remove existiing units
+
+					#NAVY
+					if = {	#For MtG DLC Owner
+						limit = { has_dlc = "Man the Guns" }
+						add_ideas = MTG_naval_treaty_adherent
+						set_technology = {
+							basic_ship_hull_light = 1
+							basic_ship_hull_cruiser = 1
+							early_ship_hull_heavy = 1
+							basic_ship_hull_heavy = 1
+							early_ship_hull_carrier = 1
+							basic_ship_hull_carrier = 1
+							popup = no
+						}
+						create_equipment_variant = {
+							name = "Sejong the Great Class"
+							type = ship_hull_heavy_2
+							name_group = KOR_BB_HISTORICAL
+							parent_version = 0
+							modules = {
+								fixed_ship_battery_slot = ship_heavy_battery_2
+								fixed_ship_anti_air_slot = ship_anti_air_2
+								fixed_ship_fire_control_system_slot = ship_fire_control_system_1
+								fixed_ship_radar_slot = empty
+								fixed_ship_engine_slot = heavy_ship_engine_2
+								fixed_ship_secondaries_slot = ship_secondaries_2
+								fixed_ship_armor_slot = ship_armor_bb_2
+								front_1_custom_slot = ship_anti_air_2
+								mid_1_custom_slot = ship_airplane_launcher_2
+								mid_2_custom_slot = ship_secondaries_2
+								rear_1_custom_slot = ship_heavy_battery_2
+							}
+						}
+						create_equipment_variant = {
+							name = "Dangun Wanggeom Class"
+							type = ship_hull_pre_dreadnought
+							name_group = KOR_BB_HISTORICAL
+							parent_version = 0
+							modules = {
+								fixed_ship_battery_slot = ship_heavy_battery_1
+								fixed_ship_anti_air_slot = ship_anti_air_1
+								fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+								fixed_ship_radar_slot = empty
+								fixed_ship_engine_slot = heavy_ship_engine_2
+								fixed_ship_secondaries_slot = ship_secondaries_1
+								fixed_ship_armor_slot = ship_armor_bb_1
+								front_1_custom_slot = ship_anti_air_1
+								mid_1_custom_slot = ship_secondaries_1
+								rear_1_custom_slot = ship_airplane_launcher_1
+							}
+							obsolete = yes
+						}
+						create_equipment_variant = {
+							name = "Dokdo Class"
+							type = ship_hull_carrier_conversion_ca
+							name_group = KOR_CVL_HISTORICAL
+							parent_version = 0
+							modules = {
+								fixed_ship_deck_slot_1 = ship_deck_space
+								fixed_ship_deck_slot_2 = ship_deck_space
+								fixed_ship_anti_air_slot = ship_anti_air_1
+								fixed_ship_radar_slot = empty
+								fixed_ship_engine_slot = carrier_ship_engine_2
+								fixed_ship_secondaries_slot = empty
+							}
+						}
+						create_equipment_variant = {
+							name = "Baekdusan Class"
+							type = ship_hull_carrier_1
+							name_group = KOR_CV_HISTORICAL
+							parent_version = 0
+							modules = {
+								fixed_ship_deck_slot_1 = ship_deck_space
+								fixed_ship_deck_slot_2 = ship_deck_space
+								fixed_ship_anti_air_slot = ship_anti_air_1
+								fixed_ship_radar_slot = empty
+								fixed_ship_engine_slot = carrier_ship_engine_1
+								front_1_custom_slot = ship_deck_space
+							}
+						}
+						create_equipment_variant = {
+							name = "Ahn Yongbok Class"
+							type = ship_hull_cruiser_2
+							name_group = KOR_CL_HISTORICAL
+							parent_version = 0
+							modules = {
+								fixed_ship_battery_slot = ship_light_medium_battery_2
+								fixed_ship_anti_air_slot = ship_anti_air_2
+								fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+								fixed_ship_radar_slot = empty
+								fixed_ship_engine_slot = cruiser_ship_engine_2
+								fixed_ship_armor_slot = ship_armor_cruiser_2
+								front_1_custom_slot = ship_anti_air_2
+								mid_1_custom_slot = ship_torpedo_2
+								mid_2_custom_slot = ship_secondaries_2
+								rear_1_custom_slot = ship_light_medium_battery_2
+							}
+						}
+						create_equipment_variant = {
+							name = "Munmu the Great Class"
+							type = ship_hull_cruiser_2
+							name_group = KOR_CA_HISTORICAL
+							parent_version = 0
+							modules = {
+								fixed_ship_battery_slot = ship_medium_battery_2
+								fixed_ship_anti_air_slot = ship_anti_air_2
+								fixed_ship_fire_control_system_slot = ship_fire_control_system_0
+								fixed_ship_radar_slot = empty
+								fixed_ship_engine_slot = cruiser_ship_engine_2
+								fixed_ship_armor_slot = ship_armor_cruiser_2
+								front_1_custom_slot = ship_anti_air_2
+								mid_1_custom_slot = ship_torpedo_2
+								mid_2_custom_slot = ship_secondaries_2
+								rear_1_custom_slot = ship_medium_battery_2
+							}
+						}
+
+						else = {	#For non MtG Owner
+							set_technology = {
+								early_submarine = 1
+								basic_submarine = 1
+								early_destroyer = 1
+								basic_destroyer = 1
+								early_light_cruiser = 1
+								early_heavy_cruiser = 1
+								early_battleship = 1
+								early_battlecruiser = 1
+								early_carrier = 1
+								transport = 1			
+								popup = no
+							}
+						}
+					}
+
+					#AIRFORCE
+					if = {	#For BBA DLC Owner
+						limit = { has_dlc = "By Blood Alone" }
+						set_technology = {
+							aa_lmg = 1
+							aa_cannon_1 = 1
+							engines_1 = 1
+							engines_2 = 1
+							early_bombs = 1
+							aircraft_construction = 1
+							basic_small_airframe = 1
+							basic_medium_airframe = 1
+							basic_large_airframe = 1
+							iw_large_airframe = 1
+							air_torpedoe_1 = 1
+							popup = no
+						}
+						create_equipment_variant = {
+							name = "KTBC-38 Mulsae"
+							type = cv_small_plane_naval_bomber_airframe_1
+							modules = {
+								fixed_main_weapon_slot = torpedo_mounting
+								engine_type_slot = engine_2_1x
+								special_type_slot_1 = empty
+							}
+							icon = "GFX_KOR_cv_naval_bomber1_medium"
+						}
+						create_equipment_variant = {
+							name = "KA-32N Chamsae"
+							type = cv_small_plane_cas_airframe_1
+							modules = {
+								fixed_main_weapon_slot = bomb_locks
+								fixed_auxiliary_weapon_slot_1 = light_mg_4x
+								engine_type_slot = engine_2_1x
+								special_type_slot_1 = dive_brakes_small
+							}
+							icon = "GFX_KOR_cv_CAS1_medium"
+						}
+						create_equipment_variant = {
+							name = "KP-36N Doksuri"
+							type = cv_small_plane_airframe_1
+							modules = {
+								fixed_main_weapon_slot = light_mg_4x
+								fixed_auxiliary_weapon_slot_1 = light_mg_4x
+								engine_type_slot = engine_2_1x
+								special_type_slot_1 = empty
+							}
+							icon = "GFX_KOR_cv_fighter1_medium"
+						}
+						create_equipment_variant = {
+							name = "KB-2 Hwangsae"
+							type = large_plane_airframe_1
+							modules = {
+							fixed_main_weapon_slot = large_bomb_bay
+							fixed_auxiliary_weapon_slot_1 = large_bomb_bay
+							engine_type_slot = engine_3_4x
+							special_type_slot_1 = hmg_defense_turret_2x
+							special_type_slot_2 = hmg_defense_turret_2x
+							special_type_slot_3 = bomb_sights_1
+							}
+							icon = "GFX_KOR_strategic_bomber1_medium"
+						}
+						create_equipment_variant = {
+							name = "KB-1 Galmaegi" 
+							type = medium_plane_airframe_1
+							modules = {
+							fixed_main_weapon_slot = medium_bomb_bay
+							fixed_auxiliary_weapon_slot_1 = medium_bomb_bay
+							engine_type_slot = engine_2_2x
+							special_type_slot_1 = lmg_defense_turret_2x
+							special_type_slot_2 = lmg_defense_turret
+							}
+							icon = "GFX_KOR_tactical_bomber1_medium"
+						}
+						create_equipment_variant = {
+							name = "KP-37 Chammae" 
+							type = medium_plane_fighter_airframe_1
+							modules = {
+								fixed_main_weapon_slot = light_mg_4x
+								fixed_auxiliary_weapon_slot_1 = light_mg_4x
+								fixed_auxiliary_weapon_slot_2 = bomb_locks
+								fixed_auxiliary_weapon_slot_3 = bomb_locks
+								engine_type_slot = engine_2_2x
+								special_type_slot_1 = lmg_defense_turret
+							}
+							icon = "GFX_KOR_heavy_fighter1_medium"
+						}
+						create_equipment_variant = {
+							name = "KA-32 Chamsae"
+							type = small_plane_cas_airframe_1
+							modules = {
+								fixed_main_weapon_slot = bomb_locks
+								fixed_auxiliary_weapon_slot_1 = bomb_locks
+								engine_type_slot = engine_2_1x
+								special_type_slot_1 = lmg_defense_turret
+								special_type_slot_2 = dive_brakes_small
+							}
+							icon = "GFX_KOR_CAS1_medium"
+						}
+						create_equipment_variant = {
+							name = "KP-36 Doksuri"
+							type = small_plane_airframe_1
+							modules = {
+								fixed_main_weapon_slot = light_mg_4x
+								fixed_auxiliary_weapon_slot_1 = light_mg_4x
+								engine_type_slot = engine_2_1x
+								special_type_slot_1 = empty
+							}
+							icon = "GFX_KOR_fighter1_medium"
+						}
+
+						else = {	#For non BBA Owner
+							set_technology = {
+								early_fighter = 1
+								fighter1 = 1
+								early_bomber = 1
+								tactical_bomber1 = 1
+								strategic_bomber1 = 1
+								CAS1 = 1
+								naval_bomber1 = 1
+								cv_fighter1 = 1
+								cv_naval_bomber1 = 1
+								cv_CAS1 = 1
+								popup = no
+							}
+						}
+					}
+}

@@ -1,0 +1,398 @@
+
+
+# Industrial Investments
+JAP_investing_in_foreign_industries_cat = {
+	
+	JAP_industrial_investment_for_oil_decision = {
+		icon = GFX_decision_oil
+		priority = 8
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		visible = {
+			has_completed_focus = JAP_invest_in_foreign_industries
+		}
+
+		available = {
+			NOT = { has_country_flag = JAP_currently_investing_in_foreign_industry_flag } 
+		}
+
+		cost = 50
+
+		fire_only_once = yes
+
+		days_remove = 30
+
+		state_target = yes
+
+		target_trigger = {
+			FROM = {
+				OWNER = {
+					OR = {
+						controls_state = PREV
+						ROOT = {
+							has_country_flag = JAP_currently_investing_in_foreign_industry_flag
+						}
+					}
+				}
+				OR = {
+					state = 1023 # Brunei
+					state = 288 # Magwe 
+				}
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				OWNER = {
+					NOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+			}
+		}
+
+		cancel_effect = {
+			clr_country_flag = JAP_currently_investing_in_foreign_industry_flag
+		}	
+
+		complete_effect = {
+			set_country_flag = JAP_currently_investing_in_foreign_industry_flag
+		}
+
+		remove_effect = {
+			clr_country_flag = JAP_currently_investing_in_foreign_industry_flag
+
+			set_country_flag = JAP_requests_oil_flag
+
+			FROM.OWNER = {
+				country_event = {
+					id = SEA_japan_foreign_policy.89
+					hours = 6
+				}
+			}
+
+			custom_effect_tooltip = if_they_accept_tt
+			custom_effect_tooltip = JAP_industrial_investment_descision_tt
+		}
+	}
+
+	JAP_industrial_investment_for_tungsten_decision = {
+		icon = GFX_decision_tungsten
+		priority = 8
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		visible = {
+			has_completed_focus = JAP_invest_in_foreign_industries
+		}
+
+		available = {
+			NOT = { has_country_flag = JAP_currently_investing_in_foreign_industry_flag } 
+		}
+
+		cost = 50
+
+		fire_only_once = yes
+
+		days_remove = 30
+
+		state_target = yes
+
+		target_trigger = {
+			FROM = {
+				OWNER = {
+					OR = {
+						controls_state = PREV
+						ROOT = {
+							has_country_flag = JAP_currently_investing_in_foreign_industry_flag
+						}
+					}
+				}
+				OR = {
+					state = 640 # Mandalay 
+					state = 671 # Tonkin 
+					state = 429 # Bombay 
+				}
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				OWNER = {
+					NOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+			}
+		}
+
+		cancel_effect = {
+			clr_country_flag = JAP_currently_investing_in_foreign_industry_flag
+		}
+
+		complete_effect = {
+			set_country_flag = JAP_currently_investing_in_foreign_industry_flag
+		}
+
+		remove_effect = {
+			clr_country_flag = JAP_currently_investing_in_foreign_industry_flag
+
+			set_country_flag = JAP_requests_tungsten_flag
+
+			FROM.OWNER = {
+				country_event = {
+					id = SEA_japan_foreign_policy.89
+					hours = 6
+				}
+			}
+
+			custom_effect_tooltip = if_they_accept_tt
+			custom_effect_tooltip = JAP_industrial_investment_descision_tt
+		}
+	}
+
+	JAP_industrial_investment_for_chromium_decision = {
+		icon = GFX_decision_chromium
+		priority = 8
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		visible = {
+			has_completed_focus = JAP_invest_in_foreign_industries
+		}
+
+		available = {
+			NOT = { has_country_flag = JAP_currently_investing_in_foreign_industry_flag } 
+		}
+
+		cost = 50
+
+		fire_only_once = yes
+
+		days_remove = 30
+
+		state_target = yes
+
+		target_trigger = {
+			FROM = {
+				OWNER = {
+					OR = {
+						controls_state = PREV
+						ROOT = {
+							has_country_flag = JAP_currently_investing_in_foreign_industry_flag
+						}
+					}
+				}
+				OR = {
+					state = 426 # Orissa
+					state = 635 # New Caledonia 
+					state = 411 # Isfahan
+				}
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				OWNER = {
+					NOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+			}
+		}
+
+		cancel_effect = {
+			clr_country_flag = JAP_currently_investing_in_foreign_industry_flag
+		}
+
+		complete_effect = {
+			set_country_flag = JAP_currently_investing_in_foreign_industry_flag
+		}
+
+		remove_effect = {
+			clr_country_flag = JAP_currently_investing_in_foreign_industry_flag
+
+			set_country_flag = JAP_requests_chromium_flag
+
+			FROM.OWNER = {
+				country_event = {
+					id = SEA_japan_foreign_policy.89
+					hours = 6
+				}
+			}
+
+			custom_effect_tooltip = if_they_accept_tt
+			custom_effect_tooltip = JAP_industrial_investment_descision_tt
+		}
+	}
+
+	JAP_industrial_investment_for_rubber_decision = {
+		icon = GFX_decision_rubber
+		priority = 7
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		visible = {
+			has_completed_focus = JAP_invest_in_foreign_industries
+		}
+
+		available = {
+			NOT = { has_country_flag = JAP_currently_investing_in_foreign_industry_flag } 
+		}
+
+		cost = 50
+
+		fire_only_once = yes
+
+		days_remove = 30
+
+		state_target = yes
+
+		target_trigger = {
+			FROM = {
+				OWNER = {
+					OR = {
+						controls_state = PREV
+						ROOT = {
+							has_country_flag = JAP_currently_investing_in_foreign_industry_flag
+						}
+					}
+				}
+				OR = {
+					state = 724 # Northern Mandalay
+					state = 1024 # Sabah 
+					state = 673 # Sulawesi
+					state = 333 # Sarawak 
+				}
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				OWNER = {
+					NOT = {
+						has_full_control_of_state = PREV
+					}
+				}
+			}
+		}
+
+		cancel_effect = {
+			clr_country_flag = JAP_currently_investing_in_foreign_industry_flag
+		}
+
+		complete_effect = {
+			set_country_flag = JAP_currently_investing_in_foreign_industry_flag
+		}
+
+		remove_effect = {
+			clr_country_flag = JAP_currently_investing_in_foreign_industry_flag
+
+			set_country_flag = JAP_requests_rubber_flag
+
+			FROM.OWNER = {
+				country_event = {
+					id = SEA_japan_foreign_policy.89
+					hours = 6
+				}
+			}
+
+			custom_effect_tooltip = if_they_accept_tt
+			custom_effect_tooltip = JAP_industrial_investment_descision_tt
+		}
+	}
+
+	# Attract Foreign Investments from FROM.GetName
+	JAP_attract_foreign_investments_decision  = {
+
+		priority = 5
+
+		icon = GFX_decision_gre_investment_decisions
+
+		ai_will_do = {
+			base = 50
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+	    
+	    target_trigger = {
+	        FROM = {
+	        	is_major = yes
+	        	NOT = {
+	        		has_country_flag = JAP_has_already_attracted_inestments_from_here_flag
+	        	}
+	        	NOT = {
+	        		has_war_with = ROOT
+	        		is_subject_of = ROOT
+	        	}
+	        }
+	    }
+
+	    visible = { 
+			has_completed_focus = JAP_seek_foreign_investments
+		}
+	
+		available = {
+			
+			FROM = {
+				has_opinion = {
+					target = ROOT
+					value > 74
+				} 
+			}
+			
+		}
+
+		days_remove = 35
+
+		cost = 75
+
+		modifier = {
+			political_power_factor = -0.05
+		}
+
+		complete_effect = { 
+		}
+
+		remove_effect = {
+			
+			random_owned_controlled_state = {
+				limit = {
+					is_core_of = ROOT
+					free_building_slots = {
+						building = industrial_complex
+						size > 1
+						include_locked = yes
+					}	
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+
+			hidden_effect = {
+				FROM = {
+					set_country_flag = JAP_has_already_attracted_inestments_from_here_flag
+				}
+			}
+
+		}
+
+	}
+
+
+}

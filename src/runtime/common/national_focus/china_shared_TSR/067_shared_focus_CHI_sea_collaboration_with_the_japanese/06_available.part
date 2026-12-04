@@ -1,0 +1,18 @@
+
+
+	available = {
+		OR = {
+			JAP = { 
+				AND = {
+					has_government = ROOT 
+					exists = yes 
+				}
+			}
+			JAP_will_support = yes
+		}
+		NOT = { has_wargoal_against = JAP }
+		NOT = { has_war_with = JAP }
+		JAP = {
+			has_capitulated = no
+		}
+	}

@@ -1,0 +1,10 @@
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_generic_4
+	names = { "Stag" }
+	
+	available = { always = yes }
+	
+	default = { always = yes } 
+}

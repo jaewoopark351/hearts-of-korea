@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision HOK KOR mc local services project available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_mc_local_services_project_available = {
+	has_civil_war = no tag = KOR 328 = { is_owned_by = ROOT is_fully_controlled_by = ROOT } has_capitulated = no has_completed_focus = HOK_KOR_mc_service_calendar custom_trigger_tooltip = { tooltip = HOK_KOR_mc_followup_no_active_project_tt NOT = { has_country_flag = HOK_KOR_mc_followup_active } } custom_trigger_tooltip = { tooltip = HOK_KOR_mc_followup_cooldown_finished_tt NOT = { has_country_flag = HOK_KOR_mc_followup_cooldown } } 
+}

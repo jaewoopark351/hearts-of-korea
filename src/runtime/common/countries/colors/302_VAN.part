@@ -1,0 +1,6 @@
+
+
+VAN = {
+	color = rgb { 179 0 59 }
+	color_ui = rgb { 128 0 42 }
+}

@@ -1,0 +1,11 @@
+
+	completion_reward = {
+		647 = { add_core_of = JAP }	#palau
+		684 = { add_core_of = JAP } #caroline islands
+		633 = { add_core_of = JAP } #marshal islands
+		646 = { add_core_of = JAP } #saipan
+		648 = { add_core_of = JAP } #minamitorishima
+
+		if = { limit = { country_exists = GUM } annex_country = { target = GUM } }
+		if = { limit = { country_exists = FSM } annex_country = { target = FSM } }
+	}

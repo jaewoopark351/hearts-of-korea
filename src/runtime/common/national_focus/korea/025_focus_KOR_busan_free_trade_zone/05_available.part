@@ -1,0 +1,5 @@
+
+		available = {
+			1030 = { is_controlled_by = ROOT }
+			1086 = { is_controlled_by = ROOT }
+		}

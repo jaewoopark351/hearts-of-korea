@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate decision KOR inundate the water lines visible without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_inundate_the_water_lines_visible = {
+	has_completed_focus = KOR_build_soyanggang_dam
+	NOT = { has_global_flag = HOK_KOR_soyang_flooding_active }
+}

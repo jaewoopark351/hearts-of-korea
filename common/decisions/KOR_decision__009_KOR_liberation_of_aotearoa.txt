@@ -1,0 +1,31 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+KOR_liberation_of_asia_category = {
+
+	
+	#20261108_kpopmodder: Align all liberation paths with the current regional states; preserve local cores and other rewards.
+	KOR_liberation_of_aotearoa = {
+	
+		icon = generic_form_nation
+		
+		available = {
+			HOK_KOR_refactor_decision_KOR_liberation_of_aotearoa_available = yes
+		}
+		
+		cost = 0
+		
+		visible = {
+			HOK_KOR_refactor_decision_KOR_liberation_of_aotearoa_visible = yes
+		}
+		
+		fire_only_once = yes
+		
+		ai_will_do = {
+			factor = 1
+		}
+		
+		complete_effect = {
+			HOK_KOR_refactor_decision_KOR_liberation_of_aotearoa_complete_effect_apply_1 = yes
+
+		}
+	}
+}

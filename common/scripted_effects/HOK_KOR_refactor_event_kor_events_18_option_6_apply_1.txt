@@ -1,0 +1,22 @@
+#20261203_kpopmodder: Separate event kor events 18 option 6 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_18_option_6_apply_1 = {
+	716 = {
+		add_manpower = -2000000
+	}
+	328 = {
+		add_manpower = -2000000
+	}
+
+	608 = {
+		add_manpower = 500000
+	}
+	609 = {
+		add_manpower = 500000
+	}
+	610 = {
+		add_manpower = 500000
+	}
+	611 = {
+		add_manpower = 500000
+	}
+}

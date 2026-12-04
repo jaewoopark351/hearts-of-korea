@@ -1,0 +1,10 @@
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_generic_2
+	names = { "Tower" }
+	
+	available = { always = yes }
+	
+	default = { always = yes } 
+}

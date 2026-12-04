@@ -1,0 +1,18 @@
+
+		SWE = {
+			minor = yes
+			history = SWE_GATHERING_STORM_DESC
+			ideology = democratic
+			required_dlc = { "Arms Against Tyranny" }
+			version = arms_against_tyranny
+			ideas = {
+				SWE_hungershield
+				SWE_gustaf_v_idea
+				SWE_severe_lack_of_ammunition
+			}
+			focuses = {
+				SWE_strike_the_capitalist_beast_down
+				SWE_prevent_a_red_dictatorship
+				SWE_king_in_council
+			}
+		}

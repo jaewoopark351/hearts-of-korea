@@ -1,0 +1,7 @@
+
+
+# Hearts of Korea continuation tags
+KJP = {
+	color = rgb { 196 189 204 }
+	color_ui = rgb { 255 246 255 }
+}

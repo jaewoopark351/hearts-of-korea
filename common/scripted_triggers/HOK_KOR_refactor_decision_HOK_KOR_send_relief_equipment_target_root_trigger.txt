@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate decision HOK KOR send relief equipment target root trigger without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_send_relief_equipment_target_root_trigger = {
+	has_completed_focus = HOK_KOR_overseas_relief_network
+	has_government = democratic
+}

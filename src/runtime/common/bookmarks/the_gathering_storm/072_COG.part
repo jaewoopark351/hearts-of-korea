@@ -1,0 +1,18 @@
+
+		COG = {
+			minor = yes
+			history = COG_GATHERING_STORM_DESC
+			ideology = neutrality
+			required_dlc = { "Gotterdammerung" }
+			version = gotterdammerung
+			ideas = {
+				COG_the_invisible_roof
+				COG_vast_decentralized_state_idea
+				COG_force_publique_fake_idea
+			}
+			focuses = {
+				COG_governor_general_pierre_ryckmans
+				COG_national_committee_for_liberation
+				COG_the_kingdom_of_kongo_focus
+			}
+		}

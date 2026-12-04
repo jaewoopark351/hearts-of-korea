@@ -1,0 +1,153 @@
+
+
+# Event for Japan that MAN has accepted
+country_event = {
+	id = wtt_japan.130
+	title = wtt_japan.127.t
+	desc = wtt_japan.127.desc
+	picture = GFX_report_event_japanese_chinese_surrender
+
+	is_triggered_only = yes
+	
+	# They have accepted.
+	option = {
+		name = wtt_japan.127.a
+		if = {
+			limit = {
+				NOT = {
+					any_country = {
+						is_literally_china = yes
+						controls_state = 525
+						#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+						AND = { controls_state = 527 controls_state = 1089 }
+						controls_state = 1029
+						#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+						AND = { controls_state = 1031 controls_state = 1087 }
+						#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+						AND = { controls_state = 1082 controls_state = 1088 } # HoK: Jeolla
+						#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+						AND = { controls_state = 1083 controls_state = 1091 } # HoK: Hwanghae
+						controls_state = 1084 # HoK: Jeju
+						#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+						AND = { controls_state = 1030 controls_state = 1086 }
+						#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+						AND = { controls_state = 1028 controls_state = 1090 }
+					}
+				}
+				JAP = {
+					owns_state = 525
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					AND = { owns_state = 527 owns_state = 1089 }
+					owns_state = 1029
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					AND = { owns_state = 1031 owns_state = 1087 }
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					AND = { owns_state = 1082 owns_state = 1088 } # HoK: Jeolla
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					AND = { owns_state = 1083 owns_state = 1091 } # HoK: Hwanghae
+					owns_state = 1084 # HoK: Jeju
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					AND = { owns_state = 1030 owns_state = 1086 }
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					AND = { owns_state = 1028 owns_state = 1090 }
+				}
+			}
+			FROM = { release = KOR }
+			KOR = {
+				transfer_state = 525
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				transfer_state = 527
+				transfer_state = 1089
+				transfer_state = 1029
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				transfer_state = 1031
+				transfer_state = 1087
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				transfer_state = 1082
+				transfer_state = 1088 # HoK: Jeolla
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				transfer_state = 1083
+				transfer_state = 1091 # HoK: Hwanghae
+				transfer_state = 1084 # HoK: Jeju
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				transfer_state = 1030
+				transfer_state = 1086
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				transfer_state = 1028
+				transfer_state = 1090
+			}
+			MAN = {
+				puppet = KOR
+			}
+			KOR = {	
+				set_party_name = {
+					ideology = neutrality
+					long_name = KOR_neutrality_party
+					name = KOR_neutrality_party
+				}
+				set_party_name = {
+					ideology = democratic
+					long_name = KOR_democratic_party
+					name = KOR_democratic_party
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				KOR = {
+					exists = yes
+					is_subject_of = JAP
+				}
+			}
+			JAP = {
+				set_autonomy = {
+					target = KOR
+					autonomy_state = autonomy_free
+					end_wars  = yes 
+					end_civil_wars = yes
+				}	
+			}
+			MAN = {
+				puppet = KOR
+			}
+			KOR = {	
+				set_party_name = {
+					ideology = neutrality
+					long_name = KOR_neutrality_party
+					name = KOR_neutrality_party
+				}
+				set_party_name = {
+					ideology = democratic
+					long_name = KOR_democratic_party
+					name = KOR_democratic_party
+				}
+				retire_character = KOR_jiro_minami
+			}
+		}
+		if = {
+			limit = {
+				524 = {
+					is_controlled_by = JAP
+				}
+			}
+			MAN = { transfer_state = 524 }
+		}
+		MAN = {
+			every_controlled_state = {
+				limit = {
+					OR = {
+						is_owned_by = JAP
+						AND = {
+							is_owned_by = MEN
+							MEN = { is_subject_of = JAP }
+						}
+					}
+				}
+				MAN = {
+					transfer_state = PREV
+				}
+			}
+			white_peace = ROOT
+		}
+	}
+}

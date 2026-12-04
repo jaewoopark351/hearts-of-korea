@@ -1,0 +1,178 @@
+
+
+ ## #  # ###  ###  ### #  # ###  ### ###  
+#   #  # #  # #  # #   ## # #  # #   #  # 
+ #  #  # ###  ###  ##  # ## #  # ##  ###  
+  # #  # #  # #  # #   #  # #  # #   #  # 
+##   ##  #  # #  # ### #  # ###  ### #  # 
+
+# Event for China that Japan wants to surrender
+country_event = {
+	id = wtt_japan.126
+	title = wtt_japan.126.t
+	desc = wtt_japan.126.desc
+	picture = GFX_report_event_japanese_chinese_surrender
+
+	is_triggered_only = yes
+	
+	# We accept their surrender.
+	option = {
+		name = wtt_japan.126.a
+		effect_tooltip = {
+			if = {
+				limit = {
+					NOT = {
+						MAN = {
+							controls_state = 525
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 527 controls_state = 1089 }
+							controls_state = 1029
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 1031 controls_state = 1087 }
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 1082 controls_state = 1088 } # HoK: Jeolla
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 1083 controls_state = 1091 } # HoK: Hwanghae
+							controls_state = 1084 # HoK: Jeju
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 1030 controls_state = 1086 }
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							AND = { controls_state = 1028 controls_state = 1090 }
+						}
+					}
+				}
+				FROM = { release = KOR }
+			}
+			if = {
+				limit = {
+					524 = {
+						controller = {
+							OR = {
+								original_tag = JAP
+								is_ally_with = JAP
+							}
+						}
+					}
+				}
+				event_target:WTT_current_china_leader = {
+					transfer_state = 524
+				}
+			}
+			if = {
+				limit = {
+					event_target:WTT_current_china_leader = { #Chinese United Front
+						is_faction_leader = yes
+					}
+				}
+				every_country = {
+					limit = {
+						OR = {
+							AND = {
+								tag = MAN
+								is_in_faction_with = event_target:WTT_current_china_leader
+							}
+							is_literally_china = yes
+						}
+						has_war_with = ROOT
+						is_in_faction_with = event_target:WTT_current_china_leader
+					}
+					every_controlled_state = {
+						limit = {
+							OWNER = {
+								OR = {
+									original_tag = JAP
+									is_subject_of = JAP
+									is_in_faction_with = JAP
+								}
+							}
+						}
+						CONTROLLER = {
+							transfer_state = PREV
+						}
+					}
+				}
+				every_other_country = {
+					limit = {
+						is_literally_china = yes
+						has_war_with = ROOT
+						is_in_faction_with = event_target:WTT_current_china_leader
+					}
+					white_peace = ROOT
+				}
+			}
+			else = {
+				every_other_country = {
+					limit = {
+						OR = {
+							AND = {
+								tag = MAN
+								is_in_faction_with = event_target:WTT_current_china_leader
+							}
+							is_literally_china = yes
+						}
+						has_war_with = ROOT
+					}
+					every_controlled_state = {
+						limit = {
+							OWNER = {
+								OR = {
+									original_tag = JAP
+									is_subject_of = JAP
+									is_in_faction_with = JAP
+								}
+							}
+						}
+						CONTROLLER = {
+							transfer_state = PREV
+						}
+					}
+				}
+				every_other_country = {
+					limit = {
+						OR = {
+							AND = {
+								tag = MAN
+								is_in_faction_with = event_target:WTT_current_china_leader
+							}
+							is_literally_china = yes
+						}
+						has_war_with = ROOT
+					}
+					white_peace = ROOT
+					hidden_effect = {
+						if = {
+							limit = {
+								original_tag = PRC
+								has_government = communism
+							}
+						}
+						country_event = {
+							id = SEA_PRC_misc_events.9
+							days = 15
+						}
+					}
+				}
+			}
+		}
+		FROM = {
+			country_event = { id = wtt_japan.127 }
+		}
+		set_country_flag = achievement_JAP_sue_for_peace_CHI_completed
+		
+		ai_chance = {
+			base = 100
+		}
+	}
+
+	# No surrender! We want total victory!
+	option = {
+		name = wtt_japan.126.b
+		FROM = {
+			country_event = { id = wtt_japan.128 }
+		}
+		
+		ai_chance = { # AI never says no
+			base = 0
+		}
+	}
+}

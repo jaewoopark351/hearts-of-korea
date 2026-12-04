@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate event newsk 11 trigger without changing caller scope or effect order.
+HOK_KOR_refactor_event_newsk_11_trigger = {
+	525 = { is_controlled_by = JAP }
+	525 = { is_owned_by = KOR }
+	JAP = { has_war_with = KOR }
+	NOT = { has_global_flag = fall_of_seoul_jap }
+}

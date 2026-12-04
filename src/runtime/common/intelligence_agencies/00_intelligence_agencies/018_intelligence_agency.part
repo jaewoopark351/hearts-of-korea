@@ -1,0 +1,13 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_PRC_central_social_affairs_department
+	names = { "Central Social Affairs Department" }
+	
+	default = { 
+		tag = PRC 
+		has_completed_focus = PRC_leadership_of_mao
+	}
+	available = { original_tag = PRC }
+}

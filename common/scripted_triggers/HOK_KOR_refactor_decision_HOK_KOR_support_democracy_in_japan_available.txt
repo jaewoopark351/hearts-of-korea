@@ -1,0 +1,10 @@
+#20261203_kpopmodder: Separate decision HOK KOR support democracy in japan available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_support_democracy_in_japan_available = {
+	has_government = democratic
+	is_subject = no
+	country_exists = JAP
+	custom_trigger_tooltip = {
+		tooltip = HOK_KOR_democratic_support_japan_no_existing_support_tt
+		JAP = { NOT = { has_idea = KOR_democrat_sponsored_by_korea } }
+	}
+}

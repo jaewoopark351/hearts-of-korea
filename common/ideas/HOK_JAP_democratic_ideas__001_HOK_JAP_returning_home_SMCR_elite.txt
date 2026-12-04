@@ -1,0 +1,17 @@
+#20260909_kpopmodder: 원작 HoK 일본 민주주의 분기의 전용 국민정신 7개를 namespaced 파일로 이식합니다.
+ideas = {
+	country = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+		HOK_JAP_returning_home_SMCR_elite = {
+			allowed = { original_tag = JAP }
+			allowed_civil_war = { always = yes }
+			picture = generic_research_bonus
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.1
+				special_project_speed_factor = 0.05
+			}
+		}
+	}
+}

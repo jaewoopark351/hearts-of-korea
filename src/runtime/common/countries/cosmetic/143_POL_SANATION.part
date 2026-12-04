@@ -1,0 +1,7 @@
+
+
+#NSB
+POL_SANATION = {
+	color = rgb { 212  33  61 }
+	color_ui = rgb { 212  33  61 }
+}

@@ -1,0 +1,19 @@
+
+
+
+TIG = {
+   	male = {
+   		names = {
+			Afwerki Aklilu Aman Amanuel Anbessa Araya Bahta Berekhet Eyob Fessehaye Habtom Hagos Henok Kahinu Mebrahtu Merhawi Negus Noham Saare Semhar Senai Tesfalem Zeray Zula Haisem Hermon Enoch Haben Michal Melos Tedros Alula Debretsion
+       }
+   	}
+   female = {
+       	names = {
+       		Abrihet Adua Amani Ambesa Amleset Aranchi Asmeret Bilet Daniat Haben Hadnet Lulia Lull Rahwa Tigisti Winta Yorusalem Zeudi Zula
+        }
+   }
+   surnames = {
+      Asres Ghebreyesus Zenawi Adhanom Maru Taddele Engida Zenawi Gebremichael
+   }
+   callsigns = { "Adwa" "Axum" "Aksum" "Adua" "Macalle" "Tigrinya" "Danakil" "Tana" }
+}

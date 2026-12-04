@@ -1,0 +1,10 @@
+#20261203_kpopmodder: Separate decision HOK KOR break capture networks remove effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_break_capture_networks_remove_effect_apply_1 = {
+	clr_country_flag = HOK_KOR_capture_reform_active
+	clr_country_flag = HOK_KOR_civic_reform_pressure
+	set_country_flag = HOK_KOR_capture_reform_completed
+	add_to_variable = { HOK_KOR_institutional_capture = -25 tooltip = HOK_KOR_institutional_capture_change_tt }
+	add_to_variable = { HOK_KOR_procurement_corruption = -10 tooltip = HOK_KOR_procurement_corruption_change_tt }
+	add_to_variable = { HOK_KOR_civic_influence = 5 tooltip = HOK_KOR_civic_influence_change_tt }
+	HOK_KOR_sync_civic_state = yes
+}

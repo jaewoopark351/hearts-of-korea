@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate decision HOK KOR mc municipal routine project remove effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_mc_municipal_routine_project_remove_effect_apply_1 = {
+	328 = { if = { limit = { has_dynamic_modifier = { modifier = HOK_KOR_mc_municipal_routine_concentrated } } remove_dynamic_modifier = { modifier = HOK_KOR_mc_municipal_routine_concentrated } } }
+	clr_country_flag = HOK_KOR_mc_followup_active
+	set_country_flag = { flag = HOK_KOR_mc_followup_cooldown value = 1 days = 90 }
+}

@@ -1,0 +1,37 @@
+#20261203_kpopmodder: Separate event kor events 68 option 6 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_68_option_6_apply_1 = {
+	every_country = {
+		limit = {
+			is_in_faction = no
+			has_government = ROOT
+			not = { has_war_with = ROOT }
+			OR = {
+				original_tag = CUB
+				original_tag = CAN
+				original_tag = MEX
+				original_tag = BRA
+				original_tag = ARG
+				original_tag = URG
+				original_tag = CHL
+				original_tag = "PAN"
+				original_tag = PAR
+				original_tag = VEN
+				original_tag = PRU
+				original_tag = BOL
+				original_tag = COL
+				original_tag = ECU
+				original_tag = HON
+				original_tag = DOM
+				original_tag = HAI
+				original_tag = GUA
+				original_tag = COS
+				original_tag = ELS
+				original_tag = NIC
+				original_tag = ICE
+				original_tag = LIB
+				original_tag = IRE
+			}
+		}
+		country_event = generic.5
+	}
+}

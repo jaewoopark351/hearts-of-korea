@@ -1,0 +1,5 @@
+
+OSTLAND = {
+	color = rgb { 86  78  112 }
+	color_ui = rgb { 86  78  112 }
+}

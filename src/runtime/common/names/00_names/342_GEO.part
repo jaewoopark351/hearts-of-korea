@@ -1,0 +1,19 @@
+
+
+### Caucasus
+GEO = {
+   	male = {
+   		names = {
+			Aleksandre Avtandil Besarion Butchu Datiko Davit Egnate Evgeni Filipp Giorgi Grigol Gulichino Iakob Ioseb Iosef Irakli Kalenike Kale Karlo Lavrenti Mikheil Niko Nikoloz Noe Pavel Polikarp Kandid Radjeb Shalva Semon Sergo Silibistro Tamaz Varlam Valiko Zurab
+       }
+   	}
+   female = {
+       	names = {
+       		Alexandra Ana Ekaterine Ketevan Kato Kristine Ladia Manana Mariam Mariko Maia Marta Nana Natela Natia Nina Nino Sephora Tamar
+        }
+   }
+   surnames = {
+        Abkhazivili Amilakhvari Amirejibi Bagration Berdzenishvili Beria Beridze Bolkvadze Charkviani Chkheidze Cherkezishvili Chikovani Dzjughasjvili Eliava Eristavi Galogre Gegechkori Geladze Gelashvili Giorgadze Jaqeli Jibladze Jolbordi Jugheli Kapanadze Kartvelishvili Kavtaradze Koreneva Kvaratskhelia Kvinitadze Lapachi Lomidze Lordkipanidze Machabeli Makharadze Mdivani Megrelishvili Molodini Mukhrani Ninoshvili Nozadze Orbeli Ordzhonikidze Prangishvili Ramishvili Sharashidze Shermadini Sivisive Somkhishivili Surameli Svanidze Tsereteli Tsiklauri Zhordania
+   }
+   callsigns = {  }
+}

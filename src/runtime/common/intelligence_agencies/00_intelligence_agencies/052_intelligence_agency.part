@@ -1,0 +1,15 @@
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_IRQ_DGS # TODO_ASD: should be intelligence_agency_logo_IRQ_DGS !!!
+	names = { "Mudiria al-Amn al-'Amm" } # The Directorate of General Security (DGS)
+	
+	default = { 
+		tag = IRQ 
+		has_war = no
+	} 
+	available = { 
+		original_tag = IRQ 
+	}
+}

@@ -1,0 +1,5 @@
+
+		completion_reward = {
+			#20261203_kpopmodder: Separate ship production while preserving DLC branches and queue order.
+			HOK_KOR_focus_queue_capital_ship_program = yes
+		}

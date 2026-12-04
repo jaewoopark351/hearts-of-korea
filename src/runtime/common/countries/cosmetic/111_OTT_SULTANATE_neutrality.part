@@ -1,0 +1,6 @@
+
+
+OTT_SULTANATE_neutrality = {
+	color = rgb { 227 10 23 }
+	color_ui = rgb { 227 10 23 }
+}

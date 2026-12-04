@@ -1,0 +1,21 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+	country = { 
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		
+		KOR_torch_of_the_freedom_idea = {
+			picture = generic_democratic_drift_bonus
+			allowed = {
+				always = no
+			}
+			
+			modifier = {
+				stability_weekly = 0.002
+				democratic_drift = 0.1
+			}
+		}
+		
+		
+	}
+}

@@ -1,0 +1,6 @@
+
+
+URG_is_unaligned_URG_but_has_normal_URG_flag = {
+	color = rgb { 171  190  153 }
+	color_ui = rgb { 171  190  153 }
+}

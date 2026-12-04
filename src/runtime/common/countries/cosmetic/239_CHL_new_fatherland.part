@@ -1,0 +1,6 @@
+
+
+CHL_new_fatherland = {
+	color = rgb { 255 224 102 }
+	color_ui = rgb { 204 163 0 }
+}

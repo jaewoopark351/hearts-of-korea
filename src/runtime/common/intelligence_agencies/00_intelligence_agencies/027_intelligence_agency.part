@@ -1,0 +1,12 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_man
+	names = { "Hoankyoku" }
+	
+	available = { always = yes }
+	
+	default = { tag = MAN }
+	available = { original_tag = MAN }
+}

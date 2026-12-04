@@ -1,0 +1,14 @@
+characters={
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+	
+	MON_random_high_command_1={
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Asia_Generic_land_5"
+				small = "GFX_Portrait_Asia_Generic_land_5_small"
+			}
+		}
+	}
+
+}

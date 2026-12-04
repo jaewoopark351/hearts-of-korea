@@ -15,6 +15,8 @@
 | 먼저 볼 내용 | 문서 |
 |---|---|
 | 프로젝트 전체 구성 | [구성도와 대표 소스](docs/architecture/overview.md) |
+| 전체 소스의 책임별 리팩토링·폴더화를 검토하거나 구현하기 전 | [프로젝트 전체 분리 계획과 영향](docs/HOK_PROJECT_REFACTORING_PLAN.md) |
+| 런타임 파일·원본 조각·조립 도구를 수정하기 전 | [편집 원본 위치와 런타임 조립 안내](docs/HOK_RUNTIME_SOURCE_LAYOUT.md) |
 | State 상세 구조·한국 주 분할·영토 이전·건설 슬롯 | [State 전용 도표 12개](docs/architecture/states/README.md) |
 | 객체·호출·중점 연결 | [도메인과 scope](docs/architecture/domain-model.md) · [콘텐츠 흐름](docs/architecture/content-flow.md) |
 | 실제 기능의 여러 도표 | [산둥 자유 공화국 출범·지도자](docs/architecture/shandong-government.md) |

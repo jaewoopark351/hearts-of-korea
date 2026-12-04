@@ -1,0 +1,43 @@
+
+
+#Fall of Seoul (PRC)
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+news_event = {
+	id = newsk.21
+	title = newsk.21.title
+	desc = newsk.21.desc
+	picture = GFX_newsk_event_021
+
+	major = yes
+	
+	trigger = {
+		HOK_KOR_refactor_event_newsk_21_trigger = yes
+	}
+	
+	immediate = {
+		set_global_flag = fall_of_seoul_prc
+	}
+	
+	mean_time_to_happen = {
+		days = 2
+	}
+
+	option = {
+		name = newsk.21.a
+		trigger = {
+			HOK_KOR_refactor_event_newsk_21_option_9_option_gate = yes
+		}
+	}
+	option = {
+		name = newsk.21.b
+		trigger = {
+			tag = KOR
+		}
+	}
+	option = {
+		name = newsk.21.c
+		trigger = {
+			tag = PRC
+		}
+	}	
+}

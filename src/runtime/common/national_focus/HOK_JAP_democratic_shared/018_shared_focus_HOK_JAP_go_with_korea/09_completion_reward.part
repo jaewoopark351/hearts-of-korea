@@ -1,0 +1,15 @@
+
+	completion_reward = {
+		if = {
+			limit = { JAP = { is_faction_leader = yes } }
+			KOR = { country_event = generic.5 }
+		}
+		else_if = {
+			limit = { JAP = { is_faction_leader = no } }
+			random_country = {
+				limit = { is_in_faction_with = JAP is_faction_leader = yes }
+				country_event = { id = hok_jap_democratic.23 }
+			}
+		}
+		custom_effect_tooltip = HOK_JAP_go_with_korea_tt
+	}

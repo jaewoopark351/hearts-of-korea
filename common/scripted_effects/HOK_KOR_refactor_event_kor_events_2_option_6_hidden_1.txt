@@ -1,0 +1,94 @@
+#20261203_kpopmodder: Separate event kor events 2 option 6 hidden 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_2_option_6_hidden_1 = {
+			start_civil_war = {
+				ruling_party = communism
+				ideology = democratic
+				size = 0.5
+				navy_ratio = 0.01
+				capital = 525
+				#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+				states = { 525 1082 1088 1028 1090 1029 1031 1087 527 1089 1083 1091 716 745 328 717 714 761 715 }
+			}
+			division_template = {
+				name = "Nonong-jeokwi-Sadan"
+				priority = 1
+				template_counter = 69
+				division_names_group = KOR_INF_01
+				regiments = {
+					militia = { x = 0 y = 0 }
+					militia = { x = 0 y = 1 }
+					militia = { x = 0 y = 2 }
+
+	      		 	militia = { x = 1 y = 0 }
+					militia = { x = 1 y = 1 }
+					militia = { x = 1 y = 2 }
+
+	     		 	militia = { x = 2 y = 0 }
+					militia = { x = 2 y = 1 }
+					militia = { x = 2 y = 2 }
+				}
+				support = {
+					recon = { x = 0 y = 0 }      		
+					artillery = { x = 0 y = 1 }
+					engineer = { x = 0 y = 2 }
+				}
+			}
+
+			random_owned_controlled_state = {
+				limit = { ROOT = { has_full_control_of_state = PREV } }
+				prioritize = { 1030 }
+				create_unit = {
+					division = "name = \"Je 1 Nonong-jeokwi-Sadan 'Jeok-gi'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 2 Nonong-jeokwi-Sadan 'Seoul-Nodongja'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 3 Nonong-jeokwi-Sadan 'Yesulin-Dongmaeng'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 4 Nonong-jeokwi-Sadan 'Busanhang-Nojo'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 5 Nonong-jeokwi-Sadan 'Maleukeuseu'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 6 Nonong-jeokwi-Sadan 'Geumsok-Nojo'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 7 Nonong-jeokwi-Sadan 'Hae-bang'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 8 Nonong-jeokwi-Sadan 'Minjoo-Nochong'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 9 Nonong-jeokwi-Sadan 'Jinbo-Daehaksaeng'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 10 Nonong-jeokwi-Sadan 'Jeonguk-Gyowon-Nojo'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 11 Nonong-jeokwi-Sadan 'Geonseol-Nojo'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 12 Nonong-jeokwi-Sadan 'Yeosong-Haebang'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+				create_unit = {
+					division = "name = \"Je 13 Nonong-jeokwi-Sadan 'Jeon Bong-jun'\" division_template = \"Nonong-jeokwi-Sadan\" start_experience_factor = 0.2" 
+					owner = KOR
+				}
+			}
+			news_event = { id = newsk.2 hours = 6 }
+}

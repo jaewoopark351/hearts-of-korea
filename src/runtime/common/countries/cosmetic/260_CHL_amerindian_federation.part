@@ -1,0 +1,6 @@
+
+
+CHL_amerindian_federation = {
+	color = rgb { 51 102 204 }
+	color_ui = rgb { 0 0 102 }
+}

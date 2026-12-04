@@ -1,0 +1,28 @@
+
+
+#20261031_kpopmodder: Flood only Seoul and Chuncheon after preparation, with bounded state-wide shared-building damage.
+#20261203_kpopmodder: Keep this stable helper contract in its own responsibility file.
+HOK_KOR_soyang_apply_flooding_effect = {
+	if = {
+		limit = {
+			has_global_flag = HOK_KOR_soyang_opening
+			HOK_KOR_soyang_operation_conditions_trigger = yes
+		}
+		525 = {
+			HOK_KOR_refactor_soyang_seoul_flood_marker = yes
+
+			HOK_KOR_refactor_soyang_seoul_shared_building_damage = yes
+
+		}
+		1029 = {
+			HOK_KOR_refactor_soyang_chuncheon_flood_marker = yes
+
+			HOK_KOR_refactor_soyang_chuncheon_shared_building_damage = yes
+
+		}
+		clr_global_flag = HOK_KOR_soyang_opening
+		set_global_flag = HOK_KOR_soyang_managed_water
+		set_global_flag = HOK_KOR_soyang_flooding_active
+	}
+	else = { HOK_KOR_soyang_cleanup_effect = yes }
+}

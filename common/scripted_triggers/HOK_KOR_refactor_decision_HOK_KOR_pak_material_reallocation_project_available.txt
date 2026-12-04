@@ -1,0 +1,15 @@
+#20261203_kpopmodder: Separate decision HOK KOR pak material reallocation project available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_pak_material_reallocation_project_available = {
+	original_tag = KOR
+	has_government = communism
+	has_capitulated = no
+	has_civil_war = no
+	custom_trigger_tooltip = {
+		tooltip = HOK_KOR_communist_governance_no_active_program_tt
+		NOT = { has_country_flag = HOK_KOR_communist_governance_active }
+	}
+	custom_trigger_tooltip = {
+		tooltip = HOK_KOR_communist_governance_cooldown_finished_tt
+		NOT = { has_country_flag = HOK_KOR_communist_governance_cooldown }
+	}
+}

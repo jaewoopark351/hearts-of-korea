@@ -1,0 +1,6 @@
+
+
+horn_of_africa = {
+ color = rgb { 255 255 179 }
+ color_ui = rgb { 230 230 0 }
+}

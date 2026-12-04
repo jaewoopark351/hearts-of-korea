@@ -1,0 +1,6 @@
+
+
+TUR_PROVISIONARY_neutrality = {
+	color = rgb { 193 99 99 }
+	color_ui = rgb { 193 99 99 }
+}

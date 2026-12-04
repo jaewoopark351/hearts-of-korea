@@ -1,0 +1,7 @@
+
+	difficulty_setting = { # Hearts of Korea
+		key = "custom_diff_strong_kor"
+		modifier = diff_strong_ai_generic
+		countries = { KOR }
+		multiplier = 2.0
+	}

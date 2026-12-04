@@ -1,0 +1,6 @@
+
+
+EST_UGRA = {
+    color = rgb { 20 175 145 }
+    color_ui = rgb { 20 175 145 }
+}

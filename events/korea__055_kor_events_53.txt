@@ -1,0 +1,19 @@
+
+
+#america agree to send macarthur (KOR)
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.53
+	title = kor_events.53.t
+	desc = kor_events.53.d
+	picture = GFX_report_event_usa_election_roosevelt_macarthur
+	
+	is_triggered_only = yes
+	
+	option = {	#very good!
+		name = kor_events.53.a
+		ai_chance = {
+			base = 10
+		}
+	}
+}

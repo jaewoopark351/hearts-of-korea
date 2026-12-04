@@ -1,0 +1,16 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_HUN_AVH
+	names = { "Államvédelmi Hatóság" }
+	
+	default = { 
+		tag = HUN 
+		has_government = communism
+	} 
+	available = { 
+		original_tag = HUN 
+		has_government = communism
+	}
+}

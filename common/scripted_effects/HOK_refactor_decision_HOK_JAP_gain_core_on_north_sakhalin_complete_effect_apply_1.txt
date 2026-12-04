@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate decision HOK JAP gain core on north sakhalin complete effect apply 1 without changing caller scope or effect order.
+HOK_refactor_decision_HOK_JAP_gain_core_on_north_sakhalin_complete_effect_apply_1 = {
+	655 = {
+		add_core_of = ROOT
+		set_state_name = "Sagaren"
+	}
+	set_country_flag = HOK_JAP_gained_core_on_north_sakhalin_flag
+}

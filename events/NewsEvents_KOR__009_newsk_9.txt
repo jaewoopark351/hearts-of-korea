@@ -1,0 +1,27 @@
+
+
+#Seoul Commune Victory in korean civilwar
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+news_event = {
+	id = newsk.9
+	title = newsk.9.title
+	desc = newsk.9.desc
+	picture = GFX_newsk_event_007
+
+	major = yes
+	
+	is_triggered_only = yes
+
+	option = {
+		name = newsk.9.a
+		trigger = {
+			HOK_KOR_refactor_event_newsk_9_option_7_option_gate = yes
+		}
+	}
+	option = {
+		name = newsk.9.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

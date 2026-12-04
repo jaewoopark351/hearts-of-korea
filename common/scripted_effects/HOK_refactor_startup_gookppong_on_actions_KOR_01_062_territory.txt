@@ -1,0 +1,43 @@
+#20261203_kpopmodder: Separate startup gookppong on actions KOR 01 062 territory without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_on_actions_KOR_01_062_territory = {
+	716 = {
+		remove_core_of = MAN
+		remove_core_of = CHI
+		remove_core_of = PRC
+	}
+	745 = {
+		remove_core_of = MAN
+		remove_core_of = CHI
+		remove_core_of = PRC
+	}
+	328 = {
+		remove_core_of = MAN
+		remove_core_of = CHI
+		remove_core_of = PRC
+	}
+	717 = {
+		remove_core_of = MAN
+		remove_core_of = CHI
+		remove_core_of = PRC
+	}
+	714 = {
+		remove_core_of = MAN
+		remove_core_of = CHI
+		remove_core_of = PRC
+	}
+	761 = {
+		remove_core_of = MAN
+		remove_core_of = CHI
+		remove_core_of = PRC
+	}
+	715 = {
+		remove_core_of = MAN
+		remove_core_of = CHI
+		remove_core_of = PRC
+	}
+	610 = {
+		remove_core_of = MAN
+		remove_core_of = CHI
+		remove_core_of = PRC
+	}
+}

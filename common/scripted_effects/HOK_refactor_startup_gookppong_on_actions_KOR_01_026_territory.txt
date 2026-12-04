@@ -1,0 +1,11 @@
+#20261203_kpopmodder: Separate startup gookppong on actions KOR 01 026 territory without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_on_actions_KOR_01_026_territory = {
+	716 = { set_state_name = STATE_KR_716 }
+	745 = { set_state_name = STATE_KR_745 }
+	328 = { set_state_name = STATE_KR_328 }
+	717 = { set_state_name = STATE_KR_717 }
+	714 = { set_state_name = STATE_KR_714 }
+	761 = { set_state_name = STATE_KR_761 }
+	715 = { set_state_name = STATE_KR_715 }
+	610 = { set_state_name = STATE_KR_610 }
+}

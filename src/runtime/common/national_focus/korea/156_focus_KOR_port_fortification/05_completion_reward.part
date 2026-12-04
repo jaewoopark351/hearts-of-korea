@@ -1,0 +1,29 @@
+
+		
+		completion_reward = {
+			custom_effect_tooltip = KOR_port_fortification_tt
+			hidden_effect = {
+				527 = {
+					add_building_construction = { type = coastal_bunker province = 13415 level = 3 instant_build = yes }
+				}
+				1028 = {
+					add_building_construction = { type = coastal_bunker province = 848 level = 3 instant_build = yes }
+				}
+				525 = {
+					add_building_construction = { type = coastal_bunker province = 7221 level = 3 instant_build = yes }
+				}
+				1088 = {
+					add_building_construction = { type = coastal_bunker province = 10110 level = 3 instant_build = yes }
+				}
+				#20261108_kpopmodder: Restore the intended Haeju coastal grant at HoK province 13438 in Hwanghae Namdo, retaining three fort levels.
+				1083 = {
+					add_building_construction = { type = coastal_bunker province = 13438 level = 3 instant_build = yes }
+				}
+				1086 = {
+					add_building_construction = { type = coastal_bunker province = 4056 level = 3 instant_build = yes }
+				}
+				1082 = {
+					add_building_construction = { type = coastal_bunker province = 13429 level = 3 instant_build = yes }
+				}
+			}
+		}

@@ -1,0 +1,29 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+	
+	# MILITARY
+
+	tank_manufacturer = { 
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		
+		rygyeong = {
+			picture = kor_yugyeong_machine_industry
+
+			allowed = {
+				original_tag = KOR
+			}
+
+			available = {
+				has_completed_focus = KOR_armored_focus
+			}
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { infantry_tank_manufacturer }
+		}
+	}
+}

@@ -1,0 +1,9 @@
+#20261203_kpopmodder: Separate startup mongppong on actions MON 02 010 equipment without changing caller scope or effect order.
+HOK_refactor_startup_mongppong_on_actions_MON_02_010_equipment = {
+	#MORE SUPPLIERS
+	add_equipment_to_stockpile = {
+		type = train_equipment_1
+		amount = 200
+		producer = MON
+	}
+}

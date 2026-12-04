@@ -1,0 +1,18 @@
+
+
+# [FROM.GetAdjective] Troops Prepare to Assault Tauran - event for MON 
+country_event = {
+	id = SEA_border_incidents_events.4
+	title = SEA_border_incidents_events.4.t
+	desc = SEA_border_incidents_events.4.desc
+	picture = GFX_report_event_japan_army_mountainside
+
+	is_triggered_only = yes
+
+	option = {
+		name = SEA_border_incidents_events.4.a
+
+
+
+	}
+}

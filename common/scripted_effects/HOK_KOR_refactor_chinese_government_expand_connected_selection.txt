@@ -1,0 +1,24 @@
+#20261203_kpopmodder: Separate chinese government expand connected selection without changing caller scope or effect order.
+HOK_KOR_refactor_chinese_government_expand_connected_selection = {
+	set_variable = { HOK_KOR_chinese_government_progress = 1 }
+	set_variable = { HOK_KOR_chinese_government_passes = 63 }
+	while_loop_effect = {
+		limit = {
+			check_variable = { var = HOK_KOR_chinese_government_progress value = 0 compare = greater_than }
+			check_variable = { var = HOK_KOR_chinese_government_passes value = 0 compare = greater_than }
+		}
+		set_variable = { HOK_KOR_chinese_government_progress = 0 }
+		every_state = {
+			limit = {
+				has_state_flag = HOK_KOR_chinese_government_candidate
+				NOT = { has_state_flag = HOK_KOR_chinese_government_selected }
+				owner = {
+					check_variable = { var = HOK_KOR_chinese_government_land_budget value = 1 compare = greater_than_or_equals }
+				}
+				any_neighbor_state = { has_state_flag = HOK_KOR_chinese_government_selected }
+			}
+			HOK_KOR_chinese_government_select_state = yes
+		}
+		subtract_from_variable = { HOK_KOR_chinese_government_passes = 1 }
+	}
+}

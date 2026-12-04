@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate event hok jap democratic 17 option 6 apply 1 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_17_option_6_apply_1 = {
+	#20260909_kpopmodder: 원작의 타이완 core·영토 이전·자치도 적용 순서를 유지합니다.
+	524 = { add_core_of = TWN }
+	TWN = { transfer_state = 524 }
+	set_autonomy = { target = TWN autonomous_state = autonomy_puppet }
+}

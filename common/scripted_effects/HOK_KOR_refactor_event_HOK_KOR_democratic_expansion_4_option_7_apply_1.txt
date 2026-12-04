@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate event HOK KOR democratic expansion 4 option 7 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_HOK_KOR_democratic_expansion_4_option_7_apply_1 = {
+	if = {
+		limit = { FROM = { exists = yes } }
+		FROM = { country_event = { id = HOK_KOR_democratic_expansion.6 hours = 6 } }
+	}
+}

@@ -1,0 +1,25 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+	
+	industrial_concern = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+
+		korail = {
+			
+			picture = kor_korail
+
+			allowed = {
+				original_tag = KOR
+			}
+			
+			cost = 150
+			research_bonus = {
+				train_tech = 0.15
+			}
+			
+			traits = { railway_company }
+		}
+	}
+}

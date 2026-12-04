@@ -1,0 +1,58 @@
+#20261203_kpopmodder: Separate event KOR events 1 option 6 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_KOR_events_1_option_6_apply_1 = {
+	FROM = {
+		transfer_state = 716
+		transfer_state = 745
+		transfer_state = 328
+		transfer_state = 717
+		transfer_state = 714
+		transfer_state = 761
+		transfer_state = 715
+		transfer_state = 610
+		white_peace = JAP
+	}
+	MAN = {
+		remove_state_core = 716
+		remove_state_core = 745
+		remove_state_core = 328
+		remove_state_core = 717
+		remove_state_core = 714
+		remove_state_core = 761
+		remove_state_core = 715
+		remove_state_core = 610
+	}
+	every_other_country = {
+		limit = {
+			is_in_faction_with = JAP
+			NOT = { tag = JAP }
+		}
+		white_peace = KOR
+	}
+	if = {
+		limit = { JAP = { has_completed_focus = JAP_sea_tripartite_pact } }
+		GER = {
+			white_peace = KOR
+		}
+		ITA = {
+			white_peace = KOR
+		}
+		every_other_country = {
+			limit = {
+				is_in_faction_with = GER
+				is_in_faction_with = ITA
+			}
+			white_peace = KOR
+		}
+	}
+	JAP = {
+		annex_country = {
+			target = MAN
+			transfer_troops = yes
+		}
+	}
+	add_popularity = {
+		ideology = fascism
+		popularity = -0.3
+	}
+	add_stability = -0.1
+}

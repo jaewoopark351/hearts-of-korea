@@ -1,0 +1,6 @@
+
+
+KOP_kingdom_portugal = {
+	color = rgb { 0  80  152 }
+	color_ui = rgb { 220  105  70 }
+}

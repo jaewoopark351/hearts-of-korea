@@ -1,0 +1,24 @@
+#20261203_kpopmodder: Separate research land facility without changing caller scope or effect order.
+HOK_KOR_refactor_research_land_facility = {
+	#20261031_kpopmodder: Use literal IDs after the target-version loader rejected this parameterized placement block.
+	if = {
+		limit = {
+			NOT = { has_facility_specialization = specialization_land }
+		}
+		random_owned_controlled_state = {
+			limit = {
+				is_core_of = ROOT
+				is_fully_controlled_by = ROOT
+				can_construct_building = land_facility
+				air_facility < 1
+				land_facility < 1
+				naval_facility < 1
+				nuclear_facility < 1
+			}
+			prioritize = { 525 }
+			construct_building_in_random_province = {
+				land_facility = 1
+			}
+		}
+	}
+}

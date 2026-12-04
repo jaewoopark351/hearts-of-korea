@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate decision KOR vision 1950 step 3 complete effect hidden 3 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_vision_1950_step_3_complete_effect_hidden_3 = {
+	set_global_flag = kor_vision_1950_step_3_complete_flag
+	news_event = { id = newsk.12 hours = 6 }
+}

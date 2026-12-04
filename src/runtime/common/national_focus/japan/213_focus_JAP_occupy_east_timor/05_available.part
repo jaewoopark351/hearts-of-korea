@@ -1,0 +1,21 @@
+
+
+		available = {
+			is_subject = no
+			667 = {
+				state_is_fully_controlled_by_ROOT_or_subject = yes
+			}
+			721 = {
+				OWNER = {
+					has_war = no
+					OR = {
+						original_tag = POR
+						original_tag = TML
+					}
+					NOT = {
+						is_ally_with = ROOT
+					}
+					controls_state = 721
+				}
+			}
+		}

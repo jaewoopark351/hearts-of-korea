@@ -1,0 +1,14 @@
+
+
+#20261011_kpopmodder: Charge GUI actions exactly once; decisions pay their visible engine cost before calling the shared helper.
+#20261203_kpopmodder: Keep this stable helper contract in its own responsibility file.
+HOK_KOR_support_civic = {
+	custom_effect_tooltip = HOK_KOR_support_civic_tt
+	HOK_KOR_initialize_civic_system = yes
+	if = {
+		limit = { HOK_KOR_civic_action_available = yes check_variable = { HOK_KOR_civic_influence < 100 } }
+		HOK_KOR_refactor_civic_gui_action_payment = yes
+
+		hidden_effect = { HOK_KOR_apply_support_civic = yes }
+	}
+}

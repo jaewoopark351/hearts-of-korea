@@ -1,0 +1,21 @@
+
+
+1939.1.1 = {
+	add_ideas = {
+		limited_conscription
+	}
+
+	#20261106_kpopmodder: Initialize the 1939 leader role and succession flag as in current vanilla.
+	retire_character = MON_anandyn_amar
+
+	add_country_leader_role = {
+		character = MON_khorloogiin_choibalsan
+		promote_leader = yes
+		country_leader = {
+			ideology = stalinism
+			expire = "1948.1.1.12"
+			traits = { MON_pan_mongolian_stalinist }
+		}
+	}
+	set_global_flag = MON_choibalsan_ascended_flag
+}

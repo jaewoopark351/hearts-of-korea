@@ -1,0 +1,13 @@
+#20261203_kpopmodder: Separate cosmetic subject of GER without changing caller scope or effect order.
+HOK_refactor_cosmetic_subject_of_GER = {
+	if = {
+		limit = { 
+			AND = { 
+				TAG = KOR
+				is_subject_of = GER
+				GER = { has_government = fascism }
+			}
+		}
+		set_cosmetic_tag = KOR_reichskommissariat_fascism
+	}
+}

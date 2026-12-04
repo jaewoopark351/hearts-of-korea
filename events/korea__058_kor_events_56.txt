@@ -1,0 +1,31 @@
+
+
+##OFN absorb the allies (ENG and its factions)
+#first event : join the OFN? (ENG)
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.56
+	title = kor_events.56.t
+	desc = kor_events.56.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+	
+	option = { #accept
+		name = kor_events.56.a
+		ai_chance = {
+			factor = 100
+		}
+		HOK_KOR_refactor_event_kor_events_56_option_6_apply_1 = yes
+
+	}
+
+	option = { #refuse
+		name = kor_events.56.b
+		ai_chance = {
+			factor = 0
+		}
+		HOK_KOR_refactor_event_kor_events_56_option_7_apply_1 = yes
+
+	}
+}

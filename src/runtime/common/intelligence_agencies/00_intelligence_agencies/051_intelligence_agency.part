@@ -1,0 +1,15 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_COG_anr
+	names = { "Service National d'Intelligence et de Protection" }
+	
+	default = { 
+		tag = COG 
+		is_subject = no
+	} 
+	available = { 
+		original_tag = COG 
+	}
+}

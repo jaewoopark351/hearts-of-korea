@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision HOK KOR cmn emergency material cycle cancel effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_cmn_emergency_material_cycle_cancel_effect_apply_1 = {
+	if = { limit = { has_idea = HOK_KOR_cmn_emergency_material_cycle_boost } remove_ideas = HOK_KOR_cmn_emergency_material_cycle_boost }
+}

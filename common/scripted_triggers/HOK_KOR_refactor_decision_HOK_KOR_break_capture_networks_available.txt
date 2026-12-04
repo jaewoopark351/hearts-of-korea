@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate decision HOK KOR break capture networks available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_break_capture_networks_available = {
+	NOT = { has_country_flag = HOK_KOR_capture_reform_active }
+	NOT = { has_country_flag = HOK_KOR_capture_reform_completed }
+	NOT = { has_country_flag = HOK_KOR_prosecutorial_takeover }
+}

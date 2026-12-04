@@ -1,0 +1,6 @@
+
+
+greater_italy = {
+ color = rgb { 0 102 0 }
+ color_ui = rgb { 0 51 0 }
+}

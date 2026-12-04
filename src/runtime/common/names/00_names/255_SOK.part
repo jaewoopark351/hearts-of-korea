@@ -1,0 +1,19 @@
+
+
+#Sokoto
+SOK = {
+	male = {
+		names = {
+			Aamadu Abdullaahi Abubakar Bello Haruna Muhammadu Agibu Ardo Laamiiɗo Samba Sanusi Sékou Sekou Yezo Abdullahi Ahmadu Alhaji Aliyu Balarabe Bitrus Bukar Hamisu Ibrahim Jatau Mamman Musa Rabiu Salisu Shehu Umar Usman
+		}
+	}
+	female = {
+		names = {
+			Aaminata Coumba Djenabou Ejatu Falala Aisha Asabe Hadiza Jamila Maryamu Zainabu
+		}
+	}
+	surnames = {
+		Diallo Diakité Dia Sow Sidibé Sangaré Ba Dicko Bocoum Tall Kah Bello Tukur Gidado Barkindo Jallo Ahidjo Dikko
+	}
+	callsigns = { }
+}

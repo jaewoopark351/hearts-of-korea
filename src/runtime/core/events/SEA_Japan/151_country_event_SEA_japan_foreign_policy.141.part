@@ -1,0 +1,31 @@
+
+
+# [JAP.GetLeader] Rejects our Proposal - event for MAN  
+country_event = {
+	id = SEA_japan_foreign_policy.141
+	title = SEA_japan_foreign_policy.141.t
+	desc = SEA_japan_foreign_policy.141.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# We will have to try again later... 
+	option = { 
+		name = SEA_japan_foreign_policy.141.a
+		
+		add_political_power = 50 
+		
+		random_subject_country = {
+			limit = {
+				has_country_flag = MAN_is_seeking_to_annexing_us_flag 
+			}
+			clr_country_flag = MAN_is_seeking_to_annexing_us_flag
+		}
+
+		clr_global_flag = MAN_is_currently_seeking_to_merge_a_puppet_government_into_them_flag 
+
+	}
+
+}

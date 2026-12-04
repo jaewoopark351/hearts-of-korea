@@ -1,0 +1,25 @@
+
+		completion_reward = {
+			add_ideas = special_forces
+			set_technology = { marines = 1 }
+			show_unit_leaders_tooltip = KOR_Geunchul_Hwang
+			custom_effect_tooltip = KOR_organization_rokmc_tt
+			#20261031_kpopmodder: Explain the native Korean marine raid unlocked by this focus.
+			if = {
+				limit = { has_dlc = "Thunder at Our Gates" }
+				custom_effect_tooltip = HOK_KOR_unlock_nagasaki_port_raid_tt
+			}
+			hidden_effect = {
+				#20261203_kpopmodder: Keep formation processing inside its existing hidden-effect boundary.
+				HOK_KOR_focus_form_marine_divisions = yes
+			}
+			if = {
+				limit = {
+					AND = {
+						has_dlc = "Arms Against Tyranny"
+						KOR = { has_global_flag = kor_hok_gookppong_enabled_flag }
+					}
+				}
+				add_potential_special_forces_tree = yes
+			}
+		}

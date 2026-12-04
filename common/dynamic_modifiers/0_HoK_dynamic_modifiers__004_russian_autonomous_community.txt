@@ -1,0 +1,15 @@
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+
+
+russian_autonomous_community = {
+	enable = { always = yes }
+
+	icon = GFX_modifiers_SOV_capital_of_the_tsars
+	
+	state_production_speed_buildings_factor = -0.05
+	supply_factor = 0.15
+}
+
+
+

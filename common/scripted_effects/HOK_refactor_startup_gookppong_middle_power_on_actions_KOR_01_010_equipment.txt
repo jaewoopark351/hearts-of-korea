@@ -1,0 +1,14 @@
+#20261203_kpopmodder: Separate startup gookppong middle power on actions KOR 01 010 equipment without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_middle_power_on_actions_KOR_01_010_equipment = {
+	#MORE SUPPLIERS
+	add_equipment_to_stockpile = {
+		type = train_equipment_1
+		amount = 100
+		producer = KOR
+	}
+	add_equipment_to_stockpile = {
+		type = convoy_1
+		amount = 200
+		producer = KOR
+	}
+}

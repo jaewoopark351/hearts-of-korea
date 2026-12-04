@@ -1,0 +1,18 @@
+
+
+		CZE={
+			minor = yes
+			history = "CZE_GATHERING_STORM_DESC"
+			ideology = democratic
+			available = { NOT = { has_dlc = "Peace For Our Time" } }
+			version = base_game
+			ideas = {
+				CZE_skoda_works
+				CZE_divided_nation
+			}
+			focuses = {
+				CZE_an_entente_of_our_own
+				CZE_industrial_legacy
+				CZE_czechoslovak_legion
+			}
+		}

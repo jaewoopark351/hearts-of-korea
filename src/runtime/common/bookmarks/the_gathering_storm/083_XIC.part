@@ -1,0 +1,18 @@
+
+		XIC = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = {
+				XIC_discussions_in_luochuan
+				XIC_request_relocation_to_northeastern_command
+				XIC_restore_the_homeland
+			}
+		}

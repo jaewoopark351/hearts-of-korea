@@ -1,0 +1,14 @@
+#20261203_kpopmodder: Separate startup gookppong on actions KOR 02 010 equipment without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_on_actions_KOR_02_010_equipment = {
+	#MORE SUPPLIERS
+	add_equipment_to_stockpile = {
+		type = train_equipment_1
+		amount = 200
+		producer = KOR
+	}
+	add_equipment_to_stockpile = {
+		type = convoy_1
+		amount = 200
+		producer = KOR
+	}
+}

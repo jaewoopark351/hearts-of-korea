@@ -1,0 +1,42 @@
+
+
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = hok_jap_democratic.22
+	title = hok_jap_democratic.22.t
+	desc = hok_jap_democratic.22.d
+	picture = GFX_report_event_ITA_democratic_parlament
+	is_triggered_only = yes
+
+	option = {
+		name = hok_jap_democratic.22.a
+		ai_chance = { base = 10 }
+		set_cosmetic_tag = JAP_yamato_kyowakoku
+		hidden_effect = {
+			HOK_refactor_event_hok_jap_democratic_22_option_6_hidden_2 = yes
+		}
+	}
+	option = {
+		name = hok_jap_democratic.22.b
+		ai_chance = { base = 10 }
+		set_cosmetic_tag = JAP_daiwa_mingoku
+		hidden_effect = {
+			HOK_refactor_event_hok_jap_democratic_22_option_7_hidden_2 = yes
+		}
+	}
+	option = {
+		name = hok_jap_democratic.22.c
+		ai_chance = { base = 10 }
+		set_cosmetic_tag = JAP_fuso_gasshukoku
+		hidden_effect = {
+			HOK_refactor_event_hok_jap_democratic_22_option_8_hidden_2 = yes
+		}
+	}
+	option = {
+		name = hok_jap_democratic.22.e
+		ai_chance = { base = 10 }
+		hidden_effect = {
+			HOK_refactor_event_hok_jap_democratic_22_option_9_hidden_1 = yes
+		}
+	}
+}

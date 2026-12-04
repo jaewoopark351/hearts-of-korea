@@ -1,0 +1,41 @@
+
+
+# [MAN.GetAdjective] Victory at Lake Buir
+country_event = {
+	id = SEA_border_incidents_events.5
+	title = SEA_border_incidents_events.5.t
+	desc = SEA_border_incidents_events.5.desc
+	picture = GFX_report_event_japanese_transport_soldiers
+
+	is_triggered_only = yes
+
+	option = {
+		name = SEA_border_incidents_events.5.a
+		trigger = {
+			OR = {
+				original_tag = JAP
+				original_tag = MAN
+			}
+		}
+		
+		army_experience = 25 
+
+		add_political_power = 50 
+
+		hidden_effect = {
+			set_global_flag = JAP_did_the_tauran_border_war_flag
+		}
+
+	}
+	option = {
+		name = SEA_border_incidents_events.5.b
+		trigger = {
+			original_tag = MON
+		}
+
+		add_war_support = -0.05
+
+		add_political_power = -50
+
+	}
+}

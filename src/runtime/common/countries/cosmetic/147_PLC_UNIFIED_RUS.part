@@ -1,0 +1,5 @@
+
+PLC_UNIFIED_RUS = {
+	color = rgb { 193 208 241 }
+	color_ui = rgb { 193 208 241 }
+}

@@ -1,0 +1,9 @@
+
+	completion_reward = {
+		KOR = { country_event = { id = hok_jap_democratic.13 } }
+		custom_effect_tooltip = if_they_accept_tt
+		effect_tooltip = {
+			JAP = { add_ideas = HOK_JAP_jpn_rok_free_trade_agreement }
+			KOR = { add_ideas = HOK_KOR_rok_jpn_free_trade_agreement }
+		}
+	}

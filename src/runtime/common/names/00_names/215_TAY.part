@@ -1,0 +1,19 @@
+
+
+ # Taymyria (Namelist for all Samoyed states)
+TAY = {
+	male = {
+		names = {
+			Ervko Igney Iriko Khasavako Koka Myusena Natena Neleyko Noley Nolyako Osi Petrako Serakone Sevtya Vavlya Vesako Keykumuo Kidipte Neriptie Nyage Numatsku Tasi Tubyaku Pitnyl Sagol Tyko Konstantin Yuri Yurii Ruslan Sergey Yuvan Ambal
+		}
+	}
+	female = {
+		names = {
+			Khoni Evane Savane Yedeyne Dyamaku Munku Tsambu Kyta Anna
+ }
+	}
+	surnames = {
+		Vylka Pankov Lapsui Vella Aivseda Nerkagi Vakhrushev Shestalov Sobyanin Dentedie Provodnikov Taz Yenisei Ob
+	}
+	callsigns = {  }
+}

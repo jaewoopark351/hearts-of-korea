@@ -1,0 +1,6 @@
+
+
+PER_iranian_empire = {
+	color = rgb { 35 159 64 }
+	color_ui = rgb { 35 159 64 }
+}

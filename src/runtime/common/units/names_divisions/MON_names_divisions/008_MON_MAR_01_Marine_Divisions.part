@@ -1,0 +1,34 @@
+
+
+MON_MAR_01 = 
+{
+	name = "Marine Divisions"
+
+	for_countries = { MON }
+
+	can_use = { always = yes }
+
+	division_types = { "marine" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { MON_INF_01 }
+
+	fallback_name = "%d-p Tengisiin Yavgan Tsergiin Diviz"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%d-r Tengisiin Yavgan Tsergiin Diviz" }
+		2 = { "%d-p Tengisiin Yavgan Tsergiin Diviz" }
+		3 = { "%d-p Tengisiin Yavgan Tsergiin Diviz" }
+		4 = { "%d-p Tengisiin Yavgan Tsergiin Diviz" }
+		5 = { "%d-p Tengisiin Yavgan Tsergiin Diviz" }
+		6 = { "%d-p Tengisiin Yavgan Tsergiin Diviz" }
+		7 = { "%d-p Tengisiin Yavgan Tsergiin Diviz" }
+		8 = { "%d-p Tengisiin Yavgan Tsergiin Diviz" }
+		9 = { "%d-p Tengisiin Yavgan Tsergiin Diviz" }
+		10 = { "%d-p Tengisiin Yavgan Tsergiin Diviz" }
+
+	}
+}

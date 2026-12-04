@@ -1,0 +1,6 @@
+
+
+ATJ = {
+	color = rgb { 191 120 105 }
+	color_ui = rgb { 191 120 105 }
+}

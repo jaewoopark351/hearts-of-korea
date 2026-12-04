@@ -1,0 +1,36 @@
+
+
+
+    # If the Soviets have a puppet Korea, we want one two
+    USA_puppet_s_korea = {
+        peace_action_type = { puppet }
+        enable = {
+            FROM.FROM.FROM = {
+                OR = {
+                    state = 525
+                    state = 1029
+                    #20261107_kpopmodder: Preserve the old Korean region across its split successors.
+                    OR = { state = 1031 state = 1087 }
+                    #20261107_kpopmodder: Preserve the old Korean region across its split successors.
+                    OR = { state = 1030 state = 1086 }
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					OR = { state = 1082 state = 1088 } # HoK: Jeolla
+					state = 1084 # HoK: Jeju
+                }
+            }
+            FROM = {
+                original_tag = KOR
+            }
+            ROOT = {
+                original_tag = USA
+                has_government = democratic
+            }
+            SOV = {
+                OR = {
+                    has_war_with = JAP
+                    has_war_with = KOR
+                }
+            }
+        }
+        ai_desire = 250
+    }

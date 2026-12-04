@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate decision HOK JAP guardian of MAL available without changing caller scope or effect order.
+HOK_refactor_decision_HOK_JAP_guardian_of_MAL_available = {
+	ENG = { NOT = { has_war_with = ROOT } }
+	MAL = { is_puppet_of = ENG }
+}

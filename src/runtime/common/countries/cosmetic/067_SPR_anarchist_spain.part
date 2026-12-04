@@ -1,0 +1,5 @@
+
+SPR_anarchist_spain = {
+	color = rgb { 204 0 0 }
+	color_ui = rgb { 35 35 35 }
+}

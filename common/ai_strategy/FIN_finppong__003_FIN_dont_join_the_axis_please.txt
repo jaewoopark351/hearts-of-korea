@@ -1,0 +1,27 @@
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+
+FIN_dont_join_the_axis_please = {
+	allowed = { original_tag = FIN }
+	enable = {
+		has_global_flag = fin_finnppong_option_enabled
+	}
+	
+	abort = { always = no }
+
+	ai_strategy = {
+		type = alliance
+		id = "GER"			
+		value = -10001
+	}
+	ai_strategy = {
+		type = alliance
+		id = "ITA"			
+		value = -10001
+	}
+	ai_strategy = {
+		type = alliance
+		id = "JAP"			
+		value = -10001
+	}
+}

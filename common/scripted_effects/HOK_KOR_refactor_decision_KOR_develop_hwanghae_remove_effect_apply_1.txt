@@ -1,0 +1,14 @@
+#20261203_kpopmodder: Separate decision KOR develop hwanghae remove effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_develop_hwanghae_remove_effect_apply_1 = {
+	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+	1083 = {
+		set_state_category = large_town
+		add_extra_state_shared_building_slots = 1
+	}
+	1091 = {
+		add_victory_points = {
+			province = 11915 
+			value = 1
+		}
+	}
+}

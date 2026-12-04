@@ -1,0 +1,516 @@
+
+
+# The Kwantung Army
+JAP_kwantung_army_decisions = {
+	
+	### MISSIONS ###
+	
+	# Kwantung Army Growing Impatient
+	JAP_kwantung_army_impatience = {
+
+		priority = 100
+
+		icon = GFX_decision_jap_conquer_china #GFX_decision_generic_ignite_civil_war
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = JAP.kwantung_army_timeout_time_var # 725, Should timeout about half a year after the historical Marco Polo Bridge Incident
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			hidden_trigger = {
+				original_tag = JAP
+				has_civil_war = no
+				is_subject = no 
+			}
+			NOT = { has_war_with = CHI }
+			NOT = {
+				has_completed_focus = JAP_subdue_the_kwantung_army
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+
+			IF = {
+				limit = {
+					OR = {
+						HBC = {
+							OR = {
+								controls_state = 608
+								controls_state = 614
+							}
+						}
+						XIC = {
+							OR = {
+								controls_state = 608
+								controls_state = 614
+							}
+						}
+						CHI = { #if CHI owns one of these states, they get the event
+							OR = {
+								controls_state = 608
+								controls_state = 614
+								controls_state = 743 
+							}
+						}
+					}	
+				}
+				CHI = {
+					country_event = {
+						id = china.1
+						days = 1
+						random_days = 3
+					}	
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					PRC = { #only fires the event for PRC if they control ALL of the states (to ensure that only one of them gets it, to avoid issues when one selects to turn over the states and the other doesn't)
+						AND = {
+							controls_state = 608
+							controls_state = 614
+						}
+					}
+				}
+				PRC = {
+					country_event = {
+						id = china.1
+						days = 1
+						random_days = 3
+					}	
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					SHX = { #only fires the event for SHX if they control ALL of the states (to ensure that only one of them gets it, to avoid issues when one selects to turn over the states and the other doesn't)
+						AND = {
+							controls_state = 608
+							controls_state = 614
+						}
+					}
+				}
+				SHX = {
+					country_event = {
+						id = china.1
+						days = 1
+						random_days = 3
+					}	
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					SND = { #only fires the event for SND if they control ALL of the states (to ensure that only one of them gets it, to avoid issues when one selects to turn over the states and the other doesn't)
+						AND = {
+							controls_state = 608
+							controls_state = 597
+							controls_state = 614
+						}
+					}
+				}
+				SND = {
+					country_event = {
+						id = china.1
+						days = 1
+						random_days = 3
+					}	
+				}
+			}
+			ELSE = {
+				608 = {
+					OWNER = {
+						country_event = {
+							id = china.1
+							days = 1
+							random_days = 3
+						}
+					}
+				}
+			}
+			add_named_threat = { threat = 2 name = JAP_intervene_in_china } # From threat = 1 to 2 due to no escalation tension
+
+			hidden_effect = {
+				set_country_flag = JAP_kwantung_army_went_in_on_china
+			}
+
+		}
+
+	}
+
+	# The Suiyuan Campaign
+	JAP_the_suiyuan_offensive_mission = {
+
+		priority = 100
+
+		icon = GFX_decision_generic_operation
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 56 # Historically went from October 1936 to 19 December 1936
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			original_tag = JAP
+			has_civil_war = no
+			is_subject = no 
+			NOT = { has_war_with = CHI }
+			has_war_with = SHX
+			has_subject = MEN
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+
+			custom_effect_tooltip = JAP_the_suiyuan_offensive_mission_tt
+
+			country_event = {
+				id = SEA_japan_foreign_policy.29
+				hours = 6
+			}	
+
+			hidden_effect = {
+				clr_country_flag = JAP_suiyuan_campaign_has_started_flag
+				set_country_flag = JAP_suiyuan_campaign_has_ended_flag
+			}
+
+		}
+
+	}
+
+	# Growing Unrest in the Shanghai Concession
+	JAP_growing_unrest_in_the_shanghai_concession = {
+
+		priority = 100
+
+		icon = GFX_decision_jap_conquer_china #GFX_decision_generic_ignite_civil_war
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 365
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			original_tag = JAP
+			has_civil_war = no
+			is_subject = no 
+			NOT = { has_war_with = CHI }
+			NOT = {
+				has_completed_focus = JAP_subdue_the_kwantung_army
+			}
+			613 = {
+				OWNER = {
+					is_literally_china = yes
+					NOT = {
+						is_ally_with = ROOT
+						has_war_with = ROOT # In case someone other than CHI owns this for example 
+					}
+				}
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+
+			IF = {
+				limit = {
+					CHI = { #if CHI owns the state, they get the event
+						controls_state = 613
+					}
+				}
+				CHI = {
+					country_event = {
+						id = SEA_japan_popup_events.19
+						days = 1
+						random_days = 3
+					}	
+				}
+			}
+			ELSE_IF = {
+				limit = {
+					PRC = {
+						controls_state = 613
+					}
+				}
+				PRC = {
+					country_event = {
+						id = SEA_japan_popup_events.19
+						days = 1
+						random_days = 3
+					}	
+				}
+			}
+			ELSE = {
+				613 = {
+					OWNER = {
+						country_event = {
+							id = SEA_japan_popup_events.19
+							days = 1
+							random_days = 3
+						}	
+					}
+				}
+			}
+			add_named_threat = { threat = 3 name = JAP_shanghai_ultimatum } 
+
+			hidden_effect = {
+				set_country_flag = JAP_post_marco_polo_event_triggered_flag 
+			}
+
+		}
+
+	}
+
+	### DECISIONS ###
+
+	# Strike Down [FROM.GetNameDef]
+	JAP_strike_down_chinese_warlord_decision  = {
+
+		priority = 10
+
+		icon = GFX_decision_border_war
+
+		target_root_trigger = { original_tag = JAP }
+
+		target_trigger = {
+			#Target is FROM
+			FROM = {
+				is_literally_china = yes
+				NOT = {
+					is_ally_with = ROOT
+					has_war_with = ROOT
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 50
+			modifier = {
+				factor = 0
+				FROM = {
+					any_allied_country = {
+						is_major = yes
+						NOT = {
+							has_war_with = ROOT
+						}
+					}
+				}
+			}
+		}
+	
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		visible = { 
+			OR = {
+				has_subject = RNG
+				has_subject = CHI
+				AND = {
+					has_completed_focus = JAP_subdue_the_kwantung_army
+					owns_state = 613 # Shanghai
+				}
+			}
+			has_completed_focus = JAP_reorganized_national_government
+			OR = {
+				has_government = neutrality
+				has_government = fascism
+			}
+		}
+	
+		available = {
+			
+		}
+
+		days_remove = 35
+
+		#days_re_enable = 70
+
+		cost = 30
+
+		#war_with_on_remove = FROM
+
+		cancel_trigger = {
+		}
+
+        cancel_effect = {
+        }
+
+		modifier = {
+		}
+
+		complete_effect = { 
+	
+
+		}
+
+		fire_only_once = yes
+
+		remove_effect = {
+
+			IF = {
+				limit = {
+					has_subject = RNG
+				}
+				FROM = {
+					every_core_state = {
+						add_claim_by = RNG
+					}
+				}
+				custom_effect_tooltip = generic_skip_one_line_tt
+			}
+
+			create_wargoal = {
+				type = annex_everything
+				target = FROM
+			}
+
+		}
+
+	}
+
+	# Launch an Offensive in [FROM.GetNameDef]
+	JAP_launch_an_offensive_in_chinese_state_decision  = {
+
+		priority = 5
+
+		icon = GFX_decision_border_war
+
+		highlight_states = {
+			highlight_states_trigger = {
+				state = FROM
+			}
+		}
+
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		state_target = yes
+
+		target_array = ROOT.JAP_strategic_offensives_targets_array
+
+	    target_trigger = {
+	        FROM = {
+	        	controller = {
+	        		is_literally_china = yes
+	        		has_war_with = ROOT
+	        	}
+	        	any_neighbor_state = {
+	        		is_controlled_by_ROOT_or_ally = yes
+	        	}
+	        }
+	    }
+	    on_map_mode = map_only
+
+		ai_will_do = {
+			base = 10
+		}
+
+		visible = { 
+			has_completed_focus = JAP_strategic_offensives
+			any_enemy_country = {
+				is_literally_china = yes
+			}
+		}
+	
+		available = {
+			NOT = {
+				has_country_flag = JAP_preparing_an_offensive_in_progress
+			}
+		}
+
+		custom_cost_trigger = {
+			command_power > 24.9
+		}
+		custom_cost_text = BRA_decision_cost_cangaceiro
+		
+		fire_only_once = yes
+
+		days_remove = 7
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -25
+				set_country_flag = { flag = JAP_preparing_an_offensive_in_progress value = 1 days = 8 }
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				OR = {
+					is_controlled_by = ROOT
+					controller = {
+						NOT = {
+							is_literally_china = yes
+							has_war_with = ROOT
+						}
+					}
+					NOT = {
+						any_neighbor_state = {
+							is_controlled_by_ROOT_or_ally = yes
+						}
+					}
+				}
+			}
+		}
+
+        cancel_effect = {
+        	add_command_power = 5
+        	hidden_effect = {
+        		clr_country_flag = JAP_preparing_an_offensive_in_progress
+        	}
+        }
+
+		modifier = {
+		}
+
+		remove_effect = {
+
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = JAP_chinese_offensive_military_offensive
+					days = 70
+					scope = JAP
+				}
+			}
+
+			hidden_effect = {
+				clr_country_flag = JAP_preparing_an_offensive_in_progress
+			}
+
+		}
+
+	}
+
+
+}

@@ -1,0 +1,5 @@
+
+POL_PEASANT = {
+	color = rgb { 62  180  61 }
+	color_ui = rgb { 62  180  61 }
+}

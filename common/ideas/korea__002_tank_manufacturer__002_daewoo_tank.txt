@@ -1,0 +1,25 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+	
+	# MILITARY
+
+	tank_manufacturer = { 
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		
+		daewoo_tank = {
+			picture = kor_daewoo
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { tank_manufacturer }
+		}
+	}
+}

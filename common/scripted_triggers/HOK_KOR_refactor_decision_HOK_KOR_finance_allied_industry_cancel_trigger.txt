@@ -1,0 +1,26 @@
+#20261203_kpopmodder: Separate decision HOK KOR finance allied industry cancel trigger without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_finance_allied_industry_cancel_trigger = {
+	OR = {
+		has_capitulated = yes
+		is_subject = yes
+		is_faction_leader = no
+		NOT = { has_government = democratic }
+		FROM = {
+			OR = {
+				exists = no
+				has_capitulated = yes
+				NOT = { is_in_faction_with = ROOT }
+				has_war_with = ROOT
+				NOT = { has_idea = HOK_KOR_customs_participant_idea }
+				#20260921_kpopmodder: Cancel a repeatable investment when the recipient no longer has a controlled core with construction space.
+				NOT = {
+					any_owned_state = {
+						is_core_of = PREV
+						is_fully_controlled_by = PREV
+						free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+					}
+				}
+			}
+		}
+	}
+}

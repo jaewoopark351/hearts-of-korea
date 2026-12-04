@@ -1,0 +1,38 @@
+
+
+# [FROM.GetNameDefCap] Merges with Us - event for MAN
+country_event = {
+	id = SEA_japan_foreign_policy.138
+	title = SEA_japan_foreign_policy.138.t
+	desc = SEA_japan_foreign_policy.138.desc
+	picture = GFX_report_event_japanese_officers
+	
+	is_triggered_only = yes
+
+	fire_only_once = no
+	
+	# [ROOT.GetLeader] will gain a good position in our government, so we see why they accepted
+	option = { 
+		name = SEA_japan_foreign_policy.138.a
+		
+		annex_country = {
+			target = FROM
+			transfer_troops = yes
+		}	
+			
+		every_state = {
+			limit = {
+				is_core_of = FROM
+			}
+			add_core_of = ROOT
+		}
+
+		FROM = {
+			clr_country_flag = MAN_is_seeking_to_annexing_us_flag
+		}
+
+		clr_global_flag = MAN_is_currently_seeking_to_merge_a_puppet_government_into_them_flag 
+
+	}
+
+}

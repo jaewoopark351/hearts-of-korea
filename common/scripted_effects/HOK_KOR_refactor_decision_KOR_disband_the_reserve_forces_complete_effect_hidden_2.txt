@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate decision KOR disband the reserve forces complete effect hidden 2 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_disband_the_reserve_forces_complete_effect_hidden_2 = {
+	delete_units = {
+		division_template = "Yugyeok-Yeodan"
+		disband = no #MP or weapons are not ours to take
+	}
+}

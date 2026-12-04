@@ -1,0 +1,6 @@
+
+
+PHI_hispanic_empire_tag_war = {
+	color = rgb { 255 191 0 }
+	color_ui = rgb { 232 174 0 }
+}

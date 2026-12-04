@@ -1,0 +1,19 @@
+
+
+#Chuvashia
+CHU = {
+	male = {
+		names = {
+			Akhtiyar Almanch Alyakki Arkash Artivan Atner Aytar Ekhim Entri Eskap Hunachi Iksak Ille Ilmush Iprakhim Iksej Itris Jurat Kalep Kepir Khalim Khuma Khunachi Kuprat Kurak Lukka Matvi Miket Mikulay Minever Paval Peter Sakit Savash Sherip Sitar Situlla Timay Ulentey Upa Urtem Vakrim Valem Velit Vesulla Yakhkha Yakhvar Yakkup Yisap Yukhma Yuman
+		}
+	}
+	female = {
+		names = {
+			Nadezhda Svetlana Veronika Olimpiada Irina Marina Lyudmila Emine
+ }
+	}
+	surnames = {
+		Cavash Elmen Fyodorov Pajtule Chapayev Husha Celepi Bichurin Yakovlev Volkov Husankaj Yut Youne Markov Yegorov Pavlov Aygi Nechayev Kokel Vitti Pilesh Ivanov Sheshpel Isayev Tuktash Serep Artemiev Malov Aygi Cantak Mitta Mranka Vasilyev Karyagin Nikolayev Chirkov Lozovaya Chumikov Ivanov Kalentyev Chuvashev Chavashaya
+	}
+	callsigns = {  }
+}

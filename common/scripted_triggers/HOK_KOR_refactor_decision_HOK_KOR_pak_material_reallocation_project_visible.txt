@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate decision HOK KOR pak material reallocation project visible without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_pak_material_reallocation_project_visible = {
+	has_completed_focus = KOR_park_heon_young_as_the_leader
+	has_completed_focus = HOK_KOR_pak_capacity_reviews
+}

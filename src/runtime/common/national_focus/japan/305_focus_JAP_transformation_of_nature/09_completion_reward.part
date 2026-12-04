@@ -1,0 +1,10 @@
+
+
+		completion_reward = {
+
+			#20261203_kpopmodder: Separate regional resource construction while retaining the visible unlock notice.
+			HOK_JAP_focus_develop_natural_resources = yes
+
+			unlock_decision_category_tooltip = prospect_for_resources
+			
+		}

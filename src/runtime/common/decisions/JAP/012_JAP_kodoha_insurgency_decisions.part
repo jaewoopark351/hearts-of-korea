@@ -1,0 +1,187 @@
+
+
+
+# The Imperial Way
+JAP_kodoha_insurgency_decisions = {
+	
+	### MISSIONS ###
+	
+	# Saburō Aizawa's Trial Ongoing
+	JAP_aizawa_trial_ongoing = {
+
+		priority = 100
+
+		icon = GFX_decision_generic_police_action 
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		visible = {
+			has_civil_war = no
+			has_government = neutrality
+			hidden_trigger = {
+				NOT = {
+					has_country_flag = JAP_aizawas_trial_over_flag
+					hidden_trigger = {
+						has_country_flag = JAP_1939_start_date_initiated
+					}
+				}
+			}
+		}
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 56 # Should timeout on Feb 25, so the coup d'etat can fire on the 26th
+
+		fire_only_once = yes
+
+		activation = {
+			original_tag = JAP
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+
+			country_event = {
+				id = SEA_japan.1
+				hours = 6
+			}	
+			custom_effect_tooltip = JAP_aizawa_trial_ongoing_tt
+
+		}
+
+	}
+
+	### DECISIONS ###
+
+	# Increase Security Around Takahashi Korekiyo
+	JAP_increase_takahashi_korekiyo_security_decision  = {
+
+		priority = 80
+
+		icon = GFX_decision_SWI_no_elected_president
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 100
+				OR = {
+					has_country_flag = JAP_AI_RANDOM_DEMOCRATIC
+					has_game_rule = {
+						rule = JAP_ai_behavior
+						option = DEMOCRATIC
+					}
+				}
+			}
+		}
+
+		allowed = {  
+		}
+
+		visible = { 
+			has_active_mission = JAP_aizawa_trial_ongoing # This is to make it dissappear afterwards
+			has_country_flag = JAP_can_now_save_advisors_flag
+		}
+
+		available = {
+			has_active_mission = JAP_aizawa_trial_ongoing # This is to show that it will dissappear afterwards
+		}
+
+		fire_only_once = yes
+
+		cost = 40
+
+		complete_effect = {
+
+			custom_effect_tooltip = JAP_increase_takahashi_korekiyo_security_decision_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_will_not_impact_focus_choices_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			show_ideas_tooltip = JAP_takahashi_korekiyo
+
+			hidden_effect = {
+				set_country_flag = JAP_korekiyo_protected_flag
+			}
+
+		}
+
+		remove_effect = {
+		}
+
+	}
+
+	# Increase Security Around Jōtarō Watanabe
+	JAP_increase_jotaro_watanabe_security_decision  = {
+
+		priority = 70
+
+		icon = GFX_decision_generic_belgian_colonial_helmet
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				add = 10
+				OR = {
+					has_country_flag = JAP_AI_RANDOM_DEMOCRATIC
+					has_game_rule = {
+						rule = JAP_ai_behavior
+						option = DEMOCRATIC
+					}
+				}
+			}
+		}
+
+		allowed = {  
+		}
+
+		visible = { 
+			has_active_mission = JAP_aizawa_trial_ongoing # This is to make it dissappear afterwards
+			has_country_flag = JAP_can_now_save_advisors_flag
+		}
+
+		available = {
+			has_active_mission = JAP_aizawa_trial_ongoing # This is to show that it will dissappear afterwards
+		}
+
+		fire_only_once = yes
+
+		cost = 40
+
+		complete_effect = {
+
+			custom_effect_tooltip = JAP_increase_jotaro_watanabe_security_decision_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_will_not_impact_focus_choices_tt
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			show_ideas_tooltip = JAP_jotaro_watanabe
+
+			hidden_effect = {
+				set_country_flag = JAP_watanabe_protected_flag
+			}
+
+		}
+
+		#modifier = {
+		#	command_power_gain = -0.2
+		#}
+
+		remove_effect = {
+		}
+
+	}
+
+}

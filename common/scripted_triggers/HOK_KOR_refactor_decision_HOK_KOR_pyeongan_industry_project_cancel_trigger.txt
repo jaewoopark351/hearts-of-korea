@@ -1,0 +1,13 @@
+#20261203_kpopmodder: Separate decision HOK KOR pyeongan industry project cancel trigger without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_pyeongan_industry_project_cancel_trigger = {
+	OR = {
+		has_capitulated = yes
+		527 = {
+			OR = {
+				NOT = { is_owned_by = ROOT }
+				NOT = { is_fully_controlled_by = ROOT }
+				NOT = { free_building_slots = { building = arms_factory size > 0 include_locked = yes } }
+			}
+		}
+	}
+}

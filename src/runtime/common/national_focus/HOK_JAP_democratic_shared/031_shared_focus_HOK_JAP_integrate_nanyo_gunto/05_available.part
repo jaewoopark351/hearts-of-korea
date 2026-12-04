@@ -1,0 +1,15 @@
+
+
+	available = {
+		has_government = democratic
+		any_state = {
+			OR = {
+				state = 647
+				state = 684
+				state = 633
+				state = 646
+				state = 648
+			}
+			is_owned_or_subject_trigger = yes
+		}
+	}

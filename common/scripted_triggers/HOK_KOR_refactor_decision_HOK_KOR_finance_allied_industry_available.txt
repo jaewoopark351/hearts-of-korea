@@ -1,0 +1,19 @@
+#20261203_kpopmodder: Separate decision HOK KOR finance allied industry available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_finance_allied_industry_available = {
+	has_government = democratic
+	has_capitulated = no
+	is_subject = no
+	is_faction_leader = yes
+	FROM = {
+		exists = yes
+		has_capitulated = no
+		is_in_faction_with = ROOT
+		NOT = { has_war_with = ROOT }
+		has_idea = HOK_KOR_customs_participant_idea
+		any_owned_state = {
+			is_core_of = PREV
+			is_fully_controlled_by = PREV
+			free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+		}
+	}
+}

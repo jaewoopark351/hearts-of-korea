@@ -1,0 +1,39 @@
+
+
+	#ROOT is new controller #FROM is old controller #FROM.FROM is state ID
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					original_tag = HOL
+					has_completed_focus = HOL_wilhelminism
+					FROM = {
+						original_tag = GER
+						has_government = fascism
+						has_civil_war = no
+					}
+					FROM.FROM = {
+						is_core_of = GER
+					}
+				}
+				FROM.FROM = { 
+					set_state_flag = HOL_german_states_kaiser
+				}
+				country_event = { id = mtg_netherlands.73 }
+			}
+			if = {
+				limit = {
+					FROM.FROM = {
+						OR = {
+							state = 7
+							state = 35
+							state = 36
+						}
+					}
+				}
+				FROM = {
+					set_country_flag = HOL_lost_starting_state
+				}
+			}
+		}
+	}

@@ -1,0 +1,24 @@
+
+
+intelligence_agency = {
+	
+	picture = GFX_intelligence_agency_logo_prc
+	names = { "Intelligence Department Central Military Commission" }
+	
+	default = {
+		is_literally_china = yes
+		NOT = {
+			original_tag = CHI
+			original_tag = PRC
+		}
+		has_government = communism
+	}
+	available = {
+		is_literally_china = yes
+		NOT = {
+			original_tag = CHI
+			original_tag = PRC
+		}
+		has_government = communism
+	}
+}

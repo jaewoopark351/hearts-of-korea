@@ -1,0 +1,17 @@
+
+MIS = {
+	male = {
+		names = {
+			Miskut Tairi Yul Kumi Waitna Matis Augusto Victor Trapp Manuel George Jonathan Oldman Rudel
+		}
+	}
+	female = {
+		names = {
+			Naranja Mairin Pus Dildil Lottie Myrna
+		}
+	}
+	surnames = {
+		Ulwa Sambu Tawira Sumu Sumo Mayangna Coco Waspuk Pispis Bocay Ulúa Matagalpa Cacaopera Misumalpan Sandino Moskitia Awastara Sukya Okuli Lasas Wren Calero Mosquitia
+	}
+	callsigns = { Mosquito Hurricane Lapta Kati Slilma Alwani Imyula Dusdawanka Lidawanka Rayakadawanka Sinslakadawanka Disangdawanka Rakidawan Lasadawanka Pruradawanka Buccaneer }
+}

@@ -1,0 +1,17 @@
+
+		NOR = {
+			minor = yes
+			history = NOR_GATHERING_STORM_DESC
+			ideology = democratic
+			version = base_game
+			ideas = {
+				NOR_complacent_cabinet_ns
+				NOR_the_hard_thirties_ns
+				NOR_anti_communist_sentiment_ns
+			}
+			focuses = {
+				NOR_continue_nygaardsvold_government
+				NOR_the_stumbling_storting
+				NOR_drobak_coastal_fort		
+			}
+		}

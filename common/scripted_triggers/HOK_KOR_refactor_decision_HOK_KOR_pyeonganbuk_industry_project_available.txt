@@ -1,0 +1,9 @@
+#20261203_kpopmodder: Separate decision HOK KOR pyeonganbuk industry project available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_pyeonganbuk_industry_project_available = {
+	has_capitulated = no
+	1089 = {
+		is_owned_by = ROOT
+		is_fully_controlled_by = ROOT
+		free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+	}
+}

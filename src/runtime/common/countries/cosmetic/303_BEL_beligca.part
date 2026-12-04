@@ -1,0 +1,6 @@
+
+
+BEL_beligca = {
+	color = rgb { 153 0 0 }
+	color_ui = rgb { 143 0 0 }
+}

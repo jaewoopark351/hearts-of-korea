@@ -1,0 +1,6 @@
+
+
+AFG_wazir_caliphate = {
+	color = rgb { 0 77 77 }
+	color_ui = rgb { 0 51 51 }
+}

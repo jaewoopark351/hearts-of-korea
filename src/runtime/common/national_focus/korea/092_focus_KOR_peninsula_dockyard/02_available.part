@@ -1,0 +1,12 @@
+
+		available = { 
+			KOR = { has_global_flag = kor_triumph_for_the_manchuria_flag }
+			527 = { is_controlled_by = ROOT }
+			1089 = { is_controlled_by = ROOT }
+			1083 = { is_controlled_by = ROOT }
+			1091 = { is_controlled_by = ROOT }
+			1031 = { is_controlled_by = ROOT }
+			1087 = { is_controlled_by = ROOT }
+			1082 = { is_controlled_by = ROOT }
+			1088 = { is_controlled_by = ROOT }
+		}

@@ -1,0 +1,3 @@
+	id = HOK_JAP_demand_sagaren
+	#20260909_kpopmodder: SOV가 state 655를 소유할 때만 요구하고 소멸·일본 소유 시 중점을 우회합니다.
+	icon = GFX_focus_JAP_demand_sagaren

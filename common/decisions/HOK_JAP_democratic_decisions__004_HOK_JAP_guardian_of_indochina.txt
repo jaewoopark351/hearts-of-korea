@@ -1,0 +1,21 @@
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+HOK_JAP_pacific_guardian = {
+
+
+	HOK_JAP_guardian_of_indochina = {
+		icon = jap_pacific_guardian
+
+		available = {
+			HOK_refactor_decision_HOK_JAP_guardian_of_indochina_available = yes
+		}
+
+		fire_only_once = yes
+		cost = 50
+		ai_will_do = { factor = 1 }
+
+		complete_effect = {
+			HOK_refactor_decision_HOK_JAP_guardian_of_indochina_complete_effect_apply_1 = yes
+
+		}
+	}
+}

@@ -1,0 +1,6 @@
+
+
+turkestan_united = {
+    color = rgb { 155 230 240 }
+    color_ui = rgb { 155 230 240 }
+}

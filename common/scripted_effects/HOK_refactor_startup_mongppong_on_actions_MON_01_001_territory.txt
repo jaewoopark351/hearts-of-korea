@@ -1,0 +1,20 @@
+#20261203_kpopmodder: Separate startup mongppong on actions MON 01 001 territory without changing caller scope or effect order.
+HOK_refactor_startup_mongppong_on_actions_MON_01_001_territory = {
+	annex_country = {
+		target = TAN
+		transfer_troops = no
+	}
+	annex_country = {
+		target = MEN
+		transfer_troops = no
+	}
+
+	transfer_state = 654
+	transfer_state = 621
+
+	612 = { add_core_of = MON remove_core_of = CHI remove_core_of = PRC remove_core_of = MEN }
+	611 = { add_core_of = MON remove_core_of = CHI remove_core_of = PRC remove_core_of = MEN }
+	621 = { add_core_of = MON remove_core_of = CHI remove_core_of = PRC remove_core_of = MEN remove_core_of = SHX }
+	329 = { add_core_of = MON remove_core_of = TAN remove_core_of = SOV }
+	654 = { add_core_of = MON remove_core_of = SOV remove_core_of = ALT }
+}

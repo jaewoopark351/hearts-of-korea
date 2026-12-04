@@ -1,0 +1,9 @@
+
+		
+		#relative_position_id = JAP_new_naval_estimates
+		#20260909_kpopmodder: HoK 분기 좌측 여백 확보를 위해 NCNS 바닐라 컴포넌트를 8열 이동합니다.
+		#20260909_kpopmodder: 상대좌표 시도 뒤 절대좌표 fallback으로 전환해도 1.19.2 원본 x 좌표를 유지합니다.
+		x = 27
+		y = 0
+
+		cost = 0

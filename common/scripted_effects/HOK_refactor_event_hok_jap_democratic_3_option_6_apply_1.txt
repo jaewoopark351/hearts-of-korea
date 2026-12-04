@@ -1,0 +1,15 @@
+#20261203_kpopmodder: Separate event hok jap democratic 3 option 6 apply 1 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_3_option_6_apply_1 = {
+	if = {
+		limit = { country_exists = MAN }
+		if = { limit = { has_character = JAP_hisaichi_terauchi } JAP_hisaichi_terauchi = { set_nationality = MAN } }
+		if = { limit = { has_character = JAP_shunroku_hata } JAP_shunroku_hata = { set_nationality = MAN } }
+		if = { limit = { has_character = JAP_kanji_ishiwara } JAP_kanji_ishiwara = { set_nationality = MAN } }
+		if = { limit = { has_character = JAP_naruhiko_higashikuni } JAP_naruhiko_higashikuni = { set_nationality = MAN } }
+		if = { limit = { has_character = JAP_seishiro_itagaki } JAP_seishiro_itagaki = { set_nationality = MAN } }
+		if = { limit = { has_character = JAP_hatazo_adachi } JAP_hatazo_adachi = { set_nationality = MAN } }
+		if = { limit = { has_character = JAP_sadao_araki } JAP_sadao_araki = { set_nationality = MAN } }
+		if = { limit = { has_character = JAP_kuniaki_koiso } JAP_kuniaki_koiso = { set_nationality = MAN } }
+		MAN = { country_event = { id = hok_jap_democratic.4 days = 1 } }
+	}
+}

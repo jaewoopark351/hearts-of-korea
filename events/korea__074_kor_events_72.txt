@@ -1,0 +1,31 @@
+
+
+##8th Presidential Election 1941(democratic KOR, when Kim Gu is leader and peace time)
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.72
+	title = kor_events.72.t
+	desc = kor_events.72.d
+	picture = GFX_report_event_K005
+
+	is_triggered_only = yes
+	
+	trigger = {
+		HOK_KOR_refactor_event_kor_events_72_trigger = yes
+	}
+	
+	option = { # Kim Gu
+		name = kor_events.72.a
+		ai_chance = {
+			factor = 10
+		}
+	}
+	option = { # Ahn Changho
+		name = kor_events.72.b
+		ai_chance = {
+			factor = 10
+		}
+		HOK_KOR_refactor_event_kor_events_72_option_8_apply_1 = yes
+
+	}
+}

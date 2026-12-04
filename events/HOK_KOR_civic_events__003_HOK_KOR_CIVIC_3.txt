@@ -1,0 +1,17 @@
+
+
+#20261011_kpopmodder: Recover only the investigated field and retain the shared procurement cooldown.
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = HOK_KOR_CIVIC.3
+	title = HOK_KOR_CIVIC.3.t
+	desc = HOK_KOR_CIVIC.3.d
+	picture = GFX_HOK_KOR_civic_event_fighters
+	is_triggered_only = yes
+	trigger = { HOK_KOR_refactor_event_HOK_KOR_CIVIC_3_trigger = yes }
+	immediate = {
+		HOK_KOR_refactor_event_HOK_KOR_CIVIC_3_immediate_apply_1 = yes
+
+	}
+	option = { name = HOK_KOR_CIVIC.3.a }
+}

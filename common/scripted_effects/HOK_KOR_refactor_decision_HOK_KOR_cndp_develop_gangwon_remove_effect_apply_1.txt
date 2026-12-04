@@ -1,0 +1,15 @@
+#20261203_kpopmodder: Separate decision HOK KOR cndp develop gangwon remove effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_cndp_develop_gangwon_remove_effect_apply_1 = {
+	if = {
+		limit = {
+			HOK_KOR_cndp_gangwon_territory_trigger = yes
+		}
+		1029 = {
+			if = { limit = { HOK_KOR_cndp_below_town_trigger = yes } set_state_category = town }
+			add_extra_state_shared_building_slots = 1
+			add_resource = { type = coal amount = 3 }
+			add_victory_points = { province = 1148 value = 1 }
+			set_state_flag = HOK_KOR_cndp_developed_v1
+		}
+	}
+}

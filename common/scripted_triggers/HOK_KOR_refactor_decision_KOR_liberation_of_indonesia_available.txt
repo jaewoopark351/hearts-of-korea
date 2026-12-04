@@ -1,0 +1,26 @@
+#20261203_kpopmodder: Separate decision KOR liberation of indonesia available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_liberation_of_indonesia_available = {
+	has_completed_focus = KOR_asian_independence_support
+	has_government = democratic
+	controls_state = 672
+	controls_state = 334
+	controls_state = 335
+	controls_state = 673
+	controls_state = 667
+	controls_state = 668
+	controls_state = 669
+	controls_state = 1022
+	controls_state = 1047
+	controls_state = 1048
+	controls_state = 1049
+	controls_state = 1050
+	controls_state = 1051
+	controls_state = 1052
+	controls_state = 1053
+	controls_state = 1054
+	controls_state = 1055
+	controls_state = 1056
+	controls_state = 1057
+	controls_state = 1058
+	controls_state = 738
+}

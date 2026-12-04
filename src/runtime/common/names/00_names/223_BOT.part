@@ -1,0 +1,15 @@
+
+BOT = {
+	male = {
+		names = {
+			Seretse Goitsebeng Maphiri Sekgoma Quett Ketumile Joni Ian Tebogo Dikgakgamatso
+		   }
+	}
+	female = {
+		names = { Barulaganye Dikeledi Goitsemedi Aizivaishe Akatendeka Zendaya Vimbo }
+	}
+	surnames = {
+		Khama Masire Mogae Segokgo
+	 }
+	callsigns = { }
+}

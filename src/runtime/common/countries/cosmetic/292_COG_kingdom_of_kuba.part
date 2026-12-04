@@ -1,0 +1,6 @@
+
+
+COG_kingdom_of_kuba = {
+	color = rgb { 204 153 0 }
+	color_ui = rgb { 102 77 0 }
+}

@@ -1,0 +1,6 @@
+
+
+FRA_VICHY = {
+	color = rgb { 80 168 181 }
+	color_ui = rgb {115 185 196 }
+}

@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate event HOK KOR CIVIC 11 option 7 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_HOK_KOR_CIVIC_11_option_7_apply_1 = {
+	add_political_power = -100
+	clr_country_flag = HOK_KOR_rocket_contract_active
+	remove_ideas = HOK_KOR_fast_rocket_procurement
+	set_country_flag = HOK_KOR_rocket_recovery_active
+	country_event = { id = HOK_KOR_CIVIC.13 days = 60 }
+}

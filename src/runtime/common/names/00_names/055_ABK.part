@@ -1,0 +1,19 @@
+
+
+#Abkhazia
+ABK = {
+	male = {
+		names = {
+			Abga Adamar Adgur Akhmat Akhra Akhrik Alkhas Almasbei Alyksandr Amza Arut Arutan Arzadin Astamur Astan Bagrat Batal Besik Beslan Daur Dawәt Dyrmit Dzamal Ebәrham Fardawas Gazia Gozar Gudisa Iurii Jemal Khasik Mamsər Nugzar Nuri Ovanes Satbei Sejəd Setrak Shuarakh Sokrat Temyr Uazha Valerii Vianor Yaozar Fazil Alexey Ali Rauf Nestor Sergei Hayreddin
+		}
+	}
+	female = {
+		names = {
+			Amra Asida Bashnukh Gunda
+ }
+	}
+	surnames = {
+		Iskandar Gogua Shinkuba Al-Kabir Bagapsh Orbay Pasha Lakoba Zhvaniya Krishtof Agniev Larionov Svanidze Akirtava Makarov Asribekov Srurua Amas Meladze Ladariya Agrba Bechvaya Baramiya Mgeladze Getiya Karchava Bgazhba Kobakhia Khintba Adeljba Khishba
+	}
+	callsigns = {  }
+}

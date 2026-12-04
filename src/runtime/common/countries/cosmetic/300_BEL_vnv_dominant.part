@@ -1,0 +1,6 @@
+
+
+BEL_vnv_dominant =  {
+	color = rgb { 255 204 0 }
+	color_ui = rgb { 179 143 0 }
+}

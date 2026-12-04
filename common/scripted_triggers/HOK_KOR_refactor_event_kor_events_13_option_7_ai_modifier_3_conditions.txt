@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate event kor events 13 option 7 ai modifier 3 conditions without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_13_option_7_ai_modifier_3_conditions = {
+	strength_ratio = {
+		tag = KOR
+		ratio > 10
+	}
+	is_in_faction = no
+}

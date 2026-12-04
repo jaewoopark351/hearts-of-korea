@@ -1,0 +1,114 @@
+#20261203_kpopmodder: Separate startup mongppong on actions MON 02 011 state economy without changing caller scope or effect order.
+HOK_refactor_startup_mongppong_on_actions_MON_02_011_state_economy = {
+	#MORE BUILDINGS AND BUILDING SLOTS AND POPULATIONS FOR MONGOLIA
+	330 = {
+		add_extra_state_shared_building_slots = 4
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+		add_building_construction = { type = fuel_silo level = 1 instant_build = yes }
+		add_manpower = 2000000
+		add_building_construction = { type = infrastructure level = 3 instant_build = yes }
+		add_resource = { type = steel amount = 15 }
+		add_resource = { type = chromium amount = 12 }
+		add_resource = { type = aluminium amount = 30 }
+		add_resource = { type = tungsten amount = 10 }
+	}
+	820 = {
+		add_extra_state_shared_building_slots = 6
+		add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+		add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+		add_manpower = 1500000
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+	}
+	329 = {
+		add_extra_state_shared_building_slots = 2
+		add_manpower = 100000
+		add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+	}
+	818 = {
+		add_extra_state_shared_building_slots = 3
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+		add_manpower = 100000
+		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+	}
+	654 = {
+		add_extra_state_shared_building_slots = 4
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		add_manpower = 100000
+		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+	}
+	817 = {
+		add_extra_state_shared_building_slots = 4
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		add_manpower = 100000
+		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+		add_resource = { type = steel amount = 15 }
+	}
+	819 = {
+		add_extra_state_shared_building_slots = 3
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+		add_manpower = 100000
+		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+	}
+	612 = {
+		add_extra_state_shared_building_slots = 3
+		add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+		add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+		add_manpower = 100000
+		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+	}
+	611 = {
+		add_extra_state_shared_building_slots = 6
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+		add_manpower = 100000
+		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+	}
+	621 = {
+		add_extra_state_shared_building_slots = 3
+		add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+		add_manpower = 100000
+		add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+	}
+
+
+	#MORE RAILWAY AND HUBS FOR MONGOLIA
+	#20261108_kpopmodder: Keep the same eight hubs in their actual parent states without changing the railway network.
+	330 = {
+		add_building_construction = { type = supply_node level = 1 province = 7799 instant_build = yes }	
+	}
+	818 = {
+		add_building_construction = { type = supply_node level = 1 province = 7843 instant_build = yes }
+	}
+	820 = {
+		add_building_construction = { type = supply_node level = 1 province = 7717 instant_build = yes }
+		add_building_construction = { type = supply_node level = 1 province = 7676 instant_build = yes }
+	}
+	819 = {
+		add_building_construction = { type = supply_node level = 1 province = 12557 instant_build = yes }
+	}
+	817 = {
+		add_building_construction = { type = supply_node level = 1 province = 12612 instant_build = yes }
+		add_building_construction = { type = supply_node level = 1 province = 12541 instant_build = yes }
+	}
+	621 = {
+		add_building_construction = { type = supply_node level = 1 province = 12609 instant_build = yes }
+	}
+	330 = {
+
+		build_railway = { level = 2 build_only_on_allied = no path = { 4801 7752 7749 12612 } start_province = 4801 target_province = 12612 }
+		build_railway = { level = 2 build_only_on_allied = no path = { 12612 4655 12448 11752 } start_province = 12612 target_province = 11752 }
+		build_railway = { level = 2 build_only_on_allied = no path = { 12612 10575 10647 12557 } start_province = 12612 target_province = 12557 }
+		build_railway = { level = 2 build_only_on_allied = no path = { 4801 12605 7717 } start_province = 4801 target_province = 7717 }
+		build_railway = { level = 2 build_only_on_allied = no path = { 12612 4856 1853 12609 } start_province = 12612 target_province = 12609 }
+		build_railway = { level = 2 build_only_on_allied = no path = { 4801 4732 7881 1725 12541 } start_province = 4801 target_province = 12541 }
+		build_railway = { level = 2 build_only_on_allied = no path = { 7717 7676 } start_province = 7717 target_province = 7676 }
+		build_railway = { level = 2 build_only_on_allied = no path = { 7676 1834 12579 10597 10627 } start_province = 7676 target_province = 10627 }
+		build_railway = { level = 2 build_only_on_allied = no path = { 10627 1676 12695 7843 } start_province = 10627 target_province = 7843 }
+		build_railway = { level = 2 build_only_on_allied = no path = { 10627 1877 1689 7799 } start_province = 10627 target_province = 7799 }
+		build_railway = { level = 2 build_only_on_allied = no path = { 7799 12544 12614 12541 } start_province = 7799 target_province = 12541 }
+	}
+}

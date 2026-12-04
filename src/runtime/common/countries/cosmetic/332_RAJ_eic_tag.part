@@ -1,0 +1,6 @@
+
+
+RAJ_eic_tag = {
+	color = rgb { 25 25 255 }
+	color_ui = rgb { 25 25 255  }	
+}

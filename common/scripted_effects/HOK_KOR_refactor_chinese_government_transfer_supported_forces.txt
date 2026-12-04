@@ -1,0 +1,19 @@
+#20261203_kpopmodder: Separate chinese government transfer supported forces without changing caller scope or effect order.
+HOK_KOR_refactor_chinese_government_transfer_supported_forces = {
+	every_possible_country = {
+		limit = {
+			has_country_flag = HOK_KOR_chinese_government_participant
+			check_variable = { var = HOK_KOR_chinese_government_share value = 0 compare = greater_than }
+		}
+		#20261119_kpopmodder: Apply the approved common share to every service and stockpile, skipping zero-support transfers.
+		transfer_units_fraction = {
+			target = event_target:HOK_KOR_chinese_democratic_government
+			size = var:HOK_KOR_chinese_government_share
+			army_ratio = var:HOK_KOR_chinese_government_share
+			stockpile_ratio = var:HOK_KOR_chinese_government_share
+			navy_ratio = var:HOK_KOR_chinese_government_share
+			air_ratio = var:HOK_KOR_chinese_government_share
+			keep_unit_leaders_trigger = { always = yes }
+		}
+	}
+}

@@ -1,0 +1,13 @@
+#20261203_kpopmodder: Separate decision HOK KOR cndp develop chungcheongbuk remove effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_cndp_develop_chungcheongbuk_remove_effect_apply_1 = {
+	if = {
+		limit = {
+			HOK_KOR_cndp_chungcheongbuk_territory_trigger = yes
+		}
+		1087 = {
+			add_extra_state_shared_building_slots = 1
+			add_victory_points = { province = 13446 value = 1 }
+			set_state_flag = HOK_KOR_cndp_developed_v1
+		}
+	}
+}

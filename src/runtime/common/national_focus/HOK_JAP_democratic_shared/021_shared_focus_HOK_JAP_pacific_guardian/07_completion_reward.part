@@ -1,0 +1,10 @@
+
+
+
+	completion_reward = {
+		set_rule = { can_declare_war_on_same_ideology = yes }
+		set_rule = { can_puppet = yes }
+		set_rule = { can_only_justify_war_on_threat_country = no }
+		unlock_decision_category_tooltip = HOK_JAP_pacific_guardian
+		hidden_effect = { news_event = { id = newsj.4 hours = 6 } }
+	}

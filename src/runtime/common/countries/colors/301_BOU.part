@@ -1,0 +1,6 @@
+
+
+BOU = {
+	color = rgb { 0 128 43 }
+	color_ui = rgb { 0 77 26 }
+}

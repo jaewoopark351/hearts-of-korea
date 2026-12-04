@@ -1,0 +1,6 @@
+
+
+FIN_red_finland = {
+	color = rgb { 254 26 63 } #Arrabiata Red :)
+	color_ui = rgb { 254 26 63 }
+}

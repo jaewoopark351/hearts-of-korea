@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision KOR assemble rokrf gyeonggi available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_assemble_rokrf_gyeonggi_available = {
+	525 = { is_controlled_by = ROOT }		#Gyeonggi
+}

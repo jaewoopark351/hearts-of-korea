@@ -1,0 +1,8 @@
+#20261203_kpopmodder: Separate event hok jap democratic 20 option 6 apply 1 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_20_option_6_apply_1 = {
+	create_wargoal = {
+		type = take_state_focus
+		target = SOV
+		generator = { 655 }
+	}
+}

@@ -1,0 +1,11 @@
+#20261203_kpopmodder: Separate decision HOK KOR pak new production lines project cancel trigger without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_pak_new_production_lines_project_cancel_trigger = {
+	OR = {
+		NOT = { original_tag = KOR }
+		NOT = { has_government = communism }
+		has_capitulated = yes
+		has_civil_war = yes
+		NOT = { has_completed_focus = KOR_park_heon_young_as_the_leader }
+		NOT = { has_completed_focus = HOK_KOR_pak_technical_delegates }
+	}
+}

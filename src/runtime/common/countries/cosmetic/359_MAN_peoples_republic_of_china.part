@@ -1,0 +1,6 @@
+
+
+MAN_peoples_republic_of_china = {
+	color = rgb { 199 18 18 }
+	color_ui = rgb { 110 9 9 }
+}

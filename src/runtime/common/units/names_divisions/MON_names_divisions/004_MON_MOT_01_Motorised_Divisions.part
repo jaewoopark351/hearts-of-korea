@@ -1,0 +1,33 @@
+
+
+MON_MOT_01 = 
+{
+	name = "Motorised Divisions"
+
+	for_countries = { MON }
+
+	can_use = { always = yes }
+
+	division_types = { "motorized" }
+
+	# Number reservation system will tie to another group.
+	link_numbering_with = { MON_INF_01 }
+
+	fallback_name = "%d-r Motortoi Morin Diviz"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%d-r Motortoi Morin Diviz" }
+		2 = { "%d-p Motortoi Morin Diviz" }
+		3 = { "%d-p Motortoi Morin Diviz" }
+		4 = { "%d-p Motortoi Morin Diviz" }
+		5 = { "%d-p Motortoi Morin Diviz" }
+		6 = { "%d-p Motortoi Morin Diviz" }
+		7 = { "%d-p Motortoi Morin Diviz" }
+		8 = { "%d-p Motortoi Morin Diviz" }
+		9 = { "%d-p Motortoi Morin Diviz" }
+		10 = { "%d-p Motortoi Morin Diviz" }
+	}
+}

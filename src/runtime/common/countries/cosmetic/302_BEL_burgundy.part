@@ -1,0 +1,6 @@
+
+
+BEL_burgundy = {
+	color = rgb { 128 0 32 }
+	color_ui = rgb { 118 0 22 }
+}

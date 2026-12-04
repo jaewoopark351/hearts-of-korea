@@ -1,0 +1,6 @@
+
+
+FIN_greater_kingdom_of_finland = { #Dark Purple
+	color = rgb { 90 38 106 }
+	color_ui = rgb { 90 38 106 }
+}

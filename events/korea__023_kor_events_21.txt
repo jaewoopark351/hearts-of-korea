@@ -1,0 +1,33 @@
+
+
+#GIM Teuleo arrived facist korea
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.21
+	title = kor_events.21.t
+	desc = kor_events.21.d
+	picture = GFX_report_event_kor_kimttler
+	
+	trigger = {
+		HOK_KOR_refactor_event_kor_events_21_trigger = yes
+	}
+	is_triggered_only = yes
+	
+	option = {	#fxxk him
+		name = kor_events.21.a
+		ai_chance = {
+			factor = 99
+		}
+	}
+	option = {	#welcome to Korea Mr.Gim!
+		name = kor_events.21.b
+		ai_chance = {
+			factor = 1
+		}
+		HOK_KOR_refactor_event_kor_events_21_option_8_apply_1 = yes
+
+		hidden_effect = {
+			set_global_flag = KOR_kimttler_become_leader_of_korea
+		}
+	}
+}

@@ -1,0 +1,3 @@
+
+		prerequisite = { focus = JAP_preemptive_war }
+		prerequisite = { focus = JAP_imperial_arsenals }

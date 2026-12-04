@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate civic gui action payment without changing caller scope or effect order.
+HOK_KOR_refactor_civic_gui_action_payment = {
+	add_political_power = -50
+}

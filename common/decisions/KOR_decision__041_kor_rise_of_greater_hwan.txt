@@ -1,0 +1,38 @@
+
+
+
+#20261203_kpopmodder: Keep one decision registration and delegate independent gates and effects.
+KOR_decision_greater_hwan_category = {
+
+
+	kor_rise_of_greater_hwan = {
+		icon = generic_form_nation
+	
+		allowed = { original_tag = KOR }
+	
+		available = {
+			HOK_KOR_refactor_decision_kor_rise_of_greater_hwan_available = yes
+		}
+	
+		visible = {
+			has_completed_focus = KOR_hwan_world_order
+		}
+	
+		fire_only_once = yes
+
+		complete_effect = {
+			set_cosmetic_tag = KOR_greater_Hwan_neutrality
+			hidden_effect = {
+				HOK_KOR_refactor_decision_kor_rise_of_greater_hwan_complete_effect_hidden_2 = yes
+			}
+		}
+	
+		ai_will_do = {
+			factor = 200
+			modifier = {
+				factor = 0
+				is_historical_focus_on = yes
+			}
+		}
+	}
+}

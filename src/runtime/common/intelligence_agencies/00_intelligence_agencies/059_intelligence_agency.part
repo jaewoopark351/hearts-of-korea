@@ -1,0 +1,14 @@
+
+
+intelligence_agency = {
+
+	picture = GFX_intelligence_agency_logo_RAJ_RAW
+	names = { "Research and Analysis Wing" } 
+	
+	default = { 
+		tag = RAJ 
+	} 
+	available = { 
+		original_tag = RAJ 
+	}
+}

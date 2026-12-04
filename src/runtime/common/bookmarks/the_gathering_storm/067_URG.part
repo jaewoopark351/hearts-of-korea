@@ -1,0 +1,16 @@
+
+		URG = {
+			minor = yes
+			history = URG_GATHERING_STORM_DESC
+			ideology = neutrality
+			required_dlc = { "Trial of Allegiance" }
+			version = trial_of_allegiance
+			ideas = {
+				idea_URG_low_amounts_of_external_debts
+			}
+			focuses = {
+				URG_terras_dictatorship
+				URG_blanco_victory
+				URG_legacy_of_batlle
+			}
+		}

@@ -1,0 +1,19 @@
+
+
+#US refuse our request
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.36
+	title = kor_events.36.t
+	desc = kor_events.36.d
+	picture = GFX_report_event_K003
+	
+	is_triggered_only = yes
+	
+	option = {	#no..
+		name = kor_events.36.a
+		ai_chance = {
+			factor = 10
+		}
+	}
+}

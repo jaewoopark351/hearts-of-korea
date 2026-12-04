@@ -1,0 +1,26 @@
+characters={
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+	
+	MON_random_general_7={
+		portraits = {
+			army = {
+				large = "GFX_Portrait_Asia_Generic_land_2"
+				small = "GFX_Portrait_Asia_Generic_land_2_small"
+			}
+		}
+		corps_commander={
+			traits = { cavalry_officer brilliant_strategist trait_reckless }
+			skill=3
+			attack_skill=2
+			defense_skill=3
+			planning_skill=3
+			logistics_skill=2
+			
+			visible = { 
+				has_global_flag = mon_hok_mongppong_enabled_flag 
+			}
+		}
+	}
+
+}

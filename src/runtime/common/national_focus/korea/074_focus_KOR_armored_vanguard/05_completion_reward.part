@@ -1,0 +1,8 @@
+
+		completion_reward = {
+		custom_effect_tooltip = KOR_armored_vanguard_tt
+			hidden_effect = {
+				#20261203_kpopmodder: Keep formation processing inside its existing hidden-effect boundary.
+				HOK_KOR_focus_form_armored_vanguard = yes
+			}
+		}

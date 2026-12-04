@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision HOK KOR finance allied industry target trigger without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_finance_allied_industry_target_trigger = {
+	FROM = { exists = yes NOT = { tag = KOR } } 
+}

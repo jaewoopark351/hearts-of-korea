@@ -1,0 +1,20 @@
+ideas = {
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+	country = { 
+#20261203_kpopmodder: Separate independent definitions while preserving IDs and ordered policy data.
+
+		
+		KOR_war_on_pacifism_idea = {
+			picture = FRA_scw_intervention_republicans_focus
+			allowed = {
+				always = no
+			}
+			
+			modifier = {
+				war_support_weekly = 0.01
+			}
+		}
+		
+		
+	}
+}

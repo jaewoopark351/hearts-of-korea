@@ -1,0 +1,15 @@
+
+		completion_reward = {
+			#20261031_kpopmodder: Announce the focus-gated company specialization while retaining normal MIO trait purchase.
+			if = {
+				limit = { has_dlc = "Arms Against Tyranny" }
+				mio:KOR_daewoo_tank_organization = { unlock_mio_trait_tooltip = HOK_KOR_mio_trait_daewoo_standardized_parts }
+				custom_effect_tooltip = HOK_KOR_mio_specialization_purchase_tt
+			}
+			add_ideas = KOR_expansion_army_officer_corps
+			custom_effect_tooltip = KOR_army_augmentation_tt
+			hidden_effect = {
+				#20261203_kpopmodder: Keep formation processing inside its existing hidden-effect boundary.
+				HOK_KOR_focus_form_army_reinforcements = yes
+			}				
+		}

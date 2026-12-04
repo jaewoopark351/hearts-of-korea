@@ -2000,49 +2000,8 @@ focus_tree = {
 			add_ideas = KOR_expansion_army_officer_corps
 			custom_effect_tooltip = KOR_army_augmentation_tt
 			hidden_effect = {
-				division_template = {
-					name = "FEBA-Bobyeong-Sadan"
-					priority = 1
-					division_names_group = KOR_INF_01
-					regiments = {
-						infantry = { x = 0 y = 0 }
-						infantry = { x = 0 y = 1 }
-						infantry = { x = 0 y = 2 }
-			
-	    	   		 	infantry = { x = 1 y = 0 }
-						infantry = { x = 1 y = 1 }
-						infantry = { x = 1 y = 2 }
-			
-	    	   		 	infantry = { x = 2 y = 0 }
-						infantry = { x = 2 y = 1 }
-						infantry = { x = 2 y = 2 }
-					}
-					support = {
-						recon = { x = 0 y = 0 }      		
-						artillery = { x = 0 y = 1 }
-						engineer = { x = 0 y = 2 }
-					}
-				}
-				random_owned_controlled_state = {
-					limit = { ROOT = { has_full_control_of_state = PREV } }
-					prioritize = { 835 }
-					create_unit = {
-						division = "division_template = \"FEBA-Bobyeong-Sadan\" start_experience_factor = 0.3" 
-						owner = KOR
-					}
-					create_unit = {
-						division = "division_template = \"FEBA-Bobyeong-Sadan\" start_experience_factor = 0.3" 
-						owner = KOR
-					}
-					create_unit = {
-						division = "division_template = \"FEBA-Bobyeong-Sadan\" start_experience_factor = 0.3" 
-						owner = KOR
-					}
-					create_unit = {
-						division = "division_template = \"FEBA-Bobyeong-Sadan\" start_experience_factor = 0.3" 
-						owner = KOR
-					}
-				}
+				#20261203_kpopmodder: Keep formation processing inside its existing hidden-effect boundary.
+				HOK_KOR_focus_form_army_reinforcements = yes
 			}				
 		}			
 	}
@@ -2070,45 +2029,8 @@ focus_tree = {
 			show_unit_leaders_tooltip = KOR_Gongsu_Kim			
 			custom_effect_tooltip = KOR_organization_rokasf_tt
 			hidden_effect = {
-				division_template = {
-					name = "Gongsu-Sadan"
-					priority = 2
-					division_names_group = KOR_PAR_01
-					regiments = {
-						paratrooper = { x = 0 y = 0 }
-						paratrooper = { x = 0 y = 1 }
-						paratrooper = { x = 0 y = 2 }
-			
-	    	   		 	paratrooper = { x = 1 y = 0 }
-						paratrooper = { x = 1 y = 1 }
-						paratrooper = { x = 1 y = 2 }
-			
-	    	   		 	paratrooper = { x = 2 y = 0 }
-						paratrooper = { x = 2 y = 1 }
-						paratrooper = { x = 2 y = 2 }
-					}
-					support = {
-						recon = { x = 0 y = 0 }      		
-						artillery = { x = 0 y = 1 }
-						engineer = { x = 0 y = 2 }
-					}
-				}
-				random_owned_controlled_state = {
-					limit = { ROOT = { has_full_control_of_state = PREV } }
-					prioritize = { 525 }#Gyeonggi
-					create_unit = {
-						division = "division_template = \"Gongsu-Sadan\" start_experience_factor = 0.3" 
-						owner = KOR
-					}
-					create_unit = {
-						division = "division_template = \"Gongsu-Sadan\" start_experience_factor = 0.3" 
-						owner = KOR
-					}
-					create_unit = {
-						division = "division_template = \"Gongsu-Sadan\" start_experience_factor = 0.3" 
-						owner = KOR
-					}
-				}			
+				#20261203_kpopmodder: Keep formation processing inside its existing hidden-effect boundary.
+				HOK_KOR_focus_form_airborne_divisions = yes
 			}
 			if = {
 				limit = {
@@ -2228,69 +2150,8 @@ focus_tree = {
 		completion_reward = {
 		custom_effect_tooltip = KOR_armored_vanguard_tt
 			hidden_effect = {
-				division_template = {
-					name = "Gigap-Sadan" 	
-					division_names_group = KOR_ARM_01
-	
-					regiments = {
-						medium_armor = { x = 0 y = 0 }		
-						medium_armor = { x = 0 y = 1 }		
-						medium_armor = { x = 1 y = 0 }		
-						medium_armor = { x = 1 y = 1 }		
-						motorized = { x = 2 y = 0 }			
-						motorized = { x = 2 y = 1 }
-						motorized = { x = 2 y = 2 }
-					}
-					support = {
-						recon = { x = 0 y = 0 }
-						engineer = { x = 0 y = 1 }
-					}
-				}
-				if = {
-					limit = {
-						has_dlc = "No Step Back"
-					}
-					create_equipment_variant = {
-						name = "K-1 Baekgom"
-						type = medium_tank_chassis_1
-						parent_version = 0
-						modules = {
-							main_armament_slot = tank_high_velocity_cannon
-							turret_type_slot = tank_medium_three_man_tank_turret
-							suspension_type_slot = tank_bogie_suspension
-							armor_type_slot = tank_welded_armor
-							engine_type_slot = tank_gasoline_engine
-							special_type_slot_1 = tank_radio_1
-							special_type_slot_2 = smoke_launchers
-						}
-						upgrades = {
-							tank_nsb_engine_upgrade = 6
-							tank_nsb_armor_upgrade = 3
-						}
-					}
-					capital_scope = {
-						create_unit = {
-							division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.7 force_equipment_variants = { medium_tank_chassis_1 = { creator = \"KOR\" version_name = \"K-1 Baekgom\"} }" 
-							owner = ROOT
-						}
-						create_unit = {
-							division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.7 force_equipment_variants = { medium_tank_chassis_1 = { creator = \"KOR\" version_name = \"K-1 Baekgom\"} }" 
-							owner = ROOT
-						}
-					}
-				}
-				else = {
-					capital_scope = {
-						create_unit = {
-							division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.7"
-							owner = ROOT
-						}
-						create_unit = {
-							division = "division_template = \"Gigap-Sadan\" start_experience_factor = 0.7"
-							owner = ROOT
-						}
-					}
-				}
+				#20261203_kpopmodder: Keep formation processing inside its existing hidden-effect boundary.
+				HOK_KOR_focus_form_armored_vanguard = yes
 			}
 		}
 	}
@@ -2561,45 +2422,8 @@ focus_tree = {
 				custom_effect_tooltip = HOK_KOR_unlock_nagasaki_port_raid_tt
 			}
 			hidden_effect = {
-				division_template = {
-					name = "Haebyeong-Sadan"
-					priority = 2
-					division_names_group = KOR_MAR_01
-					regiments = {
-						marine = { x = 0 y = 0 }
-						marine = { x = 0 y = 1 }
-						marine = { x = 0 y = 2 }
-			
-	    	   		 	marine = { x = 1 y = 0 }
-						marine = { x = 1 y = 1 }
-						marine = { x = 1 y = 2 }
-			
-	    	   		 	marine = { x = 2 y = 0 }
-						marine = { x = 2 y = 1 }
-						marine = { x = 2 y = 2 }
-					}
-					support = {
-						recon = { x = 0 y = 0 }      		
-						artillery = { x = 0 y = 1 }
-						engineer = { x = 0 y = 2 }
-					}
-				}
-				random_owned_controlled_state = {
-					limit = { ROOT = { has_full_control_of_state = PREV } }
-					prioritize = { 525 }#Gyeonggi
-					create_unit = {
-						division = "division_template = \"Haebyeong-Sadan\" start_experience_factor = 0.3" 
-						owner = KOR
-					}
-					create_unit = {
-						division = "division_template = \"Haebyeong-Sadan\" start_experience_factor = 0.3" 
-						owner = KOR
-					}
-					create_unit = {
-						division = "division_template = \"Haebyeong-Sadan\" start_experience_factor = 0.3" 
-						owner = KOR
-					}
-				}
+				#20261203_kpopmodder: Keep formation processing inside its existing hidden-effect boundary.
+				HOK_KOR_focus_form_marine_divisions = yes
 			}
 			if = {
 				limit = {
@@ -2742,153 +2566,8 @@ focus_tree = {
 			factor = 1
 		}
 		completion_reward = {
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				if = {
-					limit = {
-						KOR = { has_completed_focus = KOR_battleship_focus }
-					}
-					custom_effect_tooltip = KOR_fate_of_hms_tiger_BC_tt
-					create_equipment_variant = {
-						name = "Sejong the Great Class"
-						type = ship_hull_heavy_2
-						name_group = KOR_BB_HISTORICAL
-						parent_version = 0
-						modules = {
-							fixed_ship_battery_slot = ship_heavy_battery_2
-							fixed_ship_anti_air_slot = ship_anti_air_2
-							fixed_ship_fire_control_system_slot = ship_fire_control_system_1
-							fixed_ship_radar_slot = empty
-							fixed_ship_engine_slot = heavy_ship_engine_2
-							fixed_ship_secondaries_slot = ship_secondaries_2
-							fixed_ship_armor_slot = ship_armor_bb_2
-							front_1_custom_slot = ship_anti_air_2
-							mid_1_custom_slot = empty
-							mid_2_custom_slot = ship_secondaries_2
-							rear_1_custom_slot = ship_heavy_battery_2
-						}
-					}
-					add_equipment_production = {
-						equipment = {
-							type = ship_hull_heavy_2
-							creator = "KOR" 
-							version_name = "Sejong the Great Class"
-						}
-						requested_factories = 1
-						progress = 0.90
-						amount = 1
-					}
-					add_equipment_production = {
-						equipment = {
-							type = ship_hull_heavy_2
-							creator = "KOR" 
-							version_name = "Sejong the Great Class"
-						}
-						requested_factories = 1
-						progress = 0.35
-						amount = 1
-					}
-				}
-				if = {
-					limit = {
-						KOR = { has_completed_focus = KOR_carrier_focus }
-					}
-					custom_effect_tooltip = KOR_fate_of_hms_tiger_CV_tt
-					create_equipment_variant = {
-						name = "Baekdusan Class"
-						type = ship_hull_carrier_conversion_bb
-						name_group = KOR_CV_HISTORICAL
-						parent_version = 0
-						modules = {
-							fixed_ship_deck_slot_1 = ship_deck_space
-							fixed_ship_deck_slot_2 = ship_deck_space
-							fixed_ship_anti_air_slot = ship_anti_air_1
-							fixed_ship_radar_slot = empty
-							fixed_ship_engine_slot = carrier_ship_engine_2
-							fixed_ship_secondaries_slot = empty
-							mid_1_custom_slot = ship_deck_space
-						}
-					}
-					add_equipment_production = {
-						equipment = {
-							type = ship_hull_carrier_conversion_bb
-							creator = "KOR" 
-							version_name = "Baekdusan Class"
-						}
-						requested_factories = 1
-						progress = 0.80
-						amount = 1
-					}
-					add_equipment_production = {
-						equipment = {
-							type = ship_hull_carrier_conversion_bb
-							creator = "KOR" 
-							version_name = "Baekdusan Class"
-						}
-						requested_factories = 1
-						progress = 0.20
-						amount = 1
-					}
-				}
-				else = {
-					custom_effect_tooltip = KOR_fate_of_hms_tiger_tt
-				}
-			}
-			else = {
-				if = {
-					limit = {
-						KOR = { has_completed_focus = KOR_battleship_focus }
-					}
-					custom_effect_tooltip = KOR_fate_of_hms_tiger_BC_tt
-					add_equipment_production = {
-						equipment = {
-							type = battleship_2
-							creator = "KOR" 
-						}
-						requested_factories = 1
-						progress = 0.90
-						amount = 1
-					}
-					add_equipment_production = {
-						equipment = {
-							type = battleship_2
-							creator = "KOR" 
-						}
-						requested_factories = 1
-						progress = 0.35
-						amount = 1
-					}
-				}
-				if = {
-					limit = {
-						KOR = { has_completed_focus = KOR_carrier_focus }
-					}
-					custom_effect_tooltip = KOR_fate_of_hms_tiger_CV_tt
-					add_equipment_production = {
-						equipment = {
-							type = carrier_1
-							creator = "KOR" 
-						}
-						requested_factories = 1
-						progress = 0.80
-						amount = 1
-					}
-					add_equipment_production = {
-						equipment = {
-							type = carrier_1
-							creator = "KOR" 
-						}
-						requested_factories = 1
-						progress = 0.20
-						amount = 1
-					}
-				}
-				else = {
-					custom_effect_tooltip = KOR_fate_of_hms_tiger_tt
-				}
-			}
+			#20261203_kpopmodder: Separate ship production while preserving DLC branches and queue order.
+			HOK_KOR_focus_queue_capital_ship_program = yes
 		}
 	}
 	#Focus for commerce raiding
@@ -2970,146 +2649,8 @@ focus_tree = {
 		completion_reward = {
 			show_unit_leaders_tooltip = KOR_Jamsoo_Park
 			navy_experience = 25
-			if = {
-				limit = {
-					has_dlc = "Man the Guns"
-				}
-				add_equipment_production = {
-						equipment = {
-							type = ship_hull_submarine_1
-							creator = "KOR" 
-							version_name = "Type II-K Class"
-						}
-						requested_factories = 1
-						progress = 1.00
-						amount = 1
-				}
-				add_equipment_production = {
-						equipment = {
-							type = ship_hull_submarine_1
-							creator = "KOR" 
-							version_name = "Type II-K Class"
-						}
-						requested_factories = 1
-						progress = 1.00
-						amount = 1
-				}
-				add_equipment_production = {
-						equipment = {
-							type = ship_hull_submarine_1
-							creator = "KOR" 
-							version_name = "Type II-K Class"
-						}
-						requested_factories = 1
-						progress = 1.00
-						amount = 1
-				}
-				add_equipment_production = {
-						equipment = {
-							type = ship_hull_submarine_1
-							creator = "KOR" 
-							version_name = "Type II-K Class"
-						}
-						requested_factories = 1
-						progress = 1.00
-						amount = 1
-				}
-				add_equipment_production = {
-						equipment = {
-							type = ship_hull_submarine_1
-							creator = "KOR" 
-							version_name = "Type II-K Class"
-						}
-						requested_factories = 1
-						progress = 1.00
-						amount = 1
-				}
-				add_equipment_production = {
-						equipment = {
-							type = ship_hull_submarine_1
-							creator = "KOR" 
-							version_name = "Type II-K Class"
-						}
-						requested_factories = 1
-						progress = 1.00
-						amount = 1
-				}
-				add_equipment_production = {
-						equipment = {
-							type = ship_hull_submarine_1
-							creator = "KOR" 
-							version_name = "Type II-K Class"
-						}
-						requested_factories = 1
-						progress = 1.00
-						amount = 1
-				}
-			}
-			else = {
-				add_equipment_production = {
-					equipment = {
-						type = submarine_1
-						creator = "KOR" 
-					}
-					requested_factories = 1
-					progress = 1.00
-					amount = 1
-				}
-				add_equipment_production = {
-					equipment = {
-						type = submarine_1
-						creator = "KOR" 
-					}
-					requested_factories = 1
-					progress = 1.00
-					amount = 1
-				}
-				add_equipment_production = {
-					equipment = {
-						type = submarine_1
-						creator = "KOR" 
-					}
-					requested_factories = 1
-					progress = 1.00
-					amount = 1
-				}
-				add_equipment_production = {
-					equipment = {
-						type = submarine_1
-						creator = "KOR" 
-					}
-					requested_factories = 1
-					progress = 1.00
-					amount = 1
-				}
-				add_equipment_production = {
-					equipment = {
-						type = submarine_1
-						creator = "KOR" 
-					}
-					requested_factories = 1
-					progress = 1.00
-					amount = 1
-				}
-				add_equipment_production = {
-					equipment = {
-						type = submarine_1
-						creator = "KOR" 
-					}
-					requested_factories = 1
-					progress = 1.00
-					amount = 1
-				}
-				add_equipment_production = {
-					equipment = {
-						type = submarine_1
-						creator = "KOR" 
-					}
-					requested_factories = 1
-					progress = 1.00
-					amount = 1
-				}
-			}
+			#20261203_kpopmodder: Separate ship production while preserving DLC branches and queue order.
+			HOK_KOR_focus_queue_submarine_squadron = yes
 		}
 	}
 	#Focus for Vision 1950
@@ -3388,80 +2929,8 @@ focus_tree = {
 			factor = 1
 		}
 		completion_reward = {
-			# Gyeonggi
-			if = {
-				limit = {
-					controls_state = 525
-					525 = {
-						air_base < 9
-					}
-				}
-				525 = {
-					add_building_construction = {
-						type = air_base
-						level = 2
-						instant_build = yes
-					}
-				}
-			}
-
-			# Pyeongan
-			if = {
-				limit = {
-					controls_state = 527
-					controls_state = 1089
-					527 = {
-						air_base < 9
-					}
-				}
-				527 = {
-					add_building_construction = {
-						type = air_base
-						level = 2
-						instant_build = yes
-					}
-				}
-			}
-
-			# Gyeongsang
-			if = {
-				limit = {
-					controls_state = 1030
-					controls_state = 1086
-					1086 = {
-						air_base < 9
-					}
-				}
-				1086 = {
-					add_building_construction = {
-						type = air_base
-						level = 2
-						instant_build = yes
-					}
-				}
-			}
-
-			# Hamgyeong
-			if = {
-				limit = {
-					controls_state = 1028
-					controls_state = 1090
-				}
-				if = {
-					limit = {
-						1090 = {
-							air_base < 10
-						}
-					}
-					1090 = {
-						add_building_construction = {
-							type = air_base
-							level = 1
-							instant_build = yes
-						}
-					}
-				}
-			}
+			#20261203_kpopmodder: Separate regional air-base construction without changing control gates.
+			HOK_KOR_focus_expand_regional_air_bases = yes
 		}
 	}
 	#Focus for 1st air defense brigade
@@ -4846,61 +4315,8 @@ focus_tree = {
 			factor = 1
 		}
 		completion_reward = {
-			create_wargoal = {
-				target = "CHI"
-				type = puppet_wargoal_focus
-				expire = 0
-			}
-			if = {
-				limit = { 
-					GXC = { NOT = { has_government = communism } }
-				}
-				create_wargoal = {
-					target = "GXC"
-					type = puppet_wargoal_focus
-					expire = 0
-				}
-			}
-			if = {
-				limit = { 
-					YUN = { NOT = { has_government = communism } }
-				}
-				create_wargoal = {
-					target = "YUN"
-					type = puppet_wargoal_focus
-					expire = 0
-				}
-			}
-			if = {
-				limit = { 
-					XSM = { NOT = { has_government = communism } }
-				}
-				create_wargoal = {
-					target = "XSM"
-					type = puppet_wargoal_focus
-					expire = 0
-				}
-			}
-			if = {
-				limit = { 
-					SIK = { NOT = { has_government = communism } }
-				}
-				create_wargoal = {
-					target = "SIK"
-					type = puppet_wargoal_focus
-					expire = 0
-				}
-			}
-			if = {
-				limit = { 
-					SHX = { NOT = { has_government = communism } }
-				}
-				create_wargoal = {
-					target = "SHX"
-					type = puppet_wargoal_focus
-					expire = 0
-				}
-			}
+			#20261203_kpopmodder: Separate diplomatic target processing while retaining scope and order.
+			HOK_KOR_focus_grant_chinese_puppet_wargoals = yes
 		}
 	}
 	#Focus for attack the western imperialists
@@ -7249,115 +6665,8 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			if = {
-				limit = {
-					ENG = {
-						exists = yes
-						not = { has_war_with = ROOT }
-						not = { is_in_faction_with = ROOT }
-						not = { has_completed_focus = ENG_decolonization }
-					}
-				}
-				every_country = {
-					limit = {
-						OR = {
-							original_tag = ENG
-							is_subject_of = ENG
-						}
-					}
-					ROOT = {
-						create_wargoal = {
-							target = PREV
-							type = puppet_wargoal_focus
-							expire = 0
-						}
-					}
-				}
-			}
-			if = {
-				limit = {
-					ITA = {
-						exists = yes
-						not = { has_war_with = ROOT }
-						not = { is_in_faction_with = ROOT }
-						any_state = {
-							is_controlled_by = ITA
-							not = { is_core_of = ITA }
-						}
-					}
-				}
-				every_country = {
-					limit = {
-						OR = {
-							original_tag = ITA
-							is_subject_of = ITA
-						}
-					}
-					ROOT = {
-						create_wargoal = {
-							target = PREV
-							type = puppet_wargoal_focus
-							expire = 0
-						}
-					}
-				}
-			}
-			if = {
-				limit = {
-					FRA = {
-						exists = yes
-						not = { has_war_with = ROOT }
-						not = { is_in_faction_with = ROOT }
-						any_state = {
-							is_controlled_by = FRA
-							not = { is_core_of = FRA }
-						}
-					}
-				}
-				every_country = {
-					limit = {
-						OR = {
-							original_tag = FRA
-							is_subject_of = FRA
-						}
-					}
-					ROOT = {
-						create_wargoal = {
-							target = PREV
-							type = puppet_wargoal_focus
-							expire = 0
-						}
-					}
-				}
-			}
-			if = {
-				limit = {
-					GER = {
-						exists = yes
-						not = { has_war_with = ROOT }
-						not = { is_in_faction_with = ROOT }
-						any_state = {
-							is_controlled_by = GER
-							not = { is_core_of = GER }
-						}
-					}
-				}
-				every_country = {
-					limit = {
-						OR = {
-							original_tag = GER
-							is_subject_of = GER
-						}
-					}
-					ROOT = {
-						create_wargoal = {
-							target = PREV
-							type = puppet_wargoal_focus
-							expire = 0
-						}
-					}
-				}
-			}
+			#20261203_kpopmodder: Separate diplomatic target processing while retaining scope and order.
+			HOK_KOR_focus_grant_anti_colonial_wargoals = yes
 		}
 	}
 	#Focus for death to the fascists
@@ -7383,74 +6692,8 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			if = {
-				limit = {
-					GER = {
-						exists = yes
-						not = { has_war_with = ROOT }
-						not = { is_in_faction_with = ROOT }
-						has_government = fascism
-					}
-				}
-				ROOT = {
-					create_wargoal = {
-						target = GER
-						type = puppet_wargoal_focus
-						expire = 0
-					}
-				}
-			}
-			if = {
-				limit = {
-					ITA = {
-						exists = yes
-						not = { has_war_with = ROOT }
-						not = { is_in_faction_with = ROOT }
-						has_government = fascism
-					}
-				}
-				ROOT = {
-					create_wargoal = {
-						target = ITA
-						type = puppet_wargoal_focus
-						expire = 0
-					}
-				}
-			}
-			if = {
-				limit = {
-					FRA = {
-						exists = yes
-						not = { has_war_with = ROOT }
-						not = { is_in_faction_with = ROOT }
-						has_government = fascism
-					}
-				}
-				ROOT = {
-					create_wargoal = {
-						target = FRA
-						type = puppet_wargoal_focus
-						expire = 0
-					}
-				}
-			}
-			if = {
-				limit = {
-					ENG = {
-						exists = yes
-						not = { has_war_with = ROOT }
-						not = { is_in_faction_with = ROOT }
-						has_government = fascism
-					}
-				}
-				ROOT = {
-					create_wargoal = {
-						target = ENG
-						type = puppet_wargoal_focus
-						expire = 0
-					}
-				}
-			}
+			#20261203_kpopmodder: Separate diplomatic target processing while retaining scope and order.
+			HOK_KOR_focus_grant_anti_fascist_wargoals = yes
 		}
 	}
 	#Focus for end of the red plague
@@ -10229,49 +9472,8 @@ focus_tree = {
 		}
 		
 		completion_reward = {
-			set_technology = { penal_infantry = 1 popup = yes }
-				
-			division_template = {
-				name = "Hyeongbeol-Budae"
-				division_names_group = KOR_INF_02
-				
-				regiments = {
-					penal_battalion = { x = 0 y = 0 }
-					penal_battalion = { x = 0 y = 1 }
-					penal_battalion = { x = 0 y = 2 }
-					penal_battalion = { x = 1 y = 0 }
-					penal_battalion = { x = 1 y = 1 }
-					penal_battalion = { x = 1 y = 2 }
-					penal_battalion = { x = 2 y = 0 }
-					penal_battalion = { x = 2 y = 1 }
-					penal_battalion = { x = 2 y = 2 }
-				}
-			}
-			
-			random_owned_controlled_state = {
-				limit = { ROOT = { has_full_control_of_state = PREV } }
-				prioritize = { 525 } #Gyeonggi
-				create_unit = {
-					division = "name = \"Je 41 Jiphangyuyae-Jeontudan\" division_template = \"Hyeongbeol-Budae\" start_experience_factor = 0" 
-					owner = KOR
-				}
-				create_unit = {
-					division = "name = \"Je 42 Jiphangyuyae-Jeontudan\" division_template = \"Hyeongbeol-Budae\" start_experience_factor = 0" 
-					owner = KOR
-				}
-				create_unit = {
-					division = "name = \"Je 43 Jiphangyuyae-Jeontudan\" division_template = \"Hyeongbeol-Budae\" start_experience_factor = 0" 
-					owner = KOR
-				}
-				create_unit = {
-					division = "name = \"Je 44 Jiphangyuyae-Jeontudan\" division_template = \"Hyeongbeol-Budae\" start_experience_factor = 0" 
-					owner = KOR
-				}
-				create_unit = {
-					division = "name = \"Je 45 Jiphangyuyae-Jeontudan\" division_template = \"Hyeongbeol-Budae\" start_experience_factor = 0" 
-					owner = KOR
-				}
-			}
+			#20261203_kpopmodder: Separate penal-force formation from focus registration.
+			HOK_KOR_focus_form_penal_regions = yes
 		}
 	}
 	

@@ -1,0 +1,6 @@
+
+
+BUL_ff_bulgaria = {
+	color = rgb { 158  36  30 }
+	color_ui = rgb { 158  36  30 }
+}

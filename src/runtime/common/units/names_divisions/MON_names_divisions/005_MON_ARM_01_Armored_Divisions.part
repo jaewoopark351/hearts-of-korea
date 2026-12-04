@@ -1,0 +1,33 @@
+
+
+MON_ARM_01 = 
+{
+	name = "Armored Divisions"
+
+	for_countries = { MON }
+
+	can_use = { always = yes }
+
+	division_types = { "light_armor" "medium_armor" "heavy_armor" "modern_armor" }
+
+	# Number reservation system will tie to another group.
+	#link_numbering_with = { MON_INF_01 }
+
+	fallback_name = "%d-p Tankny Diviz"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%d-r Tankny Diviz" }
+		2 = { "%d-p Tankny Diviz" }
+		3 = { "%d-p Tankny Diviz" }
+		4 = { "%d-p Tankny Diviz" }
+		5 = { "%d-p Tankny Diviz" }
+		6 = { "%d-p Tankny Diviz" }
+		7 = { "%d-p Tankny Diviz" }
+		8 = { "%d-p Tankny Diviz" }
+		9 = { "%d-p Tankny Diviz" }
+		10 = { "%d-p Tankny Diviz" }
+	}
+}

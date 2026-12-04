@@ -1,0 +1,4 @@
+#20261203_kpopmodder: Separate decision KOR establish protectorate states of japan complete effect hidden 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_establish_protectorate_states_of_japan_complete_effect_hidden_1 = {
+	KOR = { set_global_flag = kor_superevent_globalflag_01 } 
+}

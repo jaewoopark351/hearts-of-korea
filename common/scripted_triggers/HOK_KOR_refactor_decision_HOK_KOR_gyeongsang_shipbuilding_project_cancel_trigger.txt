@@ -1,0 +1,14 @@
+#20261203_kpopmodder: Separate decision HOK KOR gyeongsang shipbuilding project cancel trigger without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_gyeongsang_shipbuilding_project_cancel_trigger = {
+	OR = {
+		has_capitulated = yes
+		1086 = {
+			OR = {
+				NOT = { is_owned_by = ROOT }
+				NOT = { is_fully_controlled_by = ROOT }
+				NOT = { is_coastal = yes }
+				NOT = { free_building_slots = { building = dockyard size > 0 include_locked = yes } }
+			}
+		}
+	}
+}

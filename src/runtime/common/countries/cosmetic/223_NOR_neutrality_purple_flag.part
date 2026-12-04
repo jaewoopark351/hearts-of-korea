@@ -1,0 +1,7 @@
+
+
+NOR_neutrality_purple_flag = {
+	color = rgb { 92 6 67 }
+	color_ui = rgb { 92 6 67 }
+
+}

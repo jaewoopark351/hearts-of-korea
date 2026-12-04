@@ -1,0 +1,33 @@
+
+
+MON_MTN_01 = 
+{
+	name = "Mountain Divisions"
+
+	for_countries = { MON }
+
+	can_use = { always = yes }
+
+	division_types = { "mountaineers" }
+
+	# Number reservation system will tie to another group.
+	link_numbering_with = { MON_INF_01 }
+
+	fallback_name = "%d-p Uulyn Yavgan Tsergiin Diviz"
+
+	# Names with numbers (only one number per entry). 
+	# It's okay to have gaps in numbering.
+	ordered =
+	{
+		1 = { "%d-r Uulyn Yavgan Tsergiin Diviz" }
+		2 = { "%d-p Uulyn Yavgan Tsergiin Diviz" }
+		3 = { "%d-p Uulyn Yavgan Tsergiin Diviz" }
+		4 = { "%d-p Uulyn Yavgan Tsergiin Diviz" }
+		5 = { "%d-p Uulyn Yavgan Tsergiin Diviz" }
+		6 = { "%d-p Uulyn Yavgan Tsergiin Diviz" }
+		7 = { "%d-p Uulyn Yavgan Tsergiin Diviz" }
+		8 = { "%d-p Uulyn Yavgan Tsergiin Diviz" }
+		9 = { "%d-p Uulyn Yavgan Tsergiin Diviz" }
+		10 = { "%d-p Uulyn Yavgan Tsergiin Diviz" }
+	}
+}

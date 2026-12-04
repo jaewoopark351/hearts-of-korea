@@ -1,0 +1,20 @@
+
+
+#Tanzania
+TZN = {
+	male = {
+		names = {
+			Benjamin Chief Daniel Dully Euphrase George Godfrey Hasheem Hukwe Imani Jakaya James Jayantilal Joseph Julius Juma Justinian Mangi Mizengo Mohammed Muhammed Mustafa Paul Reginald Thomas Tumi William Wilson
+		}
+	}
+	female = {
+		names = {
+			Anna Bi Bibi Flaviana Gertrude Judith Nakaaya Nancy Rose Saida
+		}
+	}
+	surnames = {
+		Abdulaziz Abdulla Akukweti Bomani Chande Dandu Hassanali Haule Karoli Kezilahabi Kidude Kikwete Kinyonga Lilanga Marealle Matata Mbibo Mbilinyi Meli Mengi Mhando Misiani Mkapa Mkwawa Mohammed Molekane Mongella Mwakikagile
+		Nyerere Pinda Rweyemamu Sanga Shija Sumari Sykes Thabeet Tibaijuka Zawose
+	}
+	callsigns = { }
+}

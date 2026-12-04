@@ -1,0 +1,14 @@
+
+
+#20261011_kpopmodder: Charge GUI actions exactly once; decisions pay their visible engine cost before calling the shared helper.
+#20261203_kpopmodder: Keep this stable helper contract in its own responsibility file.
+HOK_KOR_suppress_chaebol = {
+	custom_effect_tooltip = HOK_KOR_suppress_chaebol_tt
+	HOK_KOR_initialize_civic_system = yes
+	if = {
+		limit = { HOK_KOR_civic_action_available = yes check_variable = { HOK_KOR_chaebol_influence > 0 } }
+		HOK_KOR_refactor_civic_gui_action_payment = yes
+
+		hidden_effect = { HOK_KOR_apply_suppress_chaebol = yes }
+	}
+}

@@ -1,0 +1,6 @@
+
+
+TBE_third_bulgarian_empire_neutrality = {
+	color = rgb { 138 249 195 }
+	color_ui = rgb { 138 249 195 }
+}

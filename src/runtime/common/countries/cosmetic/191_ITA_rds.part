@@ -1,0 +1,6 @@
+
+
+ITA_rds = {
+	color = rgb { 10 150 90 }
+	color_ui = rgb { 10 150 90 }
+}

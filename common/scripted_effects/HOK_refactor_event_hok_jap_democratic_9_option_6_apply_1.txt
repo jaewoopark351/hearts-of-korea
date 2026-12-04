@@ -1,0 +1,13 @@
+#20261203_kpopmodder: Separate event hok jap democratic 9 option 6 apply 1 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_9_option_6_apply_1 = {
+	#20260909_kpopmodder: 현행 WTT 중국 지도자가 없으면 수신국 CHI 범위로 state 609를 반환합니다.
+	if = {
+		limit = { event_target:WTT_current_china_leader = { exists = yes } }
+		event_target:WTT_current_china_leader = { transfer_state = 609 }
+	}
+	else = { transfer_state = 609 }
+	if = {
+		limit = { country_exists = JAP }
+		JAP = { country_event = { id = hok_jap_democratic.10 days = 1 } }
+	}
+}

@@ -1,0 +1,9 @@
+#20261203_kpopmodder: Separate event kor events 13 option 6 ai modifier 4 conditions without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_13_option_6_ai_modifier_4_conditions = {
+	any_other_country = { #Puppets shouldn't cede territory
+		NOT = {
+			tag = KOR
+		}
+		has_subject = ROOT
+	}
+}

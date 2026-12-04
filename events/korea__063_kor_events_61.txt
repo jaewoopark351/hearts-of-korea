@@ -1,0 +1,28 @@
+
+
+##OFN securing the former commonwealth
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.61
+	title = kor_events.61.t
+	desc = kor_events.61.d
+	picture = GFX_report_event_generic_read_write
+	
+	is_triggered_only = yes
+	
+	option = { #accept
+		name = kor_events.61.a
+		ai_chance = {
+			factor = 100
+		}
+		HOK_KOR_refactor_event_kor_events_61_option_6_apply_1 = yes
+
+	}
+	
+	option = { #refuse
+		name = kor_events.61.b
+		ai_chance = {
+			factor = 0
+		}
+	}
+}

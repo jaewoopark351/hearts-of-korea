@@ -1,0 +1,16 @@
+
+		AFA = {
+			minor = yes
+			history = "AFA_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = by_blood_alone
+			required_dlc = { "By Blood Alone" }
+			ideas = {
+				bba_AFA_skilled_desert_warriors
+			}
+			focuses = {
+				HOA_strengthen_the_irregulars
+				HOA_crowning_of_the_negusa_nagast
+				HOA_proclaim_east-african_hegemony
+			}
+		}

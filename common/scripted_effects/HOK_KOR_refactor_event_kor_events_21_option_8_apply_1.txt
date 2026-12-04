@@ -1,0 +1,14 @@
+#20261203_kpopmodder: Separate event kor events 21 option 8 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_21_option_8_apply_1 = {
+	retire_country_leader = yes
+	create_country_leader = {
+		name = "Gim Teuleo"
+		picture = "gfx/leaders/KOR/Portrait_KOR_Teul_Eo_Kim.dds"
+		expire = "1965.1.1"
+		ideology = nazism
+		traits = {
+			dictator
+			dislikes_germany
+		}
+	}
+}

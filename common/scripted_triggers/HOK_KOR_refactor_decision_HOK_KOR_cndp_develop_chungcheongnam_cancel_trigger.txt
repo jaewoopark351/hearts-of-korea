@@ -1,0 +1,6 @@
+#20261203_kpopmodder: Separate decision HOK KOR cndp develop chungcheongnam cancel trigger without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_cndp_develop_chungcheongnam_cancel_trigger = {
+	OR = {
+		NOT = { HOK_KOR_cndp_chungcheongnam_territory_trigger = yes }
+	}
+}

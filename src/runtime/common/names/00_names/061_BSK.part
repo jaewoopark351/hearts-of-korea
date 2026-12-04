@@ -1,0 +1,19 @@
+
+
+#Bashkortostan
+BSK = {
+	male = {
+		names = {
+			Alisher Salawat Zeki Shaikhzanda Shagit Tagir Mustai Zagir Murtaza Azamat Ildar Ilshat Khasan Rinat Ruslan Ural Akhmat Aygiz Büre Fanur Gabidulla Gaysa Iskändär Makhmut Nil
+		}
+	}
+	female = {
+		names = {
+			Alina Lyasan Alfia Maryam Banat
+ }
+	}
+	surnames = {
+		Akhmetov Arslan Aslan Garayev Gizzatulla Ibragimov Karimov Khabirov Mustafin Sadykov Tagaev Togan Yulayev Babich Hudayberdin Kusimov Karim Ismagilov Rakhimov Utiashev Valeyev Morgenstern
+	}
+	callsigns = {  }
+}

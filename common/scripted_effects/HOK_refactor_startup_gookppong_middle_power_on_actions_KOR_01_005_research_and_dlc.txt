@@ -1,0 +1,16 @@
+#20261203_kpopmodder: Separate startup gookppong middle power on actions KOR 01 005 research and dlc without changing caller scope or effect order.
+HOK_refactor_startup_gookppong_middle_power_on_actions_KOR_01_005_research_and_dlc = {
+	if = {	#For LaR DLC Owner
+		limit = { has_dlc = "La Resistance" }
+		set_technology = {
+			armored_car1 = 1
+			popup = no
+		}
+	}
+
+	set_technology = {
+		tech_mountaineers = 1
+		infantry_weapons1 = 1
+		popup = no
+	}
+}

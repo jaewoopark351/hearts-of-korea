@@ -1,0 +1,13 @@
+#20261203_kpopmodder: Separate event kor events 57 option 6 apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_event_kor_events_57_option_6_apply_1 = {
+	every_other_country = {
+		limit = {
+			is_in_faction_with = FROM
+			NOT = { tag = FROM } #countries are in a faction with themselves
+			is_subject = no
+		}
+		country_event = kor_events.59
+	}
+
+	USA = { add_to_faction = FROM }
+}

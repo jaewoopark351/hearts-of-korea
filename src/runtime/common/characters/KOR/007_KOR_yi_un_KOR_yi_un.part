@@ -1,0 +1,21 @@
+
+
+	# Yi Un
+	KOR_yi_un = {
+		name = KOR_yi_un
+		portraits = {
+			civilian = {
+				large = GFX_portrait_KOR_yi_un
+				small = GFX_portrait_KOR_yi_un_civilian_small
+			}
+			army = {
+				small = GFX_portrait_KOR_yi_un_military_small
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			traits = { KOR_highness_yi_of_changdeokgung }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}

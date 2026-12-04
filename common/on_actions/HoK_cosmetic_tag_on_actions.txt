@@ -1,141 +1,58 @@
+#20261203_kpopmodder: Keep callback registration and scope switches while delegating scenario responsibilities.
 on_actions = {
 	#Japanese Korea
 	on_puppet = {
 		effect = {
-			if = {
-				limit = { 
-					AND = { 
-						TAG = KOR
-						is_subject_of = JAP
-					}
-				}
-				set_cosmetic_tag = KOR_JAP
-			}
+			HOK_refactor_cosmetic_subject_of_JAP = yes
 		}
 	}
 	on_release_as_puppet = {
 		effect = {
-			if = {
-				limit = { 
-					AND = { 
-						TAG = KOR
-						is_subject_of = JAP
-					}
-				}
-				set_cosmetic_tag = KOR_JAP
-			}
+			HOK_refactor_cosmetic_subject_of_JAP = yes
 		}
 	}
 	#Nationalist China Korea
 	on_puppet = {
 		effect = {
-			if = {
-				limit = { 
-					AND = { 
-						TAG = KOR
-						is_subject_of = CHI
-					}
-				}
-				set_cosmetic_tag = KOR_CHI
-			}
+			HOK_refactor_cosmetic_subject_of_CHI = yes
 		}
 	}
 	on_release_as_puppet = {
 		effect = {
-			if = {
-				limit = { 
-					AND = { 
-						TAG = KOR
-						is_subject_of = CHI
-					}
-				}
-				set_cosmetic_tag = KOR_CHI
-			}
+			HOK_refactor_cosmetic_subject_of_CHI = yes
 		}
 	}
 	#Communist China Korea
 	on_puppet = {
 		effect = {
-			if = {
-				limit = { 
-					AND = { 
-						TAG = KOR
-						is_subject_of = PRC
-					}
-				}
-				set_cosmetic_tag = KOR_PRC
-			}
+			HOK_refactor_cosmetic_subject_of_PRC = yes
 		}
 	}
 	on_release_as_puppet = {
 		effect = {
-			if = {
-				limit = { 
-					AND = { 
-						TAG = KOR
-						is_subject_of = PRC
-					}
-				}
-				set_cosmetic_tag = KOR_PRC
-			}
+			HOK_refactor_cosmetic_subject_of_PRC = yes
 		}
 	}
 	#German Reichskommissariat Korea
 	on_puppet = {
 		effect = {
-			if = {
-				limit = { 
-					AND = { 
-						TAG = KOR
-						is_subject_of = GER
-						GER = { has_government = fascism }
-					}
-				}
-				set_cosmetic_tag = KOR_reichskommissariat_fascism
-			}
+			HOK_refactor_cosmetic_subject_of_GER = yes
 		}
 	}
 	on_release_as_puppet = {
 		effect = {
-			if = {
-				limit = { 
-					AND = { 
-						TAG = KOR
-						is_subject_of = GER
-						GER = { has_government = fascism }
-					}
-				}
-				set_cosmetic_tag = KOR_reichskommissariat_fascism
-			}
+			HOK_refactor_cosmetic_subject_of_GER = yes
 		}
 	}
 	#Communist Soviet Korea
 	on_puppet = {
 		effect = {
-			if = {
-				limit = { 
-					AND = { 
-						TAG = KOR
-						is_subject_of = SOV
-						SOV = { has_government = communism }
-					}
-				}
-				set_cosmetic_tag = KOR_SOV_communism
-			}
+			HOK_refactor_cosmetic_subject_of_SOV = yes
 		}
 	}
 	on_release_as_puppet = {
 		effect = {
-			if = {
-				limit = { 
-					AND = { 
-						TAG = KOR
-						is_subject_of = SOV
-						SOV = { has_government = communism }
-					}
-				}
-				set_cosmetic_tag = KOR_SOV_communism
-			}
+			HOK_refactor_cosmetic_subject_of_SOV = yes
 		}
 	}
 }

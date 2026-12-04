@@ -1,0 +1,6 @@
+
+
+POR_empire = {
+	color = rgb { 128  160  15 }
+	color_ui = rgb { 19  83  180 }
+}

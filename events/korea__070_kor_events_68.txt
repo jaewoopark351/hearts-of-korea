@@ -1,0 +1,28 @@
+
+
+##expend OFN (for USA)
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+country_event = {
+	id = kor_events.68
+	title = kor_events.68.t
+	desc = kor_events.68.d
+	picture = GFX_report_event_generic_read_write
+
+	is_triggered_only = yes
+	
+	option = { #sure, why not?
+		name = kor_events.68.a
+		ai_chance = {
+			factor = 100
+		}
+		HOK_KOR_refactor_event_kor_events_68_option_6_apply_1 = yes
+
+	}
+	
+	option = {	#no.
+		name = kor_events.68.b
+		ai_chance = {
+			factor = 0
+		}
+	}
+}

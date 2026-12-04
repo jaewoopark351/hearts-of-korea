@@ -1,0 +1,9 @@
+#20261203_kpopmodder: Separate decision HOK KOR chungcheong industry project available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_chungcheong_industry_project_available = {
+	has_capitulated = no
+	1031 = {
+		is_owned_by = ROOT
+		is_fully_controlled_by = ROOT
+		free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+	}
+}

@@ -1,0 +1,6 @@
+
+
+NOR_cw_communism = {
+	color = rgb { 145 0 0 }
+	color_ui = rgb { 122 145 93 }
+}

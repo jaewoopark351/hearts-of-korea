@@ -1,0 +1,11 @@
+#20261203_kpopmodder: Separate decision kor triumph for the manchuria complete effect hidden 17 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_kor_triumph_for_the_manchuria_complete_effect_hidden_17 = {
+	set_global_flag = kor_triumph_for_the_manchuria_flag
+	transfer_state = 716
+	transfer_state = 328
+	transfer_state = 717
+	transfer_state = 714
+	transfer_state = 761
+	transfer_state = 715
+	#transfer_state = 610
+}

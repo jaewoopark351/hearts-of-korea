@@ -1,0 +1,13 @@
+#20261203_kpopmodder: Separate decision HOK KOR cndp develop hamgyeongnam remove effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_cndp_develop_hamgyeongnam_remove_effect_apply_1 = {
+	if = {
+		limit = {
+			HOK_KOR_cndp_hamgyeongnam_territory_trigger = yes
+			1028 = { HOK_KOR_cndp_hamgyeongnam_benefit_trigger = yes }
+		}
+		1028 = {
+			if = { limit = { HOK_KOR_cndp_below_town_trigger = yes } set_state_category = town }
+			set_state_flag = HOK_KOR_cndp_developed_v1
+		}
+	}
+}

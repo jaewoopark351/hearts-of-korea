@@ -1,0 +1,7 @@
+#20261203_kpopmodder: Separate civic sync civic reform policy spirit without changing caller scope or effect order.
+HOK_KOR_refactor_civic_sync_civic_reform_policy_spirit = {
+	if = {
+		limit = { has_country_flag = HOK_KOR_policy_civic_reform NOT = { has_country_flag = HOK_KOR_prosecutorial_takeover } }
+		if = { limit = { NOT = { has_idea = HOK_KOR_civic_reform } } add_ideas = HOK_KOR_civic_reform }
+	} else = { remove_ideas = HOK_KOR_civic_reform }
+}

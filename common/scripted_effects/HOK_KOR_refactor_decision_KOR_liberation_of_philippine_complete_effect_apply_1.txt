@@ -1,0 +1,61 @@
+#20261203_kpopmodder: Separate decision KOR liberation of philippine complete effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_liberation_of_philippine_complete_effect_apply_1 = {
+	if = {
+		limit = {
+			country_exists = PHI
+			NOT = { NOR = { has_government = democratic } }
+		}
+		hidden_effect = {
+			PHI = {
+				set_state_controller = 623
+				set_state_controller = 327
+				set_state_controller = 625
+				set_state_controller = 624
+				set_state_controller = 627
+				set_state_controller = 626
+				set_state_controller = 628
+				set_state_controller = 1025
+				set_state_controller = 1026
+				set_state_controller = 1027
+			}
+		}
+		PHI = {
+			start_civil_war = {
+				ideology = democratic
+				size = 1
+
+				transfer_state = 623
+				transfer_state = 327
+				transfer_state = 625
+				transfer_state = 624
+				transfer_state = 627
+				transfer_state = 626
+				transfer_state = 628
+				transfer_state = 1025
+				transfer_state = 1026
+				transfer_state = 1027
+				set_cosmetic_tag = PHI_free
+				KOR = {
+					puppet = PREV
+					set_autonomy = { target = PREV autonomy_state = autonomy_dominion }
+				}
+			}
+		}
+	}
+	else = {
+		PHI = {
+			transfer_state = 623
+			transfer_state = 327
+			transfer_state = 625
+			transfer_state = 624
+			transfer_state = 627
+			transfer_state = 626
+			transfer_state = 628
+			transfer_state = 1025
+			transfer_state = 1026
+			transfer_state = 1027
+			set_cosmetic_tag = PHI_free
+		}
+		set_autonomy = { target = PHI autonomy_state = autonomy_dominion }
+	}
+}

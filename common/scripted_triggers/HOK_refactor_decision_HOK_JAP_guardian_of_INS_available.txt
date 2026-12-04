@@ -1,0 +1,5 @@
+#20261203_kpopmodder: Separate decision HOK JAP guardian of INS available without changing caller scope or effect order.
+HOK_refactor_decision_HOK_JAP_guardian_of_INS_available = {
+	HOL = { NOT = { has_war_with = ROOT } }
+	"INS" = { is_puppet_of = HOL }
+}

@@ -1,0 +1,52 @@
+
+
+	completion_reward = {
+		if = {
+			limit = {
+				OR = {
+					#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+					AND = {
+						527 = { is_owned_and_controlled_by = ROOT }
+						1089 = { is_owned_and_controlled_by = ROOT }
+					}
+					525 = { is_owned_and_controlled_by = ROOT }
+				}
+			}
+			activate_mission_tooltip = CHI_release_korea
+		}
+		else = {
+			#20261107_kpopmodder: Preserve the existing controller anchor while expanding the territorial generator below.
+			527 = {
+				CONTROLLER = {
+					ROOT = {
+						create_wargoal = {
+							type = take_state_focus
+							target = PREV
+							expire = 0
+							#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+							generator = { 527 1089 }
+						}
+					}
+				}
+			}
+			#Don't give wargoal on same country twice
+			if = {
+				limit = {
+					NOT = { 525 = { CONTROLLER = { #20261107_kpopmodder: Keep the existing controller-identity anchor so the same country is not targeted twice.
+					controls_state = 527 } } }
+				}
+				525 = {
+					CONTROLLER = {
+						ROOT = {
+							create_wargoal = {
+								type = take_state_focus
+								target = PREV
+								expire = 0
+								generator = { 525 }
+							}
+						}
+					}
+				}
+			}
+		}
+	}

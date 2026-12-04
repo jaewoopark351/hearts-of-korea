@@ -1,0 +1,30 @@
+#20261203_kpopmodder: Separate decision HOK KOR finance allied industry remove effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_finance_allied_industry_remove_effect_apply_1 = {
+	if = {
+		limit = {
+			has_government = democratic
+			has_capitulated = no
+			is_subject = no
+			is_faction_leader = yes
+			FROM = {
+				exists = yes
+				has_capitulated = no
+				is_in_faction_with = ROOT
+				NOT = { has_war_with = ROOT }
+				has_idea = HOK_KOR_customs_participant_idea
+			}
+		}
+		FROM = {
+			random_owned_state = {
+				limit = {
+					is_core_of = PREV
+					is_fully_controlled_by = PREV
+					free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				PREV = { set_country_flag = HOK_KOR_industrial_project_completed }
+			}
+		}
+	}
+}

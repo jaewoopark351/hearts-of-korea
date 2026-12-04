@@ -1,0 +1,6 @@
+		id = JAP_occupy_east_timor
+		icon = GFX_focus_generic_attack_timor
+		#mutually_exclusive = { focus = JAP_sea_pressure_siam }
+		x = 0
+		y = 1
+		relative_position_id = JAP_strike_the_southern_road

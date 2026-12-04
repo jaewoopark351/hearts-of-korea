@@ -1,0 +1,6 @@
+
+
+FIN_confederated_finno_russian_republics = {
+	color = rgb { 255 231 71 } #Yellow
+	color_ui = rgb { 255 231 71 }
+}

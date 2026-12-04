@@ -1,0 +1,167 @@
+
+
+# The Burmah Oil Company's Oil Fields - for blowing up and repairing the Burmese oil fields 
+BRM_burmah_oils_oil_fields = {
+	
+	BRM_blow_up_the_oil_fields = {
+
+		icon = GFX_decision_generic_ignite_civil_war
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 288 
+			} 
+		}
+
+		allowed = { 
+			
+		}
+
+		visible = {
+				
+			288 = {
+				is_controlled_by_ROOT_or_subject = yes
+			}
+			
+			is_subject = no
+			has_capitulated = no
+
+			NOT = {
+				288 = {
+					has_dynamic_modifier = { modifier = BRM_blown_up_oil_fields }
+				}
+			}
+			
+		}
+
+		available = {
+			has_war = yes
+			288 = {
+				any_neighbor_state = {
+					controller = {
+						has_war_with = ROOT
+					}
+				}	
+			}	
+		}
+
+		cost = 25
+		
+		cancel_trigger = {
+			OR = {
+				has_war = no
+				288 = {
+					is_controlled_by_ROOT_or_subject = no
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				controls_state = 288
+				surrender_progress > 0.15
+				add = 150
+			}
+			modifier = {
+				any_subject_country = {
+					is_subject_of = ROOT
+					controls_state = 288
+					surrender_progress > 0.15
+				}
+				add = 150
+			}
+			modifier = {
+				288 = {
+					state_is_fully_controlled_by_ROOT_or_subject = no
+				}
+				add = 100
+			}
+		}
+
+		days_remove = 20
+
+		remove_effect = {
+
+			288 = {
+				add_dynamic_modifier = {
+					modifier = BRM_blown_up_oil_fields
+				}
+			}
+
+		}
+
+	}
+
+	BRM_repair_the_oil_fields = {
+
+		icon = GFX_decision_generic_construction
+
+		highlight_states = {
+			highlight_state_targets = {
+				state = 288 
+			} 
+		}
+
+		visible = {
+
+			288 = {
+				is_controlled_by_ROOT_or_subject = yes
+				has_dynamic_modifier = { modifier = BRM_blown_up_oil_fields }
+			}
+			
+			has_capitulated = no
+			is_subject = no 
+		}
+
+		modifier = {
+			civilian_factory_use = 10
+		}
+
+		available = {
+			num_of_civilian_factories_available_for_projects > 9
+		}
+
+		cost = 25
+
+		cancel_trigger = {
+			288 = {
+				is_controlled_by_ROOT_or_subject = no
+			}
+		}
+
+		ai_will_do = {
+			base = 0
+			modifier = {
+				controls_state = 288
+				has_war = no
+				add = 150
+			}
+			modifier = {
+				any_subject_country = {
+					is_subject_of = ROOT
+					controls_state = 288
+				}
+				has_war = no
+				add = 150
+			}
+			modifier = {
+				surrender_progress < 0.1
+				add = 50 
+			}
+		}
+
+		days_remove = 120
+
+		remove_effect = {
+
+			288 = {
+				remove_dynamic_modifier = {
+					modifier = BRM_blown_up_oil_fields
+				}
+			}
+
+		}
+	}
+
+}

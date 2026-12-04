@@ -1,0 +1,26 @@
+
+
+#Hawaii
+HAW = {
+	male = {
+		names = {
+			Kamehameha Ahe Aheahe Ailani Akamu Akela Bane Elta Etana Eusebui Haleigha Halia Haulani Hikialani Hilo Kaeo Kahawai Kahiau
+			Kahikilani Kahikina Kahili Kahil Kahoku Kaholo Kahoni Kaikane Kaimee Kaimi Kainoa Kupe Kalino Kalon Kanuha Kanoa Kaua Kapula
+			Kepler Koa Kimo Malo Makani Mele Mililani Moke Nainoa Nana Nani Aloha Kakae Kihanuilulumoku Kai
+		}
+	}
+	female = {
+		names = {
+			Alamea Alaula Alika Elikapeka Halia Iokina Iolana Kailani Kalea Kamaile Kamea Kanoa Kawena Keala Keola Keona Kiele Kina
+			Kinipela Konane Lahela Lanai Lani Leiko Leilani Liliha Lilo Luana Mahina Maile Makana Makelina Malana Maleah Malia Mana
+			Miliani Moana Nalanie Napua Noelani Nohealani Okalani Onaona Palila Pilialoha Ulani
+		}
+	}
+	surnames = {
+			Aalona Ahulani Ainalani Akeakamai Alani Aluala Alealani Alohilani Anakalia Anuenue "'Ehukai" "'Ewalani" "Ha'aheo" Heleakala
+			Hanalei Hanohano "Hau'oli" "Hi'iaka" "Ho'okano" Hualani Ikepela "Ka'aukai" Kahananui Kaheleha Kaikea Kainalu Kalauokalani
+			Kaleoikaika Kamehu "Kameha'o" Kamehameha Kawaiola Kehaulani Kelupaina Keonoana Lanakila Lehuanani Lokelani Lono
+			Makaleka Makikonu Mauna Momilani Nohealani Polola Po'okela Sanoe Ualani Uluwehi Wailani Waipuna Pili
+	}
+	callsigns = { }
+}

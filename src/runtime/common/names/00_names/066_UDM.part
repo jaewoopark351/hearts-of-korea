@@ -1,0 +1,19 @@
+
+
+#Udmurtia
+UDM = {
+	male = {
+		names = {
+			Istopka Mikvor Mitrok Besermyan Pyotr Vladimir Kuzebay Alexandr Stepan Vasily Derenik Grigory Mark Suren Boris Dmitry Anatoly Georgy Igor Nikolay
+		}
+	}
+	female = {
+		names = {
+			Abzyan Ochin Odoka Opoch Paladdya Takyan
+ }
+	}
+	surnames = {
+		Blinov Blok Gerd Razin Solovyov Vos Ziyastinov Baryshnikov Fomin Sulimov Apresyan Yegorov Temkin Akopyan Berman Shlenov Kisilyev Lysov Chekinov Suetin Kidin Marisov Udmursov Chuvashinov Skulkov Grischenko Sapozhnikov
+	}
+	callsigns = {  }
+}

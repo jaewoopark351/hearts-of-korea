@@ -1,0 +1,5 @@
+
+PHI = {
+	color = rgb { 0 40 195 }
+	color_ui = rgb { 0 40 195 }
+}

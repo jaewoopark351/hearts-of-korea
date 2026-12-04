@@ -1,0 +1,6 @@
+
+
+ARG_soviet_aligned_communism = {
+	color = rgb { 99 00 00 }
+	color_ui = rgb { 99 00 00 }
+}

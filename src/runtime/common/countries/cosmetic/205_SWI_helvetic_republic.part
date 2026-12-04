@@ -1,0 +1,6 @@
+
+
+SWI_helvetic_republic = {
+	color = rgb { 0 54 163 }
+	color_ui = rgb { 140 140 140 }
+}

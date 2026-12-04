@@ -1,0 +1,6 @@
+
+
+LIVONIA = {
+	color = rgb { 110 80 168 }
+	color_ui = rgb { 110 80 168 }
+}

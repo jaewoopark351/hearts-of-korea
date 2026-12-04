@@ -1,0 +1,6 @@
+
+
+SWI_alpine_democratic = {
+	color = rgb{ 220 220 255 }
+	color_ui = rgb { 255 255 255 }
+}

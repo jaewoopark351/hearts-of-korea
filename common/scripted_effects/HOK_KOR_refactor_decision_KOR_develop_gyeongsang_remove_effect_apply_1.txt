@@ -1,0 +1,22 @@
+#20261203_kpopmodder: Separate decision KOR develop gyeongsang remove effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_KOR_develop_gyeongsang_remove_effect_apply_1 = {
+	#20261107_kpopmodder: Preserve the old Korean region across its split successors.
+	1030 = {
+		set_state_category = city
+		add_extra_state_shared_building_slots = 1
+		add_victory_points = {
+			province = 7121 
+			value = 1
+		}
+	}
+	1086 = {
+		add_victory_points = {
+			province = 12060 
+			value = 1
+		}
+		add_victory_points = {
+			province = 13435
+			value = 1
+		}
+	}
+}

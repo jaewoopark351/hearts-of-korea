@@ -1,0 +1,13 @@
+#20261203_kpopmodder: Separate decision HOK KOR restore civilian mandate remove effect apply 1 without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_restore_civilian_mandate_remove_effect_apply_1 = {
+	clr_country_flag = HOK_KOR_civilian_restoration_active
+	clr_country_flag = HOK_KOR_prosecutorial_takeover
+	clr_country_flag = HOK_KOR_civic_reform_pressure
+	remove_ideas = HOK_KOR_prosecutorial_takeover_idea
+	add_to_variable = { HOK_KOR_institutional_capture = -30 tooltip = HOK_KOR_institutional_capture_change_tt }
+	add_to_variable = { HOK_KOR_procurement_corruption = -10 tooltip = HOK_KOR_procurement_corruption_change_tt }
+	add_stability = 0.05
+	set_country_flag = { flag = HOK_KOR_prosecutor_crisis_cooldown value = 1 days = 365 }
+	HOK_KOR_sync_civic_state = yes
+	country_event = { id = HOK_KOR_CIVIC.23 days = 1 }
+}

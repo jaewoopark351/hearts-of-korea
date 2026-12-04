@@ -1,0 +1,15 @@
+#20261203_kpopmodder: Separate decision HOK KOR pak current output project available without changing caller scope or effect order.
+HOK_KOR_refactor_decision_HOK_KOR_pak_current_output_project_available = {
+	original_tag = KOR
+	has_government = communism
+	has_capitulated = no
+	has_civil_war = no
+	custom_trigger_tooltip = {
+		tooltip = HOK_KOR_communist_policy_no_active_project_tt
+		NOT = { has_country_flag = HOK_KOR_communist_policy_project_active }
+	}
+	custom_trigger_tooltip = {
+		tooltip = HOK_KOR_communist_policy_cooldown_finished_tt
+		NOT = { has_country_flag = HOK_KOR_communist_policy_project_cooldown }
+	}
+}

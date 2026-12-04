@@ -1,0 +1,6 @@
+
+
+ICE_personal_union = {
+	color = rgb { 153 116 93 }
+	color_ui = rgb { 199 151 121 }
+}

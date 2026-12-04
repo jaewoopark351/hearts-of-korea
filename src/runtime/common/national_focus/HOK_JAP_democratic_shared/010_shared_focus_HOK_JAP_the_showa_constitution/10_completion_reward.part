@@ -1,0 +1,14 @@
+
+	completion_reward = {
+		hidden_effect = {
+			JAP_tetsu_katayama = {
+				promote_character = { ideology = liberalism }
+			}
+		}
+
+		add_ideas = HOK_JAP_democratic_hirohito_hok
+
+		hidden_effect = {
+			news_event = { id = newsj.3 hours = 6 }
+		}
+	}

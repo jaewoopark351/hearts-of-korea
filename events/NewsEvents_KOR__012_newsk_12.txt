@@ -1,0 +1,31 @@
+
+
+#Vision 1950 Complete
+#20261203_kpopmodder: Register one stable event and delegate independent conditions and option effects.
+news_event = {
+	id = newsk.12
+	title = newsk.12.title
+	desc = newsk.12.desc
+	picture = GFX_newsk_event_008
+	
+	major = yes
+	
+	is_triggered_only = yes
+	
+	mean_time_to_happen = {
+		days = 1
+	}
+	
+	option = {
+		name = newsk.12.a
+		trigger = {
+			HOK_KOR_refactor_event_newsk_12_option_8_option_gate = yes
+		}
+	}
+	option = {
+		name = newsk.12.b
+		trigger = {
+			tag = KOR
+		}
+	}	
+}

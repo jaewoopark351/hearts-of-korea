@@ -1,0 +1,1585 @@
+
+
+# The People's Republic
+JAP_the_peoples_state_decisions = {
+	
+	# Secure Control of STATE 
+	JAP_secure_control_from_army_decision = {
+		icon = GFX_decision_generic_civil_support
+	
+		allowed = {
+		}
+		
+		visible = {
+			has_completed_focus = JAP_okadas_military_purge_speech
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+			any_owned_state = {
+				has_dynamic_modifier = {
+					modifier = JAP_state_under_army_control
+				}	
+			}
+		}
+
+		ai_will_do = {
+			base = 75
+			modifier = {
+				factor = 0
+				NOT = {
+					FROM = {
+						any_neighbor_state = {
+							has_dynamic_modifier = {
+								modifier = JAP_state_under_rebel_control
+							}	
+						}
+					}
+				}
+			}
+		}
+		
+		available = {
+		}
+
+		state_target = any_owned_state
+	    
+	    target_trigger = {
+	        FROM = {
+	        	has_dynamic_modifier = {
+	        		modifier = JAP_state_under_army_control
+	        	}	
+	        	NOT = {
+	        		state = 531 # Osaka is secured by the army faster than you could, so not worth potentially wasting pp on 
+	        	}
+	        }
+	    }
+	    on_map_mode = map_only
+
+	    cost = JAP_democratic_state_flipping_cost_cost	
+
+		fire_only_once = yes # Can only be done once per state
+
+		days_remove = 42 # Should be quite slow, you shouldn't have more than half of the home islands states by the cw unless doign focuses that give some for free etc 
+
+		modifier = {
+			
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			custom_effect_tooltip = JAP_democratic_state_flipping_cost_cost_increase_tt
+			add_to_variable = {
+				var = JAP_democratic_state_flipping_cost_cost
+				value = 15
+			}	
+		}
+
+		remove_effect = {
+			FROM = {
+				remove_dynamic_modifier = {
+					modifier = JAP_state_under_army_control
+				}	
+				add_dynamic_modifier = {
+					modifier = JAP_state_under_rebel_control
+				}	
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				NOT = { 
+					is_controlled_by = ROOT 
+					has_dynamic_modifier = {
+						modifier = JAP_state_under_army_control
+					}
+				}
+			}
+		}
+
+		cancel_effect = {
+		}
+
+	}
+
+	# Sway General Loyalty
+	JAP_sway_general_loyalty_decision = {
+
+		icon = GFX_decision_generic_army_support
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+		}
+
+		cost = 25
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 100
+		}
+
+		days_remove = 21
+
+		modifier = {
+			
+		}
+
+		visible = {
+			has_completed_focus = JAP_bribe_generals
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			
+		}
+
+		remove_effect = {
+			random_army_leader = {
+				limit = {
+					has_trait = JAP_IJA_loyalist
+					NOT = { 
+						has_trait = JAP_government_supporter 
+						has_trait = JAP_communist_sympathizer 
+					}
+					NOT = { has_character_flag = JAP_do_not_align_me_flag }
+				}
+				add_trait = {
+					trait = JAP_government_supporter
+				}	
+				remove_trait = {
+					trait = JAP_IJA_loyalist
+				}
+				set_unit_leader_flag = JAP_swayed_leader_loyalty_flag
+			}
+			
+		}
+
+	}
+
+	# Sway Admiral Loyalty
+	JAP_sway_admiral_loyalty_decision = {
+
+		icon = GFX_decision_SWE_set_navy_budget
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+		}
+
+		cost = 25
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 100
+		}
+
+		days_remove = 21
+
+		modifier = {
+			
+		}
+
+		visible = {
+			has_completed_focus = JAP_bribe_generals
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			
+		}
+
+		remove_effect = {
+			random_navy_leader = {
+				limit = {
+					has_trait = JAP_IJA_loyalist
+					NOT = { 
+						has_trait = JAP_government_supporter 
+						has_trait = JAP_communist_sympathizer 
+					}
+					NOT = { has_character_flag = JAP_do_not_align_me_flag }
+				}
+				add_trait = {
+					trait = JAP_government_supporter
+				}	
+				remove_trait = {
+					trait = JAP_IJA_loyalist
+				}
+				set_unit_leader_flag = JAP_swayed_leader_loyalty_flag
+			}
+			
+		}
+
+	}
+
+	# Hold a Speech in the Imperial Diet
+	JAP_hold_speech_in_the_imperial_diet_decision = {
+
+		icon = GFX_decision_generic_speech
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+		}
+
+		cost = 50
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 100
+			modifier = {
+				add = -100
+				has_completed_focus = JAP_secretly_rebuild_the_party
+			}
+		}
+
+		days_remove = 70
+
+		modifier = {
+			democratic_drift = 0.1
+		}
+
+		visible = {
+			has_completed_focus = JAP_build_an_anti_army_coalition
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			
+		}
+
+		remove_effect = {
+			
+
+			
+		}
+
+	}
+
+	# Publically Distance from the Soviet Union
+	JAP_publically_distance_from_sov_decision = {
+
+		icon = GFX_decision_generic_political_rally
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+		}
+
+		cost = 25
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 200
+		}
+
+		days_remove = 35
+
+		modifier = {
+			
+		}
+
+		visible = {
+			has_completed_focus = JAP_secretly_rebuild_the_party
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			
+		}
+
+		remove_effect = {
+			
+			add_popularity = {
+				ideology = communism
+				popularity = 0.05
+			}	
+
+			custom_effect_tooltip = JAP_publically_distance_from_sov_decision_tt
+
+			hidden_effect = {
+				set_country_flag = JAP_jcp_distanced_themselves_from_the_soviets_flag
+			}
+			
+		}
+
+	}
+
+	# Communist Infiltration of STATE 
+	JAP_communist_infiltration_of_state_decision_decision = {
+		icon = GFX_decisions_generic_infiltration
+	
+		allowed = {
+		}
+		
+		visible = {
+			has_completed_focus = JAP_secretly_rebuild_the_party
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+			any_owned_state = {
+				has_dynamic_modifier = {
+					modifier = JAP_state_under_rebel_control
+				}	
+				NOT = {
+					has_dynamic_modifier = {
+						modifier = JAP_state_infiltrated_by_the_jcp
+					}	
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 85
+		}
+		
+		available = {
+		}
+
+		state_target = any_owned_state
+	    
+	    target_trigger = {
+	        FROM = {
+	        	has_dynamic_modifier = {
+	        		modifier = JAP_state_under_rebel_control
+	        	}	
+	        	NOT = {
+	        		has_dynamic_modifier = {
+	        			modifier = JAP_state_infiltrated_by_the_jcp
+	        		}	
+	        	}
+	        	NOT = {
+	        		state = 282 # The communists can't infiltrate Tokyo
+	        	}
+	        }
+	    }
+	    on_map_mode = map_only
+
+	    cost = JAP_communist_state_infiltrating_cost_cost	
+
+		fire_only_once = yes # Can only be done once per state
+
+		days_remove = 35
+
+		modifier = {
+			
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			custom_effect_tooltip = JAP_communist_state_infiltrating_cost_cost_increase_tt
+			add_to_variable = {
+				var = JAP_communist_state_infiltrating_cost_cost
+				value = 10
+			}	
+		}
+
+		remove_effect = {
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = JAP_state_infiltrated_by_the_jcp
+				}	
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				NOT = { 
+					is_controlled_by = ROOT 
+					has_dynamic_modifier = {
+						modifier = JAP_state_under_army_control
+					}
+				}
+			}
+		}
+
+		cancel_effect = {
+		}
+
+	}
+
+	# Distribute Socialist Pamphlets
+	JAP_spread_socialist_pamphlets_decision = {
+
+		icon = GFX_decision_generic_political_discourse
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+		}
+
+		cost = 50
+
+		fire_only_once = no
+
+		ai_will_do = {
+			base = 100
+		}
+
+		days_remove = 70
+
+		modifier = {
+			communism_drift = 0.08
+		}
+
+		visible = {
+			has_completed_focus = JAP_anti_militarist_speeches_in_the_diet
+			has_country_flag = JAP_jcp_distanced_themselves_from_the_soviets_flag
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			
+		}
+
+		remove_effect = {
+			
+			
+			
+		}
+
+	}
+
+	# Spread Socialist Propaganda in University Campuses
+	JAP_spread_socialist_propaganda_in_campuses_decision = {
+
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		available = {
+		}
+
+		cost = 50
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 250
+		}
+
+		days_remove = 35
+
+		modifier = {
+			
+		}
+
+		visible = {
+			has_completed_focus = JAP_organize_the_student_movements
+			has_country_flag = JAP_jcp_distanced_themselves_from_the_soviets_flag
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			
+		}
+
+		remove_effect = {
+			
+			JAP_add_or_modify_communist_party_modifier = yes
+
+			add_to_variable = { JAP_communist_party_communism_drift = 0.03 tooltip = communism_drift_tt }
+			add_to_variable = { JAP_communist_party_research_speed_factor = 0.05 tooltip = research_speed_factor_tt }
+			
+		}
+
+	}
+
+	# Establish Guerilla Units in STATE 
+	JAP_establish_guerilla_units_in_state_decision = {
+		icon = GFX_decision_generic_military
+	
+		allowed = {
+		}
+		
+		visible = {
+			has_completed_focus = JAP_mountain_village_operation_units
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+		}
+
+		state_target = any_owned_state
+	    
+	    target_trigger = {
+	        FROM = {
+	        	JAP_is_home_islands_state = yes
+	        	NOT = {
+	        		state = 282 # The communists can't infiltrate Tokyo
+	        	}
+	        }
+	    }
+	    on_map_mode = map_only
+
+	    custom_cost_trigger = {
+	    	command_power > 39
+	    }
+	    custom_cost_text = decision_cost_CP_40
+
+		fire_only_once = yes # Can only be done once per state
+
+		days_remove = 35
+
+		modifier = {
+			
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -40
+			}
+		}
+
+		remove_effect = {
+			custom_effect_tooltip = JAP_establish_guerilla_units_in_state_decision_tt
+			FROM = {
+				set_state_flag = JAP_mountain_villages_operation_units_active_here
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				NOT = { 
+					is_controlled_by = ROOT 
+				}
+			}
+		}
+
+		cancel_effect = {
+		}
+
+	}
+
+	# Move the Capital Back to Tokyo
+	JAP_move_the_capital_back_to_tokyo_decision = {
+
+		icon = GFX_decision_eng_propaganda_campaigns
+
+		allowed = {
+			original_tag = JAP
+		}
+
+		cost = 15
+
+		fire_only_once = yes
+
+		ai_will_do = {
+			base = 500
+		}
+
+		#days_remove = 35
+
+		modifier = {
+			
+		}
+
+		visible = {
+			282 = {
+				is_capital = no
+			}
+			has_completed_focus = JAP_revoke_the_peace_preservation_law
+		}
+
+		available = {
+			282 = {
+				is_fully_controlled_by = ROOT
+			}
+			has_civil_war = no
+		}
+
+		cancel_trigger = {
+		}
+
+		complete_effect = {
+			set_capital = {
+				state = 282
+				remember_old_capital = no
+			}
+			add_stability = 0.05
+		}
+
+		remove_effect = {
+			
+		}
+
+	}
+
+	# Raid an Infantry Weapons Depot
+	JAP_raid_an_infantry_weapons_depot_decision = {
+		icon = GFX_decision_generic_prepare_civil_war
+	
+		allowed = {
+		}
+		
+		visible = {
+			has_completed_focus = JAP_organize_underground_resistance
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+		}
+
+		#state_target = any_owned_state
+	    
+	    #target_trigger = {
+	    #}
+	    #on_map_mode = map_only
+
+	    ai_hint_pp_cost = 15
+	    custom_cost_trigger = {
+	    	command_power > 14
+	    	has_political_power > 14
+	    }
+	    custom_cost_text = decision_cost_CP_15_pp_15
+
+		fire_only_once = yes # Can only be done once per state
+
+		days_remove = 35
+
+		modifier = {
+			
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -15
+				add_political_power = -15
+			}
+		}
+
+		remove_effect = {
+			custom_effect_tooltip = JAP_raid_an_infantry_weapons_depot_decision_tt
+			hidden_effect = {
+				set_country_flag = JAP_communists_siezed_infantry_weapons_flag
+			}
+		}
+
+		cancel_trigger = {
+		}
+
+		cancel_effect = {
+		}
+
+	}
+
+	# Raid an Artillery Depot
+	JAP_raid_an_artillery_depot_decision = {
+		icon = GFX_decision_generic_industry
+	
+		allowed = {
+		}
+		
+		visible = {
+			has_completed_focus = JAP_organize_underground_resistance
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+		}
+
+		#state_target = any_owned_state
+	    
+	    #target_trigger = {
+	    #}
+	    #on_map_mode = map_only
+
+	    ai_hint_pp_cost = 15
+	    custom_cost_trigger = {
+	    	command_power > 14
+	    	has_political_power > 14
+	    }
+	    custom_cost_text = decision_cost_CP_15_pp_15
+
+		fire_only_once = yes # Can only be done once per state
+
+		days_remove = 35
+
+		modifier = {
+			
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -15
+				add_political_power = -15
+			}
+		}
+
+		remove_effect = {
+			custom_effect_tooltip = JAP_raid_an_artillery_depot_decision_tt
+			hidden_effect = {
+				set_country_flag = JAP_communists_siezed_artillery_flag
+			}
+		}
+
+		cancel_trigger = {
+		}
+
+		cancel_effect = {
+		}
+
+	}
+
+	# Raid a Truck Depot
+	JAP_raid_a_truck_depot_decision = {
+		icon = GFX_decision_generic_trucks
+	
+		allowed = {
+		}
+		
+		visible = {
+			has_completed_focus = JAP_organize_underground_resistance
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		ai_will_do = {
+			base = 100
+		}
+		
+		available = {
+		}
+
+		#state_target = any_owned_state
+	    
+	    #target_trigger = {
+	    #}
+	    #on_map_mode = map_only
+
+	    ai_hint_pp_cost = 15
+	    custom_cost_trigger = {
+	    	command_power > 14
+	    	has_political_power > 14
+	    }
+	    custom_cost_text = decision_cost_CP_15_pp_15
+
+		fire_only_once = yes # Can only be done once per state
+
+		days_remove = 35
+
+		modifier = {
+			
+		}
+
+		cancel_trigger = {
+			has_civil_war = yes
+		}
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -15
+				add_political_power = -15
+			}
+		}
+
+		remove_effect = {
+			custom_effect_tooltip = JAP_raid_a_truck_depot_decision_tt
+			hidden_effect = {
+				set_country_flag = JAP_communists_siezed_trucks_flag
+			}
+		}
+
+		cancel_trigger = {
+		}
+
+		cancel_effect = {
+		}
+
+	}
+
+	# Launch an Offensive in [FROM.GetNameDef]
+	JAP_launch_an_offensive_in_core_state_decision  = {
+
+		priority = 10
+
+		icon = GFX_decision_border_war
+
+		highlight_states = {
+			highlight_states_trigger = {
+				state = FROM
+			}
+		}
+
+		allowed = {  
+			original_tag = JAP 
+		}
+
+		state_target = yes
+
+		target_array = ROOT.core_states
+
+	    target_trigger = {
+	        FROM = {
+	        	controller = {
+	        		original_tag = JAP
+	        		has_war_with = ROOT
+	        	}
+	        	any_neighbor_state = {
+	        		is_controlled_by_ROOT_or_ally = yes
+	        	}
+	        }
+	    }
+	    on_map_mode = map_only
+
+		ai_will_do = {
+			base = 50
+		}
+
+		visible = { 
+			has_completed_focus = JAP_revoke_the_peace_preservation_law
+			any_enemy_country = {
+				original_tag = JAP
+			}
+		}
+	
+		available = {
+			NOT = {
+				has_country_flag = JAP_preparing_an_offensive_in_progress
+			}
+		}
+
+		custom_cost_trigger = {
+			command_power > 24.9
+		}
+		custom_cost_text = BRA_decision_cost_cangaceiro
+		
+		fire_only_once = yes
+
+		days_remove = 7
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -25
+				set_country_flag = { flag = JAP_preparing_an_offensive_in_progress value = 1 days = 8 }
+			}
+		}
+
+		cancel_trigger = {
+			FROM = {
+				OR = {
+					is_controlled_by = ROOT
+					controller = {
+						NOT = {
+							original_tag = JAP
+							has_war_with = ROOT
+						}
+					}
+					NOT = {
+						any_neighbor_state = {
+							is_controlled_by_ROOT_or_ally = yes
+						}
+					}
+				}
+			}
+		}
+
+        cancel_effect = {
+        	add_command_power = 5
+        	hidden_effect = {
+        		clr_country_flag = JAP_preparing_an_offensive_in_progress
+        	}
+        }
+
+		modifier = {
+		}
+
+		remove_effect = {
+
+			FROM = {
+				add_dynamic_modifier = {
+					modifier = JAP_chinese_offensive_military_offensive
+					days = 70
+					scope = JAP
+				}
+			}
+
+			hidden_effect = {
+				clr_country_flag = JAP_preparing_an_offensive_in_progress
+			}
+
+		}
+
+	}
+
+	# Sabotage Behind Enemy Lines
+	JAP_organize_the_fifth_column_decision = {
+		icon = generic_assassination
+		state_target = yes
+
+		target_array = ROOT.core_states
+
+		priority = 5
+
+		target_root_trigger = {
+			has_completed_focus = JAP_organize_the_fifth_column
+		}
+
+		target_trigger = {
+			FROM = {
+				is_core_of = ROOT
+			}
+		}
+
+		available = {
+			ROOT = { NOT = { has_country_flag = JAP_organize_the_fifth_column_flag } }
+		}
+		ai_will_do = {
+			base = 100 # This is generally a good thing to do
+			modifier = {
+				add = FROM.state_strategic_value # Prioritize important states
+				always = yes
+			}
+			modifier = {
+				factor = 2
+				always = yes
+			}
+		}
+
+		visible = {
+			FROM = {
+				OR = {
+					controller = {
+						original_tag = JAP
+						NOT = {
+							tag = ROOT
+						}
+					}
+					AND = {
+						is_controlled_by = ROOT
+						NOT = { is_fully_controlled_by = ROOT }
+					}
+				}
+				owner = {
+					original_tag = JAP
+					NOT = {
+						tag = ROOT
+					}
+				}
+				any_neighbor_state = { is_controlled_by = ROOT }
+			}
+			has_civil_war = yes
+		}
+
+		on_map_mode = map_only
+		fire_only_once = yes
+
+		custom_cost_trigger = {
+			command_power > 14
+		}
+		custom_cost_text = SOV_sabotage_behind_enemy_lines_cost
+		days_remove = 14
+
+		complete_effect = {
+			hidden_effect = {
+				add_command_power = -15
+				set_country_flag = {
+				    flag = JAP_organize_the_fifth_column_flag
+				    days = 15
+				    value = 1
+				}
+			}
+		}
+		remove_effect = {
+			damage_units = {
+				state = FROM
+				limit = { 
+					original_tag = JAP
+					NOT = {
+						tag = ROOT
+					} 
+				}
+				org_damage = 0.25
+				str_damage = 0.1
+				ratio = yes
+				army = yes
+				navy = no
+			}
+			custom_effect_tooltip = JAP_organize_the_fifth_column_decision_tt
+			clr_country_flag = JAP_organize_the_fifth_column_flag
+		}
+
+	}
+
+	### MISSIONS ###
+
+	# Army Securing Control over Osaka
+	JAP_securing_control_over_osaka_mission = {
+
+		priority = 100
+
+		icon = GFX_decision_gre_faction_management
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 35
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			tag = JAP
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+			
+			add_popularity = {
+				ideology = fascism
+				popularity = 0.03
+			}	
+
+			custom_effect_tooltip = JAP_securing_control_over_osaka_mission_tt
+
+			hidden_effect = { activate_mission = JAP_army_politically_purging_disloyal_young_officers_mission }
+			
+		}
+	}
+
+	# Army Politically Purging Disloyal Young Officers
+	JAP_army_politically_purging_disloyal_young_officers_mission = {
+
+		priority = 100
+
+		icon = GFX_decision_SWE_set_army_budget
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 84
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			tag = JAP
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+			
+			custom_effect_tooltip = JAP_army_politically_purging_disloyal_young_officers_mission_2_tt
+			hidden_effect = {
+				every_army_leader = {
+					limit = {
+						has_trait = JAP_IJA_loyalist
+						NOT = {
+							is_character = JAP_tadaichi_wakamatsu
+						}
+						NOT = { has_character_flag = JAP_do_not_align_me_flag }
+					}
+					random_select_amount = 1
+					set_character_flag = JAP_do_not_align_me_flag
+				}
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			custom_effect_tooltip = JAP_army_politically_purging_disloyal_young_officers_mission_tt
+			hidden_effect = {
+				set_country_flag = JAP_IJA_secured_first_bit_of_army_support_flag
+			}
+
+			hidden_effect = { activate_mission = JAP_army_recruiting_more_conscripts_mission }
+
+		}
+	}
+
+	# Army Recruiting More Conscripts
+	JAP_army_recruiting_more_conscripts_mission = {
+
+		priority = 100
+
+		icon = GFX_decision_generic_military
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 84
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			tag = JAP
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+
+			custom_effect_tooltip = JAP_army_recruiting_more_conscripts_mission_tt
+
+			hidden_effect = {
+				set_country_flag = JAP_IJA_recruited_more_conscripts_flag
+			}
+
+			hidden_effect = { activate_mission = JAP_army_broadcasting_militarist_propaganda_mission }
+
+		}
+	}
+
+	# Army Broadcasting Militarist Propaganda
+	JAP_army_broadcasting_militarist_propaganda_mission = {
+
+		priority = 100
+
+		icon = GFX_decision_hol_radio_oranje
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 84
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			tag = JAP
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+
+			add_stability = -0.05
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_popularity = {
+				ideology = democratic
+				popularity = -0.05
+			}	
+
+			#hidden_effect = {
+			#	set_country_flag = JAP_IJA_recruited_more_conscripts_flag
+			#}
+
+			hidden_effect = { activate_mission = JAP_army_smuggling_kwantung_army_units_to_the_home_islands_mission }
+
+		}
+	}
+
+	# Army Smuggling Kwantung Army Units to the Home Islands
+	JAP_army_smuggling_kwantung_army_units_to_the_home_islands_mission = {
+
+		priority = 100
+
+		icon = GFX_decision_infiltrate_state
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 84
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			tag = JAP
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+
+			custom_effect_tooltip = JAP_army_smuggling_kwantung_army_units_to_the_home_islands_mission_tt
+
+			hidden_effect = {
+				set_country_flag = JAP_IJA_recruited_kwantung_army_units_for_cw_flag
+			}
+
+			hidden_effect = { activate_mission = JAP_tokko_arresting_anti_army_disidents_mission }
+
+		}
+	}
+
+	# Army Smuggling Kwantung Army Units to the Home Islands
+	JAP_tokko_arresting_anti_army_disidents_mission = {
+
+		priority = 100
+
+		icon = GFX_decision_generic_arrest
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 84
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			tag = JAP
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+
+			custom_effect_tooltip = JAP_tokko_arresting_anti_army_disidents_mission_tt
+			show_ideas_tooltip = JAP_kozo_sasaki
+			show_ideas_tooltip = JAP_komakichi_matsuoka
+			show_ideas_tooltip = JAP_mitsumasa_yonai
+			show_ideas_tooltip = JAP_noboru_yamaguchi
+
+			hidden_effect = {
+				set_country_flag = JAP_IJA_arrested_advisors_flag
+				JAP_kozo_sasaki = {
+					set_portraits = {
+						civilian = {
+							small = GFX_portrait_JAP_kozo_sasaki_imprisoned
+						}
+					}
+				}
+				JAP_komakichi_matsuoka = {
+					set_portraits = {
+						civilian = {
+							small = GFX_portrait_JAP_komakichi_matsuoka_imprisoned
+						}
+					}
+				}
+				JAP_mitsumasa_yonai = {
+					set_portraits = {
+						civilian = {
+							small = GFX_portrait_JAP_mitsumasa_yonai_civilian_imprisoned
+						}
+					}
+				}
+				JAP_noboru_yamaguchi = {
+					set_portraits = {
+						civilian = {
+							small = GFX_portrait_JAP_noboru_yamaguchi_imprisoned
+						}
+					}
+				}
+			}
+
+			hidden_effect = { activate_mission = JAP_army_securing_navy_support_mission }
+
+		}
+	}
+
+	# Army Securing Navy Support
+	JAP_army_securing_navy_support_mission = {
+
+		priority = 100
+
+		icon = GFX_decision_SWE_set_navy_budget
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 84
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			tag = JAP
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+			
+			custom_effect_tooltip = JAP_army_securing_navy_support_mission_tt
+			
+			hidden_effect = {
+				set_country_flag = JAP_IJA_secured_more_navy_support_support_flag
+			}
+
+			hidden_effect = { activate_mission = JAP_army_ensuring_loyalty_within_the_regiments_mission }
+
+		}
+	}
+
+	# Army Ensuring Loyalty within the Military Regiments
+	JAP_army_ensuring_loyalty_within_the_regiments_mission = {
+
+		priority = 100
+
+		icon = GFX_decision_generic_army_support
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 84
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			tag = JAP
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+			
+			custom_effect_tooltip = JAP_army_ensuring_loyalty_within_the_regiments_mission_tt
+			
+			hidden_effect = {
+				set_country_flag = JAP_IJA_secured_more_army_support_support_flag
+			}
+
+			hidden_effect = { activate_mission = JAP_army_broadcasting_militarist_propaganda_2_mission }
+
+		}
+	}
+
+	# Army Broadcasting Anti-Government Propaganda
+	JAP_army_broadcasting_militarist_propaganda_2_mission = {
+
+		priority = 100
+
+		icon = GFX_decision_hol_radio_oranje
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 84
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			tag = JAP
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+
+			add_stability = -0.05
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+
+			add_popularity = {
+				ideology = democratic
+				popularity = -0.05
+			}	
+
+			hidden_effect = { activate_mission = JAP_army_securing_army_arsenals_mission }
+
+		}
+	}
+
+	# Army Securing Vital Army Arsenals
+	JAP_army_securing_army_arsenals_mission = {
+
+		priority = 100
+
+		icon = GFX_decision_generic_industry
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		days_mission_timeout = 84
+
+		fire_only_once = yes
+
+		activation = {
+			always = no
+		}
+
+		visible = {
+			tag = JAP
+			NOT = {
+				has_completed_focus = JAP_revoke_the_peace_preservation_law
+			}
+		}
+
+		cancel_if_not_visible = yes
+
+		is_good = no
+
+		timeout_effect = {
+
+			custom_effect_tooltip = JAP_army_securing_army_arsenals_mission_tt	
+			show_ideas_tooltip = JAP_army_arsenals_emptied_idea
+
+			hidden_effect = {
+				set_country_flag = JAP_IJA_secured_army_arsenals_flag
+			}
+
+			#hidden_effect = { activate_mission = JAP_army_smuggling_kwantung_army_units_to_the_home_islands_mission }
+
+		}
+	}
+
+
+}

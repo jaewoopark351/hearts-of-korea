@@ -1,0 +1,125 @@
+#20261203_kpopmodder: Separate procurement subsidy policy from hidden equipment delivery.
+HOK_CHI_focus_grant_mechanised_subsidy = {
+	IF = {
+		limit = {
+			has_dlc = "Arms Against Tyranny"
+		}
+		IF = {
+			limit = {
+				NOT = {
+					has_completed_focus = CHI_sea_closer_ties_with_germany
+					has_completed_focus = CHI_sea_rapprochement_with_soviet_union
+				}
+			}
+			add_equipment_subsidy = {
+				cic = 500
+				equipment_type = motorized_equipment
+				seller_trigger = CHI_tank_seller_for_subsidy
+			}
+		}
+		ELSE_IF = {
+			limit = {
+				has_completed_focus = CHI_sea_closer_ties_with_germany
+			}
+			add_equipment_subsidy = {
+				cic = 500
+				equipment_type = motorized_equipment
+				seller_tags = { GER } 
+			}
+		}
+		ELSE_IF = {
+			limit = {
+				has_completed_focus = CHI_sea_rapprochement_with_soviet_union
+			}
+			add_equipment_subsidy = {
+				cic = 500
+				equipment_type = motorized_equipment
+				seller_tags = { SOV } 
+			}
+		}
+	}
+}
+
+#20261203_kpopmodder: Separate procurement subsidy policy from hidden equipment delivery.
+HOK_CHI_focus_grant_tank_subsidy = {
+	if = {
+		limit = {
+			has_dlc = "Arms Against Tyranny"
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_completed_focus = CHI_sea_closer_ties_with_germany
+					has_completed_focus = CHI_sea_rapprochement_with_soviet_union
+				}
+			}
+			add_equipment_subsidy = {
+				cic = 500
+				equipment_type = light_tank_chassis
+				seller_trigger = CHI_tank_seller_for_subsidy
+			}
+		}
+		else_if = {
+			limit = {
+				has_completed_focus = CHI_sea_closer_ties_with_germany
+			}
+			add_equipment_subsidy = {
+				cic = 500
+				equipment_type = light_tank_chassis
+				seller_tags = { GER } 
+			}
+		}
+		else_if = {
+			limit = {
+				has_completed_focus = CHI_sea_rapprochement_with_soviet_union
+			}
+			add_equipment_subsidy = {
+				cic = 500
+				equipment_type = light_tank_chassis
+				seller_tags = { SOV } 
+			}
+		}
+	}
+}
+
+#20261203_kpopmodder: Separate procurement subsidy policy from hidden equipment delivery.
+HOK_CHI_focus_grant_fighter_subsidy = {
+	if = {
+		limit = {
+			has_dlc = "Arms Against Tyranny"
+		}
+		if = {
+			limit = {
+				NOT = {
+					has_completed_focus = CHI_sea_british_cooperation
+					has_completed_focus = CHI_sea_mission_to_the_us
+				}
+			}
+			add_equipment_subsidy = {
+				cic = 500
+				equipment_type = small_plane_airframe
+				seller_trigger = CHI_plane_seller_for_subsidy
+			}
+		}
+		if = {
+			limit = {
+				has_completed_focus = CHI_british_cooperation
+			}
+			add_equipment_subsidy = {
+				cic = 500
+				equipment_type = small_plane_airframe
+				seller_tags = { ENG } 
+			}
+		}
+		if = {
+			limit = {
+				has_completed_focus = CHI_sea_mission_to_the_us
+			}
+			add_equipment_subsidy = {
+				cic = 500
+				equipment_type = small_plane_airframe
+				seller_tags = { USA } 
+			}
+		}
+	}
+}

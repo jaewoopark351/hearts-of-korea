@@ -1,0 +1,42 @@
+#20261203_kpopmodder: Separate event hok jap democratic 5 option 6 apply 1 without changing caller scope or effect order.
+HOK_refactor_event_hok_jap_democratic_5_option_6_apply_1 = {
+	if = {
+		limit = {
+			country_exists = MAN
+			MAN = { is_subject_of = ROOT }
+		}
+		set_autonomy = { target = MAN autonomy_state = autonomy_free }
+	}
+	if = {
+		limit = {
+			country_exists = MAN
+			country_exists = MEN
+			MEN = { is_subject_of = ROOT }
+		}
+		MAN = { puppet = MEN }
+	}
+
+	add_popularity = { ideology = democratic popularity = 0.1 }
+	remove_ideas = state_shintoism
+
+	start_civil_war = {
+		ruling_party = democratic
+		ideology = fascism
+		size = 0.5
+		army_ratio = 0.3
+		navy_ratio = 0.2
+		capital = 282
+		states = { 282 532 535 534 533 }
+	}
+
+	HOK_JAP_japanese_national_liberation_committee = {
+		add_country_leader_role = {
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = liberalism
+				traits = { JAP_japanese_national_liberation_committee_trait }
+			}
+			promote_leader = yes
+		}
+	}
+}

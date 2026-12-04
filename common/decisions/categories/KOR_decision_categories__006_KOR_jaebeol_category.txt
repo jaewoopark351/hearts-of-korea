@@ -1,0 +1,13 @@
+
+
+#20261203_kpopmodder: Keep one decision-category registration per file.
+KOR_jaebeol_category = {
+	icon = generic_political_actions
+	
+	picture = GFX_decision_cat_kor_jaebeol
+	
+	allowed = {
+		original_tag = KOR
+	}
+	priority = 85
+}

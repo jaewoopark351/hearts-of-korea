@@ -1,0 +1,18 @@
+
+		KHM = {
+			minor = yes
+			required_dlc = { "No Compromise, No Surrender" }
+			history = "WARLORDS_GATHERING_STORM_DESC"
+			ideology = neutrality
+			version = no_compromise_no_surrender
+			ideas = {
+				PRC_government_corruption
+				CHI_ineffective_bureaucracy_warlord
+				CHI_warlord_state_idea
+			}
+			focuses = {
+				KHM_call_for_aid
+				XSM_a_united_ma_state
+				KHM_the_sinkiang_ma_clique
+			}
+		}
