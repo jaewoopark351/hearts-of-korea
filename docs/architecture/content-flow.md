@@ -68,6 +68,8 @@ flowchart TB
 
 코드상의 이름 참조와 파일 로드는 구분한다. 같은 helper 이름의 참조가 있다는 사실만으로 파일 발견·정의 등록·올바른 scope 실행·실제 표시가 모두 확인된 것은 아니다. 활성 번역의 동일 파일명 덮어쓰기와 바닐라 상속도 기능별 명세에서 따로 추적한다.
 
+**2026-12-04 병기창의 별도 경로:** 「아시아 민주주의의 선봉」의 [보상 원본](../../src/runtime/common/national_focus/korea/147_focus_KOR_the_vanguard_of_asian_democracy/04_completion_reward.part)은 [진행 효과](../../common/scripted_effects/HOK_KOR_democratic_arsenal_effects.txt)의 `start → continue`를 호출한다. [배치 효과](../../common/scripted_effects/HOK_KOR_democratic_arsenal_allocation_effects.txt)·[배치 조건](../../common/scripted_triggers/HOK_KOR_democratic_arsenal_allocation_triggers.txt)이 국내6개를 배치한 뒤 [국내 사건](../../events/HOK_KOR_democratic_arsenal.txt) `.1`을 예약하고, 그 단일 버튼의 `confirm → continue`에서4개를 더 배치한 뒤 `.2` 세계 뉴스를 한 번 호출한다. 배치 불가분이 있을 때만 `.3` 숨은 사건이7일 뒤 `retry → continue`로 돌아간다. 위 D05의 기존 중국·시민사회 대표 경로 자체와 D06·D07의 선행·좌표는 바뀌지 않아 도표 원본·다크 미리보기는 의도적으로 유지했다. 이 별도 경로의 효과·표시·저장 증거와 지역 대장은 [병기창 구현 기록](../HOK_KOREAN_DEMOCRATIC_ARSENAL_PLAN.md#implementation-20261204)을 따른다.
+
 <a id="d06-focus-prerequisite"></a>
 
 ## D06 — 선행·상호 배타 관계
