@@ -168,6 +168,9 @@ HOK_refactor_startup_gookppong_on_actions_KOR_02_036_armed_forces = {
 		}
 	}
 
+	#20261204_kpopmodder: Apply the shared fifty-submarine grant after the great-power OOB without a second grant.
+	HOK_KOR_add_starting_submarines = yes
+
 	if = {
 		limit = { has_dlc = "By Blood Alone" }
 		load_oob = "gookppong_KOR_air_bba"
