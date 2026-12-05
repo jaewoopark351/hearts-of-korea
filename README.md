@@ -30,6 +30,9 @@
 
 ## 문서 목록
 
+- [공산주의·파시즘 중점 이름·설명·효과 변경 계획과 적용 상태](docs/HOK_KOREAN_COMMUNIST_FASCIST_REWARD_PROSE_PLAN.md): 두 노선의 보상·이름·설명을 이어서 변경하거나 검증할 때 먼저 읽는다. **2026-12-05 소스·정적·강제 보상·대표 UI/정상 진행 확인** 상태다. 네 일시150을 지정 일일 정치력으로 대체하고 인력175,000·PP100 제거·징병 비율5/10%p와 혁명/국가 연설풍을 반영했다. ordinary r2는70 PASS·0 FAIL, II 직접 지급 r3는76 PASS·0 FAIL이다. 한국어 여운형·영문 파시즘의 대표 중점 각1개를 UI에서 시작·정상 완료했으며 선행은 합성했다. 전체 정치 노선 자연 진행과 구저장 호환을 뜻하지 않는다. 새 저장 재로드·최종 정리와 최초 진단 실패 이력은 [이번 구현 기록](docs/incidents/2026-12-05-korean-ideological-focus-rewards-prose.md)을 따른다.
+- [병무청 이름·마크와 추가 징병 구현](docs/HOK_KOREAN_COMMUNIST_FASCIST_REWARD_PROSE_PLAN.md#military-manpower-agency-callup-implementation): 해당 이름·아이콘·사건을 변경하거나 검증할 때 먼저 읽는다. **별도 구현 승인으로 소스·영문·아이콘 반영**. 최종 국민 총동원령 이후 첫90일, 각 선택 처리90일 뒤 최대5회·수락마다 인력100,000·보류도 회차를 소비한다. 중복 방지·정부/II 상실 영구 종료·구완료 저장 무소급을 구현했으며 소스25/0·합성 엔진50/0과 실제 UI·기간·저장은 [별도 구현 기록](docs/incidents/2026-12-05-military-manpower-administration-callups.md)에서 구분한다.
+
 - [한국 도시와 승점 위치 정렬 계획](docs/HOK_KOREAN_CITY_POSITION_ALIGNMENT_PLAN.md): 서울·인천·수원 등 도시와 승점 표시 위치를 검토·보정할 때 먼저 읽는다. 설치 원본 1.20.1.0과 원작 좌표를 대조해 **도시 표식·부대 배치 190행을 수정**했다. 정적 대조, 대표 도시 UI, 30일 정상 진행과 새 저장의 재시작 재로드를 확인했고 기존 주·ID·승점 배정·수치는 유지한다. 도시별 처리, 저장 경로의 이름 변경 오류와 설정 복원·미검증 범위는 [구현 기록](docs/incidents/2026-12-03-korean-city-position-alignment.md)을 따른다. 1.19 업데이트가 최초 원인인지는 미확인이다.
 
 - [민슈 잇키의 인간 일본 허용](docs/HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md#24-minshu-ikki-player-japan): 이 중점의 대상·가용 조건을 다룰 때 먼저 읽는다. 한국 중점의 일본 AI 전용 조건을 제거했고 기존 비민주주의·선행·35일·보상은 유지한다. **소스 확인 / 실제 인간 일본 UI·내전·저장·멀티플레이 미검증**이다.

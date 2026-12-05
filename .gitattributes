@@ -1,4 +1,7 @@
 # Preserve exact bytes for files whose SHA-256 is recorded in the icon manifest.
+#20261206_kpopmodder: Preserve the approved MMA artwork prompt and sprite bytes used by provenance hashes across Git checkouts.
+src/artwork/HOK_KOR/mma_callup/korean_youth_enlistment_notice.prompt.txt -text
+interface/HOK_KOR_mma_callup_event_pictures.gfx -text
 docs/assets/korean-material-cycle-icons/sources/CREDITS.txt -text
 interface/HOK_KOR_material_cycle_icons.gfx -text
 docs/assets/korean-civic-decision-icons/sources/CREDITS.txt -text

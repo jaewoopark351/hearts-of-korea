@@ -4,6 +4,8 @@
 
 [구조 문서 안내](README.md) · [프로젝트 README](../../README.md) · [산둥 정부의 구체적인 호출과 scope](shandong-government.md)
 
+**2026-12-05 병무청 후속:** `c67b3f58ce03fd8a2b40b6a279efdb9fa568f71c` 위의 미커밋 구현을 읽어 [추가 소집의 국가 상태·예약](#mma-callup-lifecycle-20261205)을 기록했다. D13의 과거 물리 구성과 D14의 등록·새 게임·저장 개념도는 유지한다. 이번 추가 설명은 소스 확인이며 엔진·정상 기간·저장 검증을 실행한 기록이 아니다.
+
 <a id="d13-physical-sources"></a>
 
 ## D13. 물리 파일과 기록된 실행 구성
@@ -79,6 +81,26 @@ flowchart TB
 `common/scripted_effects`에 정의를 작성하는 것과 그 효과가 호출되는 것은 별개다. 중점·결정·사건 등 실제 호출부와 진입 scope를 찾아야 한다. `available` 같은 반복 조회 조건과 `completion_reward`의 순차 효과도 구분한다. 소스가 존재하거나 오류가 조용하다는 사실만으로 등록·평가·지급·UI 표시를 모두 입증할 수 없다.
 
 산둥 지도자는 이 구분의 구체적인 사례다. [캐릭터 정의](../../common/characters/HOK_KCH_characters.txt)는 인물과 역할을 정의하고, [KCH 국가 이력](../../history/countries/KCH%20-%20Korean%20China.txt)은 새 게임에 전용 인물을 모집하며, [출범 효과](../../common/scripted_effects/HOK_KOR_chinese_government_effects.txt)는 실제 생성국으로 이동·승격한다. 자세한 scope는 [D18](shandong-government.md#d18-weng-lifecycle)을 따른다. 기존 저장을 불러오는 것을 새 history 인물이 다시 초기화된다는 보장으로 사용하지 않는다.
+
+<a id="mma-callup-lifecycle-20261205"></a>
+
+## 병무청 추가 소집의 국가 상태와 예약
+
+[D20](content-flow.md#d20-mma-callup-sequence)은 중점 완료 국가에서 처리되는 실제 호출 경로를 설명한다. 이 기능은 새 게임 history나 매번 불러오기에서 시작하지 않는다. [381 보상 조각](../../src/runtime/common/national_focus/korea/381_focus_HOK_KOR_nrsc_manpower_coordination/07_completion_reward.part)의 두 II 지급 경로 뒤에서 `HOK_KOR_mma_callup_begin`을 한 번 호출하며, 기존에 중점을 완료한 저장을 순회하여 소급 시작하는 콜백은 추가하지 않았다.
+
+| 소유·시점 | 실제 소스·상태 | 소스 해석과 검증 경계 |
+|---|---|---|
+| 등록과 최초 시작 | [진행 효과](../../common/scripted_effects/HOK_KOR_mma_callup_effects.txt)의 `begin`, [공용 조건](../../common/scripted_triggers/HOK_KOR_mma_callup_triggers.txt)의 `has_mandate`·`is_active` | 정의가 로드되는 일과 시작 효과가 실행되는 일은 다르다. 최초 시작만 `started`, 현재 회차 1, 해결수 0, 수락수 0을 기록한다. 파시즘 정부와 병무청 II가 있어야 유효한 예약으로 이어진다. |
+| 국가에 남는 진행 이력 | `HOK_KOR_mma_callup_started/ended/completed`, `stopped_government/stopped_idea`, `round`, `resolved_count`, `accepted_count` | 표식과 변수는 완료 국가의 소유이며, helper의 지역 변수로 취급하지 않는다. `round`는 다음/현재 처리할 1~5회 번호이고 해결수·수락수는 서로 다른 값이다. 정의의 소스 보존과 실제 저장 왕복 확인은 별개다. |
+| 예약·표시·미응답 | `scheduled_N`, `shown_N`, `popup_N`, `resolved_N`, `awaiting_choice`; [사건 정의](../../events/HOK_KOR_mma_callup.txt)의 `.11`~`.15`·`.1`~`.5` | 국가 표식과 엔진의 지연 사건 예약은 같은 대상이 아니다. 예정 사건은 도착 때 현재 표식을 다시 검사하고, 미응답 상태에서는 다음 회차를 예약하지 않는다. 기존 예약을 저장했다는 주장은 실제 로드 후 시점 확인을 요구한다. |
+| 선택 처리 | [진행 효과](../../common/scripted_effects/HOK_KOR_mma_callup_effects.txt)의 `accept_N/defer_N → finish_N` | 두 선택 모두 해당 회차를 해결한다. 수락만 인력과 수락수를 증가시키며 1~4회는 다음 90일 예약, 5회는 완료·종료를 기록한다. 이 종료는 병무청 II를 제거하지 않는다. |
+| 정부 상실 기록 | [정부 변경 후크](../../common/on_actions/HOK_KOR_mma_callup_on_actions.txt) → `on_government_change` 처리, 도착·선택 시 `recheck` | 후크 등록 소스는 시작·미종료 국가만 검사하여 파시즘 상실 시 영구 종료와 이유를 기록한다. 짧은 상실→복귀 사이의 실제 호출·기록은 엔진 검증 대상이다. 날짜를 넘기며 전 국가·전 중점을 매일 순회하는 경로는 추가하지 않았다. |
+| 정신 상실 기록 | [병무청 II 정의](../../common/ideas/HOK_KOR_fascist_mobilization__002_HOK_KOR_nrsc_manpower_administration_2.txt)의 `on_remove` → `on_idea_removed` 처리 | II 제거는 추가 소집의 영구 종료 이유가 된다. 별도 숙련인력 정신의 제거는 이 종료 조건에 포함하지 않는다. 이미 지급한 인력을 회수하거나 정부·II 복귀 시 자동 초기화하는 효과는 없다. |
+| 종료 뒤 늦은 사건·오래된 창 | `clear_pending`과 `can_dispatch_N/can_show_N/can_answer_N`, 수락·보류와 대체 무효 선택의 `recheck` | 대기·예약 표식을 지워 앞으로 도착한 예약을 무효화한다. 엔진 큐를 직접 삭제하거나 이미 열린 창을 강제로 닫는 명령은 아니다. 실제 열린 창은 상실 뒤에도 A/B 목록이 유지됐으나 선택 시 guard로 지급·예약 없이 닫혔다. 정적 툴팁에 유효 조건과 무효 통지 처리를 명시하며 새 무효 버튼의 자동 추가를 전제하지 않는다. 중복 창을 닫았다는 사실만으로 유효한 다른 회차를 종료하지 않는다. |
+
+본체 표시의 새 파일은 [Korean](../../localisation/korean/HOK_KOR_mma_callup_l_korean.yml)·[English 채널](../../localisation/english/HOK_KOR_mma_callup_l_english.yml)이며 둘 다 한국어 본문을 제공한다. 실제 영어는 `C:/hoi/Hearts of Korea English Translation Anime Modder's Edition/localisation/english/HOK_KOR_mma_callup_l_english.yml`와 같은 저장소의 기존 동원 모듈이 맡는다. 선택된 모드·locale·같은 파일명 덮어쓰기와 최종 UI를 확인하기 전에는 이 경로의 존재만으로 영어 표시를 보증하지 않는다.
+
+이번 후속은 새로운 저장을 실제 생성·로드한 결과가 아니다. 시작 전·90일 대기·미응답·일부 처리·5회 완료·상실 종료 상태의 저장 복원, 기완료 구저장의 무소급, 정상 기간·AI·다른 DLC·멀티플레이는 [병무청 계획의 검증 범위](../HOK_KOREAN_COMMUNIST_FASCIST_REWARD_PROSE_PLAN.md#military-manpower-agency-callup-plan)에 따라 따로 판정한다. 이전 공산·파시즘 보상 작업의 실행·저장 확인을 이 새 사건 체인의 증거로 재사용하지 않는다.
 
 <a id="evidence-and-maintenance"></a>
 

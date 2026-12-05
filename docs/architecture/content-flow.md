@@ -4,6 +4,8 @@
 
 **2026-12-03 호출 후속:** D05에 책임별 처리 helper를 반영했다. 기존 ID·분기·효과 순서는 유지하며 등록부와 처리를 나눈 것이다. 현재 정의 위치는 [편집 원본 안내](../HOK_RUNTIME_SOURCE_LAYOUT.md)와 [소스 이관 인덱스](../data/HOK_RUNTIME_SOURCE_INDEX.json)에서 찾는다. 나머지 중점 선행·배타·배치 관계 도표는 그 관계가 바뀌지 않아 유지한다. 실행 확인 범위는 [구현 기록](../incidents/2026-12-03-project-refactoring.md)을 따른다.
 
+**2026-12-05 병무청 후속:** `c67b3f58ce03fd8a2b40b6a279efdb9fa568f71c` 위의 미커밋 구현을 읽어 [D20](#d20-mma-callup-sequence)에 중점 완료→90일 예약→추가 소집 선택→다음 회차·영구 종료의 연결을 추가했다. D05의 중국·시민사회 대표 경로와 D06·D07의 선행·배치 관계는 유지한다. 이 후속은 소스 구조 설명이며, 이번 문서 작업에서 게임·정상 90일 진행·저장 검증을 실행하지 않았다.
+
 [아키텍처 목차](README.md) · [프로젝트 README](../../README.md) · [도메인과 scope](domain-model.md) · [유지·갱신 안내](maintenance.md)
 
 <a id="d05-call-and-reference"></a>
@@ -143,10 +145,74 @@ flowchart TB
 
 근거는 [지원 결정](../../common/decisions/HOK_KOR_democratic_support.txt), [범주](../../common/decisions/categories/HOK_KOR_democratic_support.txt), [공용 대상 필터](../../common/scripted_triggers/HOK_KOR_chinese_democratic_support_triggers.txt)와 [기능 명세의 16태그 확장 범위](../HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md#14-2026-11-19-최신-중국-군벌-대상-16태그-확장)다. 이전 실행 결과와 이번 소스 구조 설명을 구분하며, 이 문서화에서 새 기간 진행이나 재구매 시험은 하지 않았다.
 
+<a id="d20-mma-callup-sequence"></a>
+
+## D20 — 병무청의 다섯 차례 추가 소집
+
+화살표는 중점 완료 국가의 **country scope**에서 처리하는 호출·예약·선택과 종료를 나타낸다. `N`은 실제 다섯 개의 회차별 정의를 묶어 표시한 문서 표기이며, 스크립트 매개변수나 무제한 반복문이 아니다. 최초 사건은 중점 완료 90일 뒤, 2~5회는 앞 회차의 수락·보류를 처리한 90일 뒤 예약된다. 미응답 상태에서는 다음 회차를 예약하지 않는다.
+
+```mermaid
+---
+config:
+  theme: dark
+---
+flowchart TB
+    Focus["국민 총동원령 완료<br/>381 completion_reward"]
+    Grant["병무청 I → II 교체<br/>또는 II 직접 지급"]
+    Begin["HOK_KOR_mma_callup_begin<br/>미시작·미종료일 때 한 번 초기화"]
+    Queue["90일 예약<br/>숨은 HOK_KOR_MMA.11~15"]
+    Dispatch{"현재 회차·예약·자격<br/>중복 방지 조건 통과?"}
+    Popup["표시 사건 HOK_KOR_MMA.1~5<br/>popup_N·awaiting_choice 기록"]
+    Answer{"선택 시 can_answer_N<br/>현재 자격·미처리 재확인"}
+    Accept["수락: 인력 +100,000<br/>수락수 +1·회차 처리 표식"]
+    Defer["보류: 추가 인력 없음<br/>같은 회차 처리 표식"]
+    Finish["finish_N<br/>미응답 해제·해결수 +1"]
+    More{"처리한 회차"}
+    Done["5회 완료: completed·ended<br/>병무청 II 상시 효과는 유지"]
+    Invalid["무효·중복·늦은 통지<br/>지급·새 예약 없음"]
+    Loss["파시즘 정부 상실 / II 제거<br/>후크·on_remove·recheck"]
+    Stopped["영구 중단: ended·종료 이유<br/>대기·예약 표식 해제"]
+
+    Focus --> Grant --> Begin -->|첫 회차| Queue
+    Queue --> Dispatch
+    Dispatch -->|통과| Popup --> Answer
+    Dispatch -->|불통과| Invalid
+    Answer -->|수락| Accept --> Finish
+    Answer -->|보류| Defer --> Finish
+    Answer -->|이미 처리·자격 없음| Invalid
+    Finish --> More
+    More -->|1~4회: 다음 회차 번호| Queue
+    More -->|5회| Done
+    Queue -. 현재 자격 상실 .-> Loss
+    Popup -. 현재 자격 상실 .-> Loss
+    Loss --> Stopped
+```
+
+| 경로·상태 | 실제 편집 원본·정의 | 소스에서 확인한 의미 |
+|---|---|---|
+| 중점 → II → 1회 시작 | [381 보상 조각](../../src/runtime/common/national_focus/korea/381_focus_HOK_KOR_nrsc_manpower_coordination/07_completion_reward.part) → [게임 출력](../../common/national_focus/korea.txt), [진행 효과](../../common/scripted_effects/HOK_KOR_mma_callup_effects.txt)의 `HOK_KOR_mma_callup_begin` | 기존 I→II·II 직접 지급 분기 뒤의 공통 지점에서 시작한다. `original_tag = KOR`, 미시작·미종료를 확인하며 시작·종료 이력을 다시 초기화하지 않는다. |
+| 예약 → 숨은 도착 → 표시 | [사건 정의](../../events/HOK_KOR_mma_callup.txt)의 `.11`~`.15` → `dispatch_1`~`dispatch_5` → `.1`~`.5`, [공용 조건](../../common/scripted_triggers/HOK_KOR_mma_callup_triggers.txt)의 `can_dispatch_N`·`can_show_N` | `scheduled_N`, 현재 회차, `shown_N`, `popup_N`, 미응답·미처리를 구분한다. 소스는 표시 사건에 `timeout_days = 365000`을 명시한다. 실제 미응답·시간 경과 동작은 별도 실행 확인이 필요하다. |
+| 선택 → 지급·소비 → 후속 | [진행 효과](../../common/scripted_effects/HOK_KOR_mma_callup_effects.txt)의 `accept_N`·`defer_N`·`finish_N`, [선택 가능 조건](../../common/scripted_triggers/HOK_KOR_mma_callup_triggers.txt)의 `can_answer_N` | 두 선택 모두 회차를 소비하며 수락만 100,000을 지급한다. 1~4회 처리 후 다음 회차를 90일 예약하고, 5회 처리 후 완료·종료를 기록한다. `resolved_N`을 다시 검사하여 같은 회차의 중복 지급을 막는 구조다. |
+| 정부·정신 상실 → 영구 중단 | [정부 변경 후크](../../common/on_actions/HOK_KOR_mma_callup_on_actions.txt), [병무청 II 정의](../../common/ideas/HOK_KOR_fascist_mobilization__002_HOK_KOR_nrsc_manpower_administration_2.txt)의 `on_remove`, [진행 효과](../../common/scripted_effects/HOK_KOR_mma_callup_effects.txt)의 `recheck`·종료 처리 | 후크는 시작·미종료 국가만 진행 효과로 보낸다. 정부 상실·II 제거를 각 이유 표식으로 기록하고 대기·예약 표식을 해제한다. 이벤트 큐의 물리 삭제를 수행한다는 뜻은 아니며, 늦게 도착한 사건은 조건으로 무효화한다. 복귀 시 재시작 경로는 없다. |
+| 오래된 표시 사건·무효 선택 | [사건 정의](../../events/HOK_KOR_mma_callup.txt)의 수락·보류 helper와 `HOK_KOR_MMA.cancelled`, [한글 표시](../../localisation/korean/HOK_KOR_mma_callup_l_korean.yml)의 조건 안내 | 열린 창의 선택지 목록은 상실 뒤에도 기존 A/B로 남는 것을 실제 확인했다. 어느 선택도 helper의 `recheck`와 현재 회차 guard를 통과해야 지급·예약한다. 무효 통지는 추가 지급·예약 없이 닫히며, 정적 툴팁에 이를 명시한다. 별도 `cancelled`는 최초 표시 조건의 대체 선택이며 이미 열린 창에 자동 추가된다고 보장하지 않는다. 중복 창을 닫았다는 사실만으로 유효한 다른 회차를 종료하지 않는다. |
+| 표시 참조 | [동원 중점 조각](../../src/runtime/presentation/localisation/shared/HOK_KOR_fascist_mobilization/focus_text/001.part), [정신 조각](../../src/runtime/presentation/localisation/shared/HOK_KOR_fascist_mobilization/national_spirit_text/002.part), [새 사건·안내 한글](../../localisation/korean/HOK_KOR_mma_callup_l_korean.yml)·[본체 English 채널](../../localisation/english/HOK_KOR_mma_callup_l_english.yml) | 기존 표시 조각은 manifest로 두 본체 채널에 조립된다. 새 사건 파일은 개별 현지화 정의다. 본체 두 채널은 한국어 본문을 유지하고, 실제 영어는 별도 번역 저장소가 제공한다. 키 존재와 실제 UI 표시는 따로 검증한다. |
+
+국가 소유의 표식·변수, 사건 예약과 기존 저장의 관계는 [수명주기 설명](load-and-lifecycle.md#mma-callup-lifecycle-20261205)을 따른다. 설계·검증 범위는 [병무청 후속안](../HOK_KOREAN_COMMUNIST_FASCIST_REWARD_PROSE_PLAN.md#military-manpower-agency-callup-plan)과 후속 구현 기록을 구분해 읽는다. 이 도표의 소스 확인은 실제 정부 변경 callback 호출, 90일 정상 진행, 다섯 사건·양 선택·미응답 UI나 저장 복원을 통과시킨 결과가 아니다.
+
+**문서 그림 확인 — 2026-12-05:** 이 Markdown의 D20 원본을 기존 Mermaid 12.3.0·외부 Playwright 환경으로 다크 SVG/PNG 렌더하고 모든 상자·문구·분기선과 전체 영역을 시각 확인했다. 추출 입력 `D20.mmd`, 최종 `D20.dark.svg`·`D20.dark.png`, 해시·렌더 설정의 `rendered.json`, 소스·링크 대조의 `source-review.json`은 `C:/hoi/test/mma-callup-20261205-01/architecture/`에 있다. SVG 자체에도 다크 배경을 넣어 독립 파일로 열어도 밝아지지 않게 했다. 최초 SVG 후처리 오류본은 같은 폴더의 `attempt1-invalid-xml-postprocessing/`에 최종본과 구분해 보존했다. 편집 원본은 계속 이 Mermaid 블록이며 외부 `.mmd`는 렌더 입력 사본이다.
+
+같은 도표를 다시 렌더할 때는 기존 외부 환경을 사용한다. 이 명령은 문서 그림만 외부 작업 폴더에 만들며 게임이나 런처를 실행하지 않는다.
+
+```powershell
+& 'C:/hoi/test/state-diagrams-render-20261119/venv/Scripts/python.exe' -B 'C:/hoi/test/mma-callup-20261205-01/architecture/render_D20.py'
+```
+
 <a id="content-flow-maintenance"></a>
 
 ## 갱신 조건과 확인 범위
 
 공용 helper의 이름·호출부·scope가 바뀌면 D05를, 직접 선행·상호 배타가 바뀌면 D06을, `relative_position_id`·좌표·offset이 바뀌면 D07과 최신 배치 명세를 함께 갱신한다. 지원 결정의 노출·가용·비용·기간·지급 대상·재구매 규칙이 바뀌면 위 주기 설명도 함께 갱신한다. 플레이어 안내·지역 대상 변경을 하기 전에는 [변경 영향 검토 절차](../HOK_CHANGE_COVERAGE_REVIEW.md)와 관련 [현지화](../../.agents/skills/hok-localisation-review/SKILL.md)·[주 참조](../../.agents/skills/hok-state-reference-review/SKILL.md) 스킬을 먼저 읽는다.
+
+병무청의 시작 호출·예약 시점·회차 조건·선택 처리·정부/정신 상실 종료가 바뀌면 D20과 [대응 수명주기](load-and-lifecycle.md#mma-callup-lifecycle-20261205)를 함께 대조한다. 기존 D05·D14 대표 관계가 그대로라면 전체 도표를 다시 쓰지 않고 변경한 새 경로만 갱신한다.
 
 도면은 전체 중점 트리·모든 사건 체인·전역 후크의 전수 감사가 아니다. 실제 파일 로드, 효과 실행, 표시, 정상 진행, 새 저장 왕복과 기존 저장 호환은 해당 [기능 명세](../HOK_KOREAN_DEMOCRATIC_SUPPORT_INTELLIGENCE_PLAN.md)·사건 기록에서 따로 판정한다. 2026-11-19 최초 문서화는 새 검사·스크립트·렌더러·게임 실행을 포함하지 않았다. 2026-12-03의 D05 실제 렌더와 엔진 초기 로드 비교는 위 후속 구현 기록으로 구분한다.
