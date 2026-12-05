@@ -30,6 +30,7 @@
 
 ## 문서 목록
 
+- [비동맹 왕정 중점 설명 개편·적용 기록](docs/HOK_KOREAN_NONALIGNED_FOCUS_PROSE_PLAN.md): 한국 왕정 중점의 설명 문구를 검토·수정할 때 먼저 읽는다. **한국어·영문 설명 42개 적용·정적 확인 / 실제 UI 미검증**. 복고·대한제국·전제 후속의 왕정 문체와 공유 경로를 정리했다. 이름·효과·조건·배치와 인접 전용 설명 49개는 유지한다. 현재 RT56 플레이셋과 일반판 편집 사본의 차이, 검증 결과와 외부 증거는 [구현 기록](docs/HOK_KOREAN_NONALIGNED_FOCUS_PROSE_PLAN.md#royal-focus-prose-implementation-20261206)을 따른다.
 - [공산주의·파시즘 중점 이름·설명·효과 변경 계획과 적용 상태](docs/HOK_KOREAN_COMMUNIST_FASCIST_REWARD_PROSE_PLAN.md): 두 노선의 보상·이름·설명을 이어서 변경하거나 검증할 때 먼저 읽는다. **2026-12-05 소스·정적·강제 보상·대표 UI/정상 진행 확인** 상태다. 네 일시150을 지정 일일 정치력으로 대체하고 인력175,000·PP100 제거·징병 비율5/10%p와 혁명/국가 연설풍을 반영했다. ordinary r2는70 PASS·0 FAIL, II 직접 지급 r3는76 PASS·0 FAIL이다. 한국어 여운형·영문 파시즘의 대표 중점 각1개를 UI에서 시작·정상 완료했으며 선행은 합성했다. 전체 정치 노선 자연 진행과 구저장 호환을 뜻하지 않는다. 새 저장 재로드·최종 정리와 최초 진단 실패 이력은 [이번 구현 기록](docs/incidents/2026-12-05-korean-ideological-focus-rewards-prose.md)을 따른다.
 - [병무청 이름·마크와 추가 징병 구현](docs/HOK_KOREAN_COMMUNIST_FASCIST_REWARD_PROSE_PLAN.md#military-manpower-agency-callup-implementation): 해당 이름·아이콘·사건을 변경하거나 검증할 때 먼저 읽는다. **별도 구현 승인으로 소스·영문·아이콘 반영**. 최종 국민 총동원령 이후 첫90일, 각 선택 처리90일 뒤 최대5회·수락마다 인력100,000·보류도 회차를 소비한다. 중복 방지·정부/II 상실 영구 종료·구완료 저장 무소급을 구현했으며 소스25/0·합성 엔진50/0과 실제 UI·기간·저장은 [별도 구현 기록](docs/incidents/2026-12-05-military-manpower-administration-callups.md)에서 구분한다.
 

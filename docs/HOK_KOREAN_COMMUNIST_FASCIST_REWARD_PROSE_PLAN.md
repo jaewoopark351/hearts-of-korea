@@ -1,8 +1,88 @@
 # 한국 공산주의·파시즘 중점 이름·설명·효과 변경 계획과 적용 상태
 
-작성·후속 갱신: **2026-12-05 (Asia/Seoul)**. 상태: **기존 보상·문구 구현과 검증은 이전 구현 기록 참조 / 병무청 명칭·마크·주기적 추가 징병은 후속 승인으로 구현, 검증 현황은 11절 참조**.
+작성·후속 갱신: **2026-12-06 (Asia/Seoul)**. 상태: **기존 보상·문구 구현과 검증은 이전 구현 기록 참조 / 병무청 명칭·마크·주기적 추가 징병은 11절 참조 / 원작 중점 이름 복원은 아래 12월 6일 후속 참조**.
 
 최초 요청은 공산주의·파시즘의 **중점 이름, 중점 설명·대사, 중점 효과를 어떻게 함께 구현할지 문서화하는 것**이었다. 그 단계에서는 게임 파일을 수정하지 않았다. 이후 사용자가 구현을 승인하여 최신 지정 보상과 문체를 반영했다. 커밋·푸시·배포는 별도 권한이며 수행하지 않았다.
+
+## 2026-12-06 원작 공산주의·파시즘 중점 이름 일괄 복원
+
+사용자가 원작자 구버전 폴더의 **기존 공산주의·파시즘 중점 이름만 그대로 가져오도록** 요청했다. 앞선 두 재벌 이름 복원보다 넓은 이름 전용 후속 작업이며, 이번에는 Git의 직전 제목을 원본으로 삼지 않고 아래 실제 Workshop 파일을 직접 대조했다.
+
+- 읽기 전용 원본: `C:/Program Files (x86)/Steam/steamapps/workshop/content/394360/2898629778/localisation/english/korea_focus_l_english.yml`. 이 파일은 English 채널이지만 본문은 한국어다. SHA-256: `33ced0082c05f971a6a3cfa381761760f6108adbd7e9c21e9b261fa168d5c83c`.
+- 실제 중점 여부는 원작과 현행 `common/national_focus/korea.txt`의 등록 ID를 함께 확인했다. 내전 안내·일반 TT·설명 키를 제목으로 세거나 교체하지 않았다.
+- 직접 두 원본 조각은 공산주의 **28개**, 파시즘 **31개**의 기존 중점 이름이다. 이 가운데 **34개(공산 18·파시즘 16)**가 달라 원작 문자열로 복원했고, 같은 **25개는 의도적으로 유지**했다. 원작의 띄어쓰기·표기까지 보존했다.
+- 별도 `korea_ideas` 현지화에 있는 기존 파시즘 중점 `KOR_armed_forces_intelligence_command`는 국민정신과 이름 키를 공유한다. 원작·현재 모두 **국군정보사령부**여서 유지했다. 이를 포함한 관련 기존 중점 검토 범위는 **공산 28+파시즘 32=60개**다.
+- 기존 두 재벌 제목도 이미 원작과 같아 유지한다. 신규 `HOK_KOR_*` 중점 이름, 설명·대사·효과·TT·국민정신·사건·결정·그림·배치는 **제외·유지**다. 별도 효과·연구보상 이름을 바꾸지 않았다. 읽은 관련 호출·현지화 범위에서는 변경할 34개 제목 키의 별도 `name=` 연구보상 소비나 `$제목키$` 치환은 발견하지 못했다.
+
+**본체·영문 반영 / 소스·조립 확인 / 실제 UI 미검증.** 본체는 공산·파시즘 공유 원본 2개와 paired header 2개의 필요한 기여 주석만 편집하고, 기존 조립기로 `korea_focus_l_korean.yml`·`korea_focus_l_english.yml` 출력 2개를 갱신했다. 본체 English 채널은 계속 같은 한국어 본문이다. 중점 창·트리·선행 안내가 소비하는 동일 제목 키를 복원했으며, 게임플레이 정의와 등록 ID는 건드리지 않았다.
+
+| 노선 | 제목 키 | 변경 전 | 원작에서 복원한 이름 |
+|---|---|---|---|
+| 공산주의 | `KOR_agitate_the_union` | 노동조합이여, 궐기하라! | 노동조합 포섭 |
+| 공산주의 | `KOR_formation_of_the_provisional_peoples_committee` | 인민의 권력을 세우자! | 임시인민위원회 조직 |
+| 공산주의 | `KOR_lessons_form_the_civil_war` | 혁명전쟁의 교훈 | 내전의 교훈 |
+| 공산주의 | `KOR_korea_manchuria_border_dispute` | 만주의 동포를 잊지 말라! | 남만주 포격도발 |
+| 공산주의 | `KOR_democratic_communism` | 인민이 주인인 공화국 | 민주공산주의 |
+| 공산주의 | `KOR_pain_sharing` | 노농의 고통을 함께 짊어지자 | 고통 분담 |
+| 공산주의 | `KOR_rural_support_plan` | 들판에도 혁명의 결실을! | 농촌 진흥계획 |
+| 공산주의 | `KOR_anti_fascist_coalition` | 반파시스트 공동전선 | 반 파시스트 동맹 |
+| 공산주의 | `KOR_collaborating_with_western_capitalists` | 혁명을 지키기 위한 협상 | 서구 자본가와 협상 |
+| 공산주의 | `KOR_join_the_chinese_united_front` | 항일 연대의 깃발 아래 | 국공합작 가담 |
+| 공산주의 | `KOR_ilboneul_gonggyeoghanda` | 일본 제국주의를 타도하라! | 일본을 공격한다 |
+| 공산주의 | `KOR_soviet_economic_aid` | 사회주의 건설의 연대 | 소련의 경제원조 |
+| 공산주의 | `KOR_request_for_Siberia` | 동시베리아를 향한 제안 | 동시베리아 양도요청 |
+| 공산주의 | `KOR_preparing_for_asian_liberation` | 아시아 인민이여, 일어서라! | 아시아 해방 준비 |
+| 공산주의 | `KOR_support_the_japanese_communist_party` | 일본의 동지들과 함께 | 일본공산당 지원 |
+| 공산주의 | `KOR_support_the_chinese_communist_party` | 중국의 동지들과 함께 | 중국공산당 지원 |
+| 공산주의 | `KOR_overthrow_of_japanese_feudalist` | 일본 인민을 해방하라! | 일본 봉건주의자 공격 |
+| 공산주의 | `KOR_attack_the_western_imperialists` | 아시아의 사슬을 끊어라! | 서구 자본가 공격 |
+| 파시즘 | `KOR_gathering_the_farright_in_the_military` | 애국 장교들이여, 결집하라! | 군내 극우인사 포섭 |
+| 파시즘 | `KOR_korea_reigns_above_the_world` | 세계 위에 군림하는 대한 | 세계위에 군림하는 대한 |
+| 파시즘 | `KOR_anticommunism_agreement_signed` | 반공의 깃발 아래 | 방공협정 서명 |
+| 파시즘 | `KOR_demand_primorye` | 연해주에 대한의 깃발을 | 연해주 요구 |
+| 파시즘 | `KOR_demands_submission_to_mongolia` | 몽골은 복종하라 | 몽골에게 복종 요구 |
+| 파시즘 | `KOR_demand_shandong` | 산둥의 문을 열어라 | 산둥반도 요구 |
+| 파시즘 | `KOR_puppet_mengjiang` | 몽강에 드리운 보호 | 몽강 괴뢰화 |
+| 파시즘 | `KOR_southern_attack` | 남방으로 진격하라 | 남방 공격 |
+| 파시즘 | `KOR_ties_with_anti_communist_allies` | 반공 전선을 결속하라 | 반공 우방과의 유대 |
+| 파시즘 | `KOR_friendship_with_germany` | 베를린과 맞잡은 손 | 독일과의 친선 |
+| 파시즘 | `KOR_join_the_axis` | 추축의 강철 동맹 | 추축국 가입 |
+| 파시즘 | `KOR_korean_general_staff` | 대한의 장군참모 | 한국의 장군참모 |
+| 파시즘 | `KOR_german_technology` | 독일의 기술로 무장하라 | 독일의 기술 |
+| 파시즘 | `KOR_friendship_with_japan` | 도쿄와의 새로운 질서 | 일본과의 친선 |
+| 파시즘 | `KOR_join_the_co_prosperity_sphere` | 대동아공영의 기치 아래 | 공영권 가입 |
+| 파시즘 | `KOR_purchase_japanese_weapons` | 일본의 무기로 진군하라 | 일제 무기 구매 |
+
+별도 영문 번역 저장소 `C:/hoi/Hearts of Korea English Translation Anime Modder's Edition`의 `localisation/english/korea_focus_l_english.yml`도 대응 제목 **34개만** 기존 번역 커밋 `8f12d08001b99758dbb725fbf4476b6a61447909`의 표현으로 복원했다. 이 59개 제목은 원작 한국어와 의미 대조했고, 같은 25개는 유지했다. 원작의 한국어 채널을 영문 번역 파일에 그대로 복사한 것은 아니다. 실제 번역의 설명·조건/효과 안내·기존 왕정 문안과 다른 값은 보존했다.
+
+확인한 내용은 다음과 같다.
+
+1. 원본·헤더·출력의 직전 바이트를 외부에 보존했다. 대상 제목 34개와 새 기여 주석을 되돌리면 본체 6개 파일이 각각 직전 바이트와 완전히 같았다. 따라서 다른 이름·설명·TT·버전·키·기존 주석·BOM·줄끝과 앞선 미커밋 문안도 보존했다.
+2. 조립 후 본체 두 언어 출력에서 대상 59개 제목이 원작과 모두 일치했고, 공유 중점·정신의 국군정보사령부 이름도 일치했다. 영문도 59개 이름이 대응 과거 번역과 일치하며, 34개 제목·기여 주석 외의 바이트는 직전 파일과 같았다.
+3. 기존 조립기 확인은 **174 outputs / 12,618 fragments / 0 stale**였다. 실제 `common/national_focus/korea.txt`와 원작 Workshop 현지화도 작업 전과 같음을 대조했다. 원작 설치 파일·Workshop 파일에는 쓰지 않았다.
+4. 기본 실행 도구에 세션 초기화 오류가 있어 파일 API로 읽고 같은 기존 Python 조립기를 호출했다. 조립 절차나 manifest를 새로 만들거나 바꾸지 않았다. 이 도구 오류를 게임 오류로 귀속하지 않는다.
+5. 새 게임·UI·효과 실행·정상 진행·저장·멀티플레이는 이번 이름 변경에서 실행하지 않았다. 실제 실행에서 새 이름이 표시됐는지, 활성 사본·번역의 최종 승자는 미검증이다. 커밋·푸시·게시도 하지 않았다.
+
+본체 기준 사본과 결과는 `C:/hoi/test/legacy-focus-titles-20261206-01/source-before/`, `restoration-review.json`에 있다. 결과에는 원작 해시·59개 제목의 전후 대응·별도 공유 이름 유지·6개 파일의 보존·최종 SHA-256·조립 결과가 들어 있다. 영문 기준 사본과 결과는 `C:/hoi/test/hok-english-translation-anime/legacy-focus-titles-20261206-01/source-before/korea_focus_l_english.yml`, `restoration-review.json`으로 분리했다. 기존 `chaebol-focus-names-20261206-01` 기록은 앞선 두 이름 복원 당시의 증거로 유지한다. 새 시험·백업·진단 자료를 저장소에 만들지 않았으며, 기존 테스트 PNG 4개는 정리 미결이다. ID·호출·배치·언어 경로 관계가 같아 아키텍처 도표도 의도적으로 유지했다.
+
+## 2026-12-06 두 재벌 중점의 이름 복원
+
+사용자가 가독성을 위해 공산주의·파시즘의 재벌 중점 **이름만 원래대로** 되돌리도록 요청했다. 로컬에 보존된 GitHub 커밋 이력의 `c67b3f5`(`4399eb2`의 부모), `localisation/korean/korea_focus_l_korean.yml`에서 정확한 원래 표기를 확인했다. 사용자 표현의 “재벌 국유화”에 대응하는 원래 제목은 **「재벌 자산 국유화」**였다.
+
+| 키 | 직전 이름 | 복원한 이름 |
+|---|---|---|
+| `KOR_confiscation_of_chaebol_assets` | 착취자의 재산을 인민에게! | 재벌 자산 국유화 |
+| `KOR_taming_the_jaebeol` | 재벌을 국가에 복속시켜라 | 재벌 길들이기 |
+
+**본체·별도 영문 적용·정적 보존 확인 / 새 UI 미검증.** [공산 원본](../src/runtime/presentation/localisation/shared/korea_focus/communism/005.part)·[파시즘 원본](../src/runtime/presentation/localisation/shared/korea_focus/fascism/007.part)의 두 이름 값만 복원하고, 기여 주석을 보강한 뒤 본체 Korean/English의 `korea_focus` 출력 2개를 조립했다. 새 이름을 암시적으로 쓰는 중점 창·트리·선행 안내도 같은 이름 키를 따른다. 이름과 다른 별도 문자열을 전역 치환하지 않았다.
+
+별도 영문 `korea_focus_l_english.yml`도 이전 커밋 `8f12d08001b99758dbb725fbf4476b6a61447909`(`7631e8f`의 부모)에서 확인한 `Nationalise the Oligarchs' Assets`, `Tame the Corporate Oligarchs`로 복원했다. 번역 저장소의 기존 용어 기록과 한국어 원명의 자산·권력집단 구분에도 맞는다. 해당 두 값과 새 기여 주석만 역복원하면 직전 백업과 바이트가 같으며, 설명·왕정 42개 작업·기존 주석·BOM·LF와 별도 AM 파일도 보존했다.
+
+직전 작업 트리의 왕정 설명 42개 및 앞선 공산·파시즘 설명·효과·TT·국민정신 이름은 **의도적 유지**다. ID·기간·선행·배타·가용·AI·보상·배치·자산은 변경하지 않았다. 당시 descriptor·언어 계약·현재 RT56 선택과 일반판 편집 사본의 차이는 [같은 날짜 왕정 설명 구현 기록](HOK_KOREAN_NONALIGNED_FOCUS_PROSE_PLAN.md#royal-focus-prose-implementation-20261206)을 따른다. 실제 UI나 게임을 이번에 다시 실행하지 않았다.
+
+조립 확인은 **174 outputs / 12,618 fragments / 0 stale**였다. 직전 원본·헤더·출력 6개를 기준으로 두 이름과 필요한 기여 주석만 되돌리면 나머지 바이트가 모두 같음을 확인했다. 따라서 설명·다른 값·기존 미커밋 수정·BOM·줄끝도 보존했다. 새 표시 이름의 실제 UI는 미검증이며 과거 화면을 새 결과로 쓰지 않는다.
+
+본체 백업·일회 편집/보존 절차·결과는 `C:/hoi/test/chaebol-focus-names-20261206-01/`의 `source-before/`, `restore_names.py`, `verification.json`, `git-history-names.txt`다. 번역의 증거는 `C:/hoi/test/hok-english-translation-anime/chaebol-focus-names-20261206-01/`의 `source-before/korea_focus_l_english.yml`, `restoration-review.json`으로 분리한다. 새 테스트·백업·진단 파일을 저장소에 만들지 않았고 기존 테스트 PNG 4개는 정리 미결로 유지했다. 표시 이름의 값만 바뀌어 기존 아키텍처 도표의 관계는 의도적으로 유지했다. 커밋·푸시·게시도 수행하지 않았다.
 
 ## 2026-12-05 구현 후속
 
