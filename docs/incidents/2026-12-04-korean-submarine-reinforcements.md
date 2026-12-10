@@ -1,6 +1,6 @@
 # 대한민국 1936년형 잠수함 증원·일반 시작 수정·전대 배치
 
-> **최신 상태 · 2026-12-09:** 원본판 HOK의 1936년형 증원분을 **20척씩 5전대, 총 100척**으로 늘렸다. [100척 증강 후속](#reinforcement-100-20261209)이 현재 소스·정적 확인 기준이다. 아래 50척 구현·실제 실행 관측은 당시 소스의 이력이며, 현재 100척의 실행 증거로 재사용하지 않는다.
+> **최신 상태 · 2026-12-10:** **20척씩 5전대, 총 100척**의 증원 구성은 유지한다. [시작 설계의 국가 이력 이관](#design-history-20261210)이 최신 초기화 경로이며, 수량·함명 구성은 [100척 증강 후속](#reinforcement-100-20261209)을 따른다. 아래 50척 구현·실제 실행 관측은 당시 소스의 이력이며, 현재 100척이나 설계 이관의 실행 증거로 재사용하지 않는다.
 
 ## 범위와 기준
 
@@ -237,3 +237,31 @@ MTG의 `improved_ship_torpedo_launcher` 해금은 같은 설계의 재생산을 
 - 외부 작업 폴더는 **`C:\hoi\test\korean-submarine-lore-20261209\`**다. `source-before/`는 공유 본문·두 header 조각·두 생성 출력·이 기록의 이번 작업 전 사본, `add_procurement_lore.py`는 문구 반영 helper, `implementation-manifest.json`은 문단·원본 전후 해시와 기존 게임플레이 파일의 보존 기준이다. `source-verification.json`은 단일 키·쌍 본문·BOM·기존 문구·게임플레이 해시의 확인 결과다. 앞선100척 증강의 외부 폴더와 자료는 그대로 유지한다.
 - `runtime-assembly-write.txt`는 **174 outputs / 12618 fragments / 2 regenerated**(해당 두 채널 출력만), `runtime-assembly-check.txt`는 **0 stale**을 기록한다. `git -c core.whitespace=cr-at-eol diff --check`가 통과했고 별도 에이전트의 읽기 대조에서도 변경 키·수량 비명시·기존 서사·행동 코드 보존을 확인했다. `record_lore.py`는 이 후속 기록을 남긴 helper다. 새 시험·중간 파일은 저장소 안에 만들지 않았다.
 - 상태는 **문구 반영·정적 확인 완료 / 실제 UI와 외부 영문 번역 미확인·미반영**이다. 게임·설정·플레이셋·저장·지도·Workshop 사본을 변경하지 않았고 커밋·푸시·업로드를 하지 않았다. 앞선 절에 기록한 기존 시험 PNG4개·815,391바이트의 정리 미결도 유지한다.
+
+<a id="design-history-20261210"></a>
+
+## 1936년형 시작 설계의 국가 이력 이관 · 2026-12-10
+
+사용자는 생산 목록에서 `Type VII-K Class 1936 Batch-I`만 신규 설계처럼 위에 강조되는 이유를 검토한 뒤, 기술·설계를 기존 시작 함선과 같은 국가 이력으로 옮기도록 구현을 승인했다. 작업 기준은 `C:\hoi\hearts_of_korea`, branch `feat/korean-focus-expansion-ai`, HEAD `8847671d58b9f40c46fd43b2cdaa6147b306d3a2`다. 기존 전함·순양함에도 설계 정의는 있었으며, 차이는 설계 유무가 아니라 기존 국가 이력의 설계와 startup 효과에서 뒤늦게 생성한 증원 설계의 초기화 경로였다. 바닐라 생산 GUI에는 `naval_equipment_info_entry`의 `GFX_new_naval_equipment_glow`가 있으나, 강조·정렬을 결정하는 엔진 내부 상태를 소스 읽기만으로 재현한 것은 아니다.
+
+### 현재 편집 원본과 이전 위치
+
+| 대상 | 이전 위치·역할 | 현재 위치·역할 |
+|---|---|---|
+| MTG 어뢰 II 기술, legacy 기초 잠수함 기술 | [공용 증원 효과](../../common/scripted_effects/HOK_KOR_starting_submarines_effects.txt) 안의 `set_technology` | [국가 이력 조각006](../../src/runtime/core/history/countries/KOR%20-%20Korea/006_technology_and_doctrines.part)의 기존 DLC별 시작 기술 분기에 통합. 기술 해금 자체와 MTG 수상함 어뢰관 II의 기존 부수 해금은 유지한다. |
+| `Type VII-K Class 1936` 설계 | 공용 효과의 MTG/legacy `create_equipment_variant` | [국가 이력 조각008](../../src/runtime/core/history/countries/KOR%20-%20Korea/008_starting_resources_and_state.part)의 시작 설계. MTG의 선체 II·어뢰관 II 두 모듈·엔진 II·`KOR_FISH`, legacy의 `submarine_2`·`KOR_SS_HISTORICAL`, 설계명·`parent_version`을 보존한다. 기존 `Type VII-K Class` 등 다른 설계도 유지한다. |
+| 엔진용 국가 이력 | [게임용 KOR 국가 이력](../../history/countries/KOR%20-%20Korea.txt) | 동일한 출력 경로를 [기존 manifest](../../src/runtime_manifest.json)의 순서로 재조립한다. 조각006·008이 편집 원본이며 생성 출력을 직접 편집하지 않는다. |
+| 100척 지급과 중복 방지 | 공용 효과의 기술·설계 등록 뒤 DLC별 OOB 로드 | 공용 효과에는 DLC별 `load_oob`, eligible/granted 검사와 지급 후 granted 기록을 남긴다. [MTG OOB](../../history/units/HOK_KOR_starting_submarines_mtg.txt)·[legacy OOB](../../history/units/HOK_KOR_starting_submarines_legacy.txt)의 100척·5전대·함명·모항과 일반·중견국·강대국 호출자는 유지한다. |
+
+기술과 설계를 새 게임 history에서 먼저 등록하고 startup은 배치만 담당하게 하는 변경이다. 기존 저장의 기술·설계를 삭제하거나 새 설계로 교체하는 이관은 추가하지 않는다. `v1_eligible`·`v1_granted` ID와 기존 지급 이력을 유지하므로 이미 받은 100척 또는 과거 50척을 다시 지급하도록 바꾸지 않는다. 기존 저장의 실제 재로드·표시 결과는 별도 확인 대상이다.
+
+### 증거 위치와 검증 경계
+
+이번 소스 사본·조립·확인 자료는 **`C:\hoi\test\starting-submarine-history-20261210\`**에 있다. `before/`는 두 국가 이력 조각·공용 effect·생성 이력·두 OOB·두 호출자, 총8파일의 수정 전 사본이며 `baseline.json`은 당시 경로·크기·SHA-256·BOM·줄끝 기록이다. `verify_history_migration.py`와 `verification.json`은 이번 이관의 정적 확인 절차·결과, `build-check.txt`는 조립 일치, `diff-check.txt`는 공백 확인 결과다. 저장소가 편집 원본이고 외부 사본은 증거 자료이며 게임 입력이 아니다. 앞선 `korean-submarines-50-20261204`, `korean-submarines-normal-start-20261204`, `korean-submarines-100-20261209`, `korean-submarine-lore-20261209` 폴더와 당시 관측은 이동·수정하지 않는다.
+
+- **의도적 유지:** D05는 중국·시민사회 등 대표 호출 경로, D13은 기록된 물리 실행 구성, D14는 국가 이력·런타임·저장 구분의 개념도다. 이번 잠수함의 세부 등록 위치는 해당 그림의 노드·선을 바꾸지 않으므로 다이어그램·이미지·갤러리와 다크 설정을 유지하고 이 기록에서 현재 경로를 연결한다.
+- **제외:** 수량·모듈·함명·항구·기존 전력·AI·밸런스·서사·현지화·외부 번역·RT56·Workshop 사본·descriptor·플레이셋 변경, 기존 시험 PNG4개 정리. 기존 기록의 수량·성능·UI 결과를 이번 초기화 이관의 통과로 옮기지 않는다.
+- **기존 시험 산출물 정리 미결:** `docs/assets/korean-fascist-mobilization-validation-20260923/`의 PNG4개·**815,391바이트**가 남아 있음을 최종 읽기 확인했다. 이번 범위에서 이동·삭제하지 않았다.
+- **소스·정적 확인 완료:** `verification.json`은 **49항목 통과**다. 중괄호·따옴표, 기존 설계11개와 이관한 DLC별 설계2개의 토큰 보존·단일 등록, 기술 등록의 선행, 공용 effect의 배치·DLC·일회 지급 조건·표식 순서 보존을 확인했다. 두 OOB는 수정 전 사본과 바이트가 같고, 양쪽 모두 20척씩5전대·100척의 설계 참조를 유지한다. 일반·중견국 startup과 강대국 호출자도 바이트가 같다. 생산 원본·출력의 BOM·CRLF를 보존했고 생성 출력은 `history/countries/KOR - Korea.txt` 하나만 갱신했다. 조립 확인은 **174 outputs / 12618 fragments / 0 stale**다.
+- **공백 확인:** 저장소의 `.part`는 `-text`이므로 기본 `git diff --check`가 기존 CRLF를 새 행의 공백으로 잡은 초기 결과는 `diff-check-default-crlf.txt`에 구분해 남겼다. 소스 줄끝을 바꾸지 않고 명령 단위 `core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol`로 확인한 `diff-check.txt`는 통과했다.
+- **실제 로드·UI·효과·저장 미검증:** 수정 전부터 사용자가 실행 중인 HOI4 PID1456은 그대로 유지했으며 게임을 재시작하거나 설정·저장을 변경하지 않았다. 그 실행의 로그에 기록된 **1.20.1.0.0fd1 (fd0a)**·HOK와 외부 English Translation 구성은 수정 전 관측이다. 신규 설계 강조 해제와100척 지급을 이번 변경으로 확인한 결과가 아니다. 변경 적용에는 완전 재시작 후 새 게임이 필요하며, DLC별 시작·기존 저장 재로드·장기 진행·멀티플레이도 이번에 실행하지 않았다. 커밋·푸시·패키징·업로드는 하지 않았다.
