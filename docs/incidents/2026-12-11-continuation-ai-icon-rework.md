@@ -24,7 +24,7 @@
 - `root-generation-records.json`, `focus-inventory/generated/`, `focus90-generation-records/`, `spirit-decision-inventory/generated-metadata/`: 실제 생성 프롬프트·도구·날짜·입력·원본·선택 파일·해시. 모델 식별자는 내장 도구에서 제공되지 않아 추정하지 않는다.
 - `integration-plan.json`, `all-export-mapping.json`: 생성 완료·미완료·유지 목록과 새 연결 계획. 외부 작업용 자료이며 런타임에서 참조하지 않는다.
 
-선택한 생성 원본은 `src/artwork/HOK_CONTINUATION/ai_icon_rework/`에 보존한다. 최종 DDS는 `gfx/interface/{goals,ideas,decisions}/HOK_KOR/ai_rework/`, 새 등록은 `interface/HOK_KOR_ai_icon_rework.gfx`를 사용한다. 실제 통합 전 경로 계획과 파일 존재·등록 확인은 구분한다. 기존 생성 원본·원작 왕관·태극·기업 로고와 과거 크레딧은 보존한다.
+최초 통합 때 선택한 생성 원본은 `src/artwork/HOK_CONTINUATION/ai_icon_rework/`에 보존했다. 같은 날 후속 외부 보관·저장소 PNG 사본 제거 완료와 이전 차단 이력은 아래 [후속 보관 기록](#original-archive-followup)을 따른다. 최종 DDS는 `gfx/interface/{goals,ideas,decisions}/HOK_KOR/ai_rework/`, 새 등록은 `interface/HOK_KOR_ai_icon_rework.gfx`를 사용한다. 실제 통합 전 경로 계획과 파일 존재·등록 확인은 구분한다. 기존 생성 원본·원작 왕관·태극·기업 로고와 과거 크레딧은 보존한다.
 
 새 중심 삽화는 내장 `image_gen.imagegen`으로 제작하며 공개 소재 합성이나 사람이 그린 원화로 표시하지 않는다. 분야·정치색, 정책별 큰 소재, 종류별 전용 구도를 적용한다. 일반 중점 100×88, 국민정신 60×68, 결정 32×32, 범주 51×40으로 기계적 내보내기를 준비한다. 기존 실제 강화 배지는 확인된 원본 픽셀만 보존하며, 다른 정책에서 빌린 그림의 단계 표시를 새 정책의 단계로 승계하지 않는다.
 
@@ -86,3 +86,15 @@ CNDP 13개 미채택 시안은 이번 작업에서 새로 만든 파일만 외�
 전체 원본 제작·정적 실제 크기 검토·전용 DDS/GFX 통합·이미지 필드만의 변경·기존 자산 보존·대표 UI와 동일 버전 로그·최신 설정 복원까지 위 범위에서 확인했다. 새 중점의 선택 가능/진행/완료와 실제 광택 애니메이션, 모든 새 범주의 표시·활성 결정, 정치/군종 전체 분기 화면은 확인하지 않았다. 시민 범주는 `HOK_KOR_civic_panel_unlocked`가 필요해 초기 화면에 보이지 않았으며 이를 강제로 열지 않았다. 콘솔 열기 키 한 번에 화면 변화가 없어 추가 명령·강제 효과를 실행하지 않았다. 게임을 진행하거나 저장하지 않았고, 보상 실행·구저장·1939·다른 플레이셋/번역/RT56·장기/DLC 조합·멀티플레이는 이번 이미지 검증으로 보증하지 않는다.
 
 기존 `docs/assets/korean-fascist-mobilization-validation-20260923/`의 시험 PNG 4개·815,391바이트는 정리 미결로 유지했다. 과거 20261106 보관 경로의 부재와 실제 존재하는 20261105 경로의 내용 미대조는 [계획의 위치 기록](../HOK_CONTINUATION_AI_ICON_REWORK_PLAN.md#8-현재-자료-위치-차이와-정리-미결)을 유지한다. 이번 생성 원본·helper·검증 경로와 혼동하지 않는다.
+
+<a id="original-archive-followup"></a>
+
+## 같은 날 후속: AI 제작 원본 외부 보관
+
+이미지 통합 커밋 `7559fbe` 이후 사용자가 원본 PNG 345개의 외부 이관과 AGENTS.md·SKILL.md 수정을 요청했다. 새 작업 경로는 `C:\hoi\test\archive-ai-icon-originals-20261211-01\`, 외부 보관본은 그 아래 `original\src\artwork\HOK_CONTINUATION\ai_icon_rework\`다. 원본 341종과 편집 입력 4개·총 833,905,569바이트를 복사했고 원본/사본 크기·SHA-256의 복사 후·독립 대조는 모두 일치했다. 실제 기록·이전/현재 경로·원본/사본 역할은 [보관 안내 6절](../HOK_DEVELOPMENT_ARTIFACT_ARCHIVE.md#ai-icon-originals-20261211)과 현행 manifest의 `original_archive`를 따른다.
+
+최초에는 자동 승인 검토가 저장소 사본 제거 명령을 실행 전에 `blocked by policy`로 차단했고 추가 사유는 제공하지 않았다. 그 뒤 사용자가 PNG 345개 제거를 명시 요청했다. 새 작업 `C:\hoi\test\remove-ai-icon-original-copies-20261211-01\`에서 제거 직전 저장소/외부 보관본 345개·833,905,569바이트의 크기·SHA-256을 재확인하고, 명시 목록의 PNG 사본 345개만 제거했다. **현재는 외부 보관·검증 및 저장소 PNG 제거 완료**이며 기존 위치에는 README만 남는다. 이전 차단 단계의 `archive-record.json`·`final-verification.json`은 새 작업의 `*.before` 사본으로 보존하고, 현행 manifest·보관 기록은 완료 상태로 갱신한다.
+
+Git 이력은 유지했다. 게임용 DDS·GFX·콘텐츠 참조와 기존 게임 검증 결과는 변경하지 않았다. 이번에는 복사 무결성·문서/manifest 연결·게임용 파일 보존만 확인하며 게임을 새로 실행하거나 과거 UI 결과를 새 실행으로 재사용하지 않는다. 런타임 콘텐츠→GFX→DDS 관계가 같으므로 표시 자산·로드 관계 도표는 의도적으로 유지하고 새 렌더를 만들지 않았다.
+
+이후 사용자가 PNG 345개만 Git 과거 이력에서도 제거하도록 별도 요청했다. 작업 파일을 유지한 채 원래 구현 커밋 `7559fbe`의 tree에서 해당 PNG만 제외한 `e661b7c`로 교체했고 작성자·날짜·부모·메시지는 보존했다. 게임용 결과와 다른 파일은 동일하며, 기존 Git 전체 복구본·이전/새 커밋 대응·명시적 lease를 사용한 원격 갱신·새 mirror 복제·무관한 객체 1,001개 보존·실제 용량 감소는 [별도 이력 정리 기록](../HOK_DEVELOPMENT_ARTIFACT_ARCHIVE.md#ai-png-history-cleanup-20261211)을 따른다. 앞선 파일 이관 단계의 Git 이력 유지 기록을 이 후속 작업의 현재 상태로 재사용하지 않는다.
