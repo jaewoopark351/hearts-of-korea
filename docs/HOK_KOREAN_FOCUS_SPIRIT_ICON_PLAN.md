@@ -1,5 +1,7 @@
 # 한국 신규 중점·국민정신 아이콘 개선 계획
 
+> 추가 아이콘 AI 재제작 — 2026-12-11: 원작자 구버전 이미지를 보존하고 계속개발팀이 추가한 그림을 개선할 때는 [후속 AI 재제작 계획](HOK_CONTINUATION_AI_ICON_REWORK_PLAN.md)을 먼저 읽는다. 문서화 후 별도 구현 요청으로 **중점 207개·국민정신 116개·디시전 51개·카테고리 11개**를 새 전용 그림·sprite로 연결했고 24개는 유지했다. 생성 출처·정적 검사·1.20.2 대표 UI와 미검증 상태·설정 복원은 [구현 기록](incidents/2026-12-11-continuation-ai-icon-rework.md)·[현행 manifest](data/HOK_CONTINUATION_AI_ICON_REWORK_MANIFEST.json)를 따른다. 아래 2026-09-22 제작 방침과 이력은 당시 범위로 유지한다.
+
 > 후속 상태 — 2026-09-22: 사용자의 구현 요청으로 아래 계획의 신규 중점 60개·국민정신 29개 이미지 교체를 적용했다. [구현·검증 기록](incidents/2026-09-22-korean-focus-icons.md), [실제 전후 비교](assets/korean-focus-icons/index.html), [사용 소재·크레딧](HOK_KOREAN_FOCUS_ICON_CREDITS.md)을 따른다. 아래의 미승인·미실행 표기는 최초 문서화 시점의 기록으로 보존한다.
 
 > 후속 색상 구현 — 2026-09-22: [색상 재구성 계획](HOK_KOREAN_FOCUS_ICON_COLOR_PLAN.md)에 따라 신규 60개·29개의 배경색 분류를 적용했다. DDS 82개를 수정하고 기존 해군·공군 국민정신 7개를 유지했다. [색상 구현·검증 기록](incidents/2026-09-22-korean-focus-icon-colors.md)과 [새 색상 비교](assets/korean-focus-icon-colors/index.html)를 따른다. 정적 검증은 통과했으며, 이번 색상의 게임 실행은 하지 않았다. 앞선 UI 표본은 새 색상의 검증 증거가 아니다. 아래 본문은 최초 문서화 시점의 기록으로 보존한다.

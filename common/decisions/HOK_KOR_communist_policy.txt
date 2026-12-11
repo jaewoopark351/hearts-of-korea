@@ -4,7 +4,8 @@ HOK_KOR_communist_policy_projects = {
 
 	#20260922_kpopmodder: Use only 150 political power for this project; remove civilian-factory occupancy and human/AI factory gates.
 	HOK_KOR_yeo_joint_purchasing_project = {
-		icon = GFX_HOK_KOR_decision_yeo_joint_purchasing
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_yeo_joint_purchasing_project
 		allowed = { original_tag = KOR }
 		visible = {
 			HOK_KOR_refactor_decision_HOK_KOR_yeo_joint_purchasing_project_visible = yes

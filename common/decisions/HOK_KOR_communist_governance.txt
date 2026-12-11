@@ -4,7 +4,8 @@ HOK_KOR_communist_governance_programs = {
 
 	#20260922_kpopmodder: Apply the selected governance program for 90 days and recover all temporary effects on cancellation or expiry.
 	HOK_KOR_yeo_labor_compact_project = {
-		icon = GFX_HOK_KOR_decision_yeo_labor_compact
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_yeo_labor_compact_project
 		allowed = { original_tag = KOR }
 		visible = {
 			HOK_KOR_refactor_decision_HOK_KOR_yeo_labor_compact_project_visible = yes

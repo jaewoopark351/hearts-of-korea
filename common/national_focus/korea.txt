@@ -9485,7 +9485,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_link_power_grids
 		#20260922_kpopmodder: Distinguish power with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_link_power_grids
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_link_power_grids
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_comprehensive_national_development_plan
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9506,7 +9507,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_industrial_power_allocation
 		#20260922_kpopmodder: Distinguish power with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_industrial_power_allocation
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_industrial_power_allocation
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_link_power_grids
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9530,7 +9532,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_industrial_measurement_standards
 		#20260922_kpopmodder: Distinguish measurement with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_industrial_measurement_standards
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_industrial_measurement_standards
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_industrial_power_allocation
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9557,7 +9560,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_factory_safety_inspections
 		#20260922_kpopmodder: Distinguish safety with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_factory_safety_inspections
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_factory_safety_inspections
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_industrial_measurement_standards
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9579,7 +9583,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_national_power_coordination
 		#20260922_kpopmodder: Distinguish power with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_national_power_coordination
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_national_power_coordination
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_factory_safety_inspections
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9603,7 +9608,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_technical_colleges
 		#20260922_kpopmodder: Distinguish technical education with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_technical_colleges
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_technical_colleges
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_seoul_national_university_expansion
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9630,7 +9636,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_workshop_apprenticeships
 		#20260922_kpopmodder: Distinguish workforce with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_workshop_apprenticeships
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_workshop_apprenticeships
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_technical_colleges
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9651,7 +9658,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_workers_night_schools
 		#20260922_kpopmodder: Distinguish night school with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_workers_night_schools
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_workers_night_schools
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_workshop_apprenticeships
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9674,7 +9682,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_university_industry_labs
 		#20260922_kpopmodder: Distinguish research labs with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_university_industry_labs
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_university_industry_labs
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_workers_night_schools
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9701,7 +9710,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_skilled_workforce
 		#20260922_kpopmodder: Distinguish workforce with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_skilled_workforce
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_skilled_workforce
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_university_industry_labs
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9725,7 +9735,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_production_review
 		#20260922_kpopmodder: Distinguish production review with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_production_review
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_production_review
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_development_of_heavy_industry
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9748,7 +9759,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_standardized_mass_production
 		#20260922_kpopmodder: Distinguish mass production with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_standardized_mass_production
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_standardized_mass_production
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_production_review
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9770,7 +9782,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_flexible_production_lines
 		#20260922_kpopmodder: Distinguish flexible production with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_flexible_production_lines
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_flexible_production_lines
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_production_review
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9792,7 +9805,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_production_quality_assurance
 		#20260922_kpopmodder: Distinguish quality with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_production_quality_assurance
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_production_quality_assurance
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_production_review
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9813,7 +9827,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_integrated_production_planning
 		#20260922_kpopmodder: Distinguish production planning with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_integrated_production_planning
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_integrated_production_planning
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_production_quality_assurance
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9849,7 +9864,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_regional_industry_fund
 		#20260922_kpopmodder: Distinguish industrial investment with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_regional_industry_fund
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_regional_industry_fund
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_first_new_city_plan
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9872,7 +9888,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_pyeongan_machine_workshops
 		#20260922_kpopmodder: Distinguish machine workshops with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_pyeongan_machine_workshops
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pyeongan_machine_workshops
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_regional_industry_fund
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9895,7 +9912,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_gangwon_electrical_workshops
 		#20260922_kpopmodder: Distinguish electrical workshops with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_gangwon_electrical_workshops
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_gangwon_electrical_workshops
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_pyeongan_machine_workshops
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9916,7 +9934,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_chungcheong_supplier_network
 		#20260922_kpopmodder: Distinguish supplier network with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_chungcheong_supplier_network
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_chungcheong_supplier_network
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_gangwon_electrical_workshops
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9939,7 +9958,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_gyeongsang_export_workshops
 		#20260922_kpopmodder: Distinguish shipbuilding with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_gyeongsang_export_workshops
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_gyeongsang_export_workshops
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_chungcheong_supplier_network
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9962,7 +9982,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_procurement_contracts
 		#20260922_kpopmodder: Distinguish procurement contract with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_procurement_contracts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_procurement_contracts
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_army_augmentation
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -9994,7 +10015,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_ammunition_standards
 		#20260922_kpopmodder: Distinguish procurement with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_ammunition_standards
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_ammunition_standards
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_procurement_contracts
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10015,7 +10037,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_ordnance_inspection
 		#20260922_kpopmodder: Distinguish ordnance inspection with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_ordnance_inspection
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_ordnance_inspection
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_ammunition_standards
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10047,7 +10070,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_field_maintenance
 		#20260922_kpopmodder: Distinguish field maintenance with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_field_maintenance
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_field_maintenance
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_ammunition_standards
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10077,7 +10101,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_distributed_ordnance_depots
 		#20260922_kpopmodder: Distinguish procurement with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_distributed_ordnance_depots
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_distributed_ordnance_depots
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_ordnance_inspection
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10109,7 +10134,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_staff_exercises
 		#20260922_kpopmodder: Distinguish staff with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_staff_exercises
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_staff_exercises
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_research_army_doctrine
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10132,7 +10158,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_winter_training
 		#20260922_kpopmodder: Distinguish winter with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_winter_training
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_winter_training
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_staff_exercises
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10153,7 +10180,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_mountain_reconnaissance
 		#20260922_kpopmodder: Distinguish reconnaissance with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_mountain_reconnaissance
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mountain_reconnaissance
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_staff_exercises
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10182,7 +10210,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_radio_coordination
 		#20260922_kpopmodder: Distinguish radio with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_radio_coordination
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_radio_coordination
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_staff_exercises
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10211,7 +10240,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_joint_arms_exercises
 		#20260922_kpopmodder: Distinguish staff with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_joint_arms_exercises
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_joint_arms_exercises
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_radio_coordination
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10233,7 +10263,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_rapid_repairs
 		#20260922_kpopmodder: Distinguish naval repair with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_rapid_repairs
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_rapid_repairs
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_daehanminguk_haegun
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10254,7 +10285,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_archipelago_training
 		#20260922_kpopmodder: Distinguish naval maneuver with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_archipelago_training
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_archipelago_training
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_rapid_repairs
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10281,7 +10313,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_escort_school
 		#20260922_kpopmodder: Distinguish escort with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_escort_school
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_escort_school
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_rapid_repairs
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10309,7 +10342,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_anti_submarine_school
 		#20260922_kpopmodder: Distinguish antisubmarine with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_anti_submarine_school
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_anti_submarine_school
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_rapid_repairs
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10351,7 +10385,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_coastal_fire_control
 		#20260922_kpopmodder: Distinguish coastal fire with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_coastal_fire_control
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_coastal_fire_control
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_anti_submarine_school
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10372,7 +10407,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_fleet_staff_college
 		#20260922_kpopmodder: Distinguish fleet staff with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_fleet_staff_college
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_fleet_staff_college
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_invitation_of_foreign_naval_designers
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10394,7 +10430,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_underway_replenishment
 		#20260922_kpopmodder: Distinguish naval logistics with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_underway_replenishment
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_underway_replenishment
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_fleet_staff_college
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10415,7 +10452,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_deck_training
 		#20260922_kpopmodder: Distinguish carrier deck with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_deck_training
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_deck_training
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_fleet_staff_college
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10444,7 +10482,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_naval_air_coordination
 		#20260922_kpopmodder: Distinguish naval air with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_naval_air_coordination
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_naval_air_coordination
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_fleet_staff_college
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10478,7 +10517,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_amphibious_rehearsals
 		#20260922_kpopmodder: Distinguish amphibious with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_amphibious_rehearsals
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_amphibious_rehearsals
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_naval_air_coordination
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10508,7 +10548,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_domestic_aircraft_designs
 		#20260922_kpopmodder: Distinguish domestic aircraft design with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_domestic_aircraft_designs
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_domestic_aircraft_designs
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_korea_aerospace_industry
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10552,7 +10593,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_foreign_aircraft_designs
 		#20260922_kpopmodder: Distinguish foreign aircraft design with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_foreign_aircraft_designs
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_foreign_aircraft_designs
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_korea_aerospace_industry
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10582,7 +10624,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_formation_flying
 		#20260922_kpopmodder: Distinguish formation with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_formation_flying
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_formation_flying
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_korea_aerospace_industry
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10603,7 +10646,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_air_maintenance_school
 		#20260922_kpopmodder: Distinguish air maintenance with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_air_maintenance_school
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_air_maintenance_school
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_formation_flying
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10626,7 +10670,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_combat_lessons_center
 		#20260922_kpopmodder: Distinguish formation with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_combat_lessons_center
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_combat_lessons_center
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_air_maintenance_school
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10648,7 +10693,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_parliamentary_committee
 		#20260922_kpopmodder: Distinguish parliament with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_parliamentary_committee
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_parliamentary_committee
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_strengthen_government_support
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10672,7 +10718,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_civil_service_audit
 		#20260922_kpopmodder: Distinguish administration with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_civil_service_audit
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civil_service_audit
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_parliamentary_committee
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10692,7 +10739,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_technical_civic_schools
 		#20260922_kpopmodder: Distinguish civic education with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_technical_civic_schools
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_technical_civic_schools
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_parliamentary_committee
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10743,7 +10791,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_rural_education_missions
 		#20260922_kpopmodder: Distinguish rural education with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_rural_education_missions
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_rural_education_missions
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_technical_civic_schools
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10763,7 +10812,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_public_accounts_committee
 		#20260922_kpopmodder: Distinguish administration with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_public_accounts_committee
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_public_accounts_committee
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_parliamentary_committee
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10788,7 +10838,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_volunteer_liaison_bureau
 		#20260922_kpopmodder: Distinguish volunteer liaison with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_volunteer_liaison_bureau
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_volunteer_liaison_bureau
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_korean_volunteer_corps
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10812,7 +10863,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_overseas_medical_detachments
 		#20260922_kpopmodder: Distinguish medical with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_overseas_medical_detachments
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_overseas_medical_detachments
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_volunteer_liaison_bureau
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10836,7 +10888,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_volunteer_supply_depots
 		#20260922_kpopmodder: Distinguish volunteer supply with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_volunteer_supply_depots
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_volunteer_supply_depots
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_volunteer_liaison_bureau
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10857,7 +10910,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_expeditionary_lessons
 		#20260922_kpopmodder: Distinguish expeditionary lessons with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_expeditionary_lessons
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_expeditionary_lessons
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_volunteer_liaison_bureau
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10881,7 +10935,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_overseas_relief_network
 		#20260922_kpopmodder: Distinguish relief with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_overseas_relief_network
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_overseas_relief_network
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_expeditionary_lessons
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10906,7 +10961,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_asian_trade_secretariat
 		#20260922_kpopmodder: Distinguish trade secretariat with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_asian_trade_secretariat
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_asian_trade_secretariat
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = KOR_founding_of_the_asian_union
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10930,7 +10986,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_asian_customs_convention
 		#20260922_kpopmodder: Distinguish customs with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_asian_customs_convention
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_asian_customs_convention
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_asian_trade_secretariat
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10957,7 +11014,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_asian_development_fund
 		#20260922_kpopmodder: Distinguish allied development with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_asian_development_fund
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_asian_development_fund
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_asian_customs_convention
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -10979,7 +11037,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_asian_armaments_commission
 		#20260922_kpopmodder: Distinguish armaments commission with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_asian_armaments_commission
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_asian_armaments_commission
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_asian_trade_secretariat
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -11002,7 +11061,8 @@ focus_tree = {
 	focus = {
 		id = HOK_KOR_asian_license_agreement
 		#20260922_kpopmodder: Distinguish license with a dedicated policy icon.
-		icon = GFX_HOK_KOR_focus_asian_license_agreement
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_asian_license_agreement
 		#20260921_kpopmodder: Space this branch using the documented layout anchor; preserve focus gameplay.
 		relative_position_id = HOK_KOR_asian_armaments_commission
 		#20260921_kpopmodder: Compact sector spacing while keeping focus and nameplate lanes clear.
@@ -11034,7 +11094,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a selectable communist economic policy without changing existing prerequisites.
 	focus = {
 		id = HOK_KOR_yeo_cooperative_registry
-		icon = GFX_HOK_KOR_focus_yeo_cooperative_registry
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_cooperative_registry
 		relative_position_id = KOR_rural_support_plan
 		x = -5
 		y = 1
@@ -11055,7 +11116,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a selectable communist economic policy without changing existing prerequisites.
 	focus = {
 		id = HOK_KOR_yeo_joint_purchasing
-		icon = GFX_HOK_KOR_focus_yeo_joint_purchasing
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_joint_purchasing
 		relative_position_id = HOK_KOR_yeo_cooperative_registry
 		x = -2
 		y = 1
@@ -11076,7 +11138,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a selectable communist economic policy without changing existing prerequisites.
 	focus = {
 		id = HOK_KOR_yeo_rural_credit
-		icon = GFX_HOK_KOR_focus_yeo_rural_credit
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_rural_credit
 		relative_position_id = HOK_KOR_yeo_cooperative_registry
 		x = 2
 		y = 1
@@ -11097,7 +11160,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a selectable communist economic policy without changing existing prerequisites.
 	focus = {
 		id = HOK_KOR_yeo_cooperative_workshops
-		icon = GFX_HOK_KOR_focus_yeo_cooperative_workshops
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_cooperative_workshops
 		relative_position_id = HOK_KOR_yeo_joint_purchasing
 		x = 2
 		y = 1
@@ -11119,7 +11183,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a selectable communist economic policy without changing existing prerequisites.
 	focus = {
 		id = HOK_KOR_yeo_cooperative_federation
-		icon = GFX_HOK_KOR_focus_yeo_cooperative_federation
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_cooperative_federation
 		relative_position_id = HOK_KOR_yeo_cooperative_workshops
 		x = 0
 		y = 1
@@ -11142,7 +11207,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a selectable communist economic policy without changing existing prerequisites.
 	focus = {
 		id = HOK_KOR_pak_machine_tool_allocation
-		icon = GFX_HOK_KOR_focus_pak_machine_tool_allocation
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_machine_tool_allocation
 		relative_position_id = KOR_heavy_industry_concentration
 		x = 10
 		y = 1
@@ -11163,7 +11229,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a selectable communist economic policy without changing existing prerequisites.
 	focus = {
 		id = HOK_KOR_pak_capital_goods_board
-		icon = GFX_HOK_KOR_focus_pak_capital_goods_board
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_capital_goods_board
 		relative_position_id = HOK_KOR_pak_machine_tool_allocation
 		x = -2
 		y = 1
@@ -11184,7 +11251,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a selectable communist economic policy without changing existing prerequisites.
 	focus = {
 		id = HOK_KOR_pak_steel_delivery_schedules
-		icon = GFX_HOK_KOR_focus_pak_steel_delivery_schedules
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_steel_delivery_schedules
 		relative_position_id = HOK_KOR_pak_machine_tool_allocation
 		x = 2
 		y = 1
@@ -11205,7 +11273,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a selectable communist economic policy without changing existing prerequisites.
 	focus = {
 		id = HOK_KOR_pak_industrial_reporting
-		icon = GFX_HOK_KOR_focus_pak_industrial_reporting
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_industrial_reporting
 		relative_position_id = HOK_KOR_pak_capital_goods_board
 		x = 2
 		y = 1
@@ -11226,7 +11295,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a selectable communist economic policy without changing existing prerequisites.
 	focus = {
 		id = HOK_KOR_pak_heavy_industry_dispatch
-		icon = GFX_HOK_KOR_focus_pak_heavy_industry_dispatch
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_heavy_industry_dispatch
 		relative_position_id = HOK_KOR_pak_industrial_reporting
 		x = 0
 		y = 1
@@ -11248,7 +11318,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend the completed communist economic policy with a rewarding domestic governance focus.
 	focus = {
 		id = HOK_KOR_yeo_worker_peasant_congress
-		icon = GFX_HOK_KOR_focus_yeo_worker_peasant_congress
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_worker_peasant_congress
 		#20260922_kpopmodder: Branch governance and technical administration side by side after the economic policy capstone.
 		relative_position_id = HOK_KOR_yeo_cooperative_federation
 		x = -2
@@ -11271,7 +11342,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend the completed communist economic policy with a rewarding domestic governance focus.
 	focus = {
 		id = HOK_KOR_yeo_workplace_arbitration
-		icon = GFX_HOK_KOR_focus_yeo_workplace_arbitration
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_workplace_arbitration
 		relative_position_id = HOK_KOR_yeo_worker_peasant_congress
 		x = 0
 		y = 1
@@ -11291,7 +11363,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend the completed communist economic policy with a rewarding domestic governance focus.
 	focus = {
 		id = HOK_KOR_yeo_local_councils
-		icon = GFX_HOK_KOR_focus_yeo_local_councils
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_local_councils
 		relative_position_id = HOK_KOR_yeo_workplace_arbitration
 		x = 0
 		y = 1
@@ -11314,7 +11387,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend the completed communist economic policy with a rewarding domestic governance focus.
 	focus = {
 		id = HOK_KOR_yeo_social_compact
-		icon = GFX_HOK_KOR_focus_yeo_social_compact
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_social_compact
 		relative_position_id = HOK_KOR_yeo_local_councils
 		x = 0
 		y = 1
@@ -11338,7 +11412,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend the completed communist economic policy with a rewarding domestic governance focus.
 	focus = {
 		id = HOK_KOR_pak_national_asset_survey
-		icon = GFX_HOK_KOR_focus_pak_national_asset_survey
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_national_asset_survey
 		#20260922_kpopmodder: Branch governance and technical administration side by side after the economic policy capstone.
 		relative_position_id = HOK_KOR_pak_heavy_industry_dispatch
 		x = -2
@@ -11359,7 +11434,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend the completed communist economic policy with a rewarding domestic governance focus.
 	focus = {
 		id = HOK_KOR_pak_annual_output_targets
-		icon = GFX_HOK_KOR_focus_pak_annual_output_targets
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_annual_output_targets
 		relative_position_id = HOK_KOR_pak_national_asset_survey
 		x = 0
 		y = 1
@@ -11379,7 +11455,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend the completed communist economic policy with a rewarding domestic governance focus.
 	focus = {
 		id = HOK_KOR_pak_material_balance
-		icon = GFX_HOK_KOR_focus_pak_material_balance
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_material_balance
 		relative_position_id = HOK_KOR_pak_annual_output_targets
 		x = 0
 		y = 1
@@ -11399,7 +11476,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend the completed communist economic policy with a rewarding domestic governance focus.
 	focus = {
 		id = HOK_KOR_pak_capacity_reviews
-		icon = GFX_HOK_KOR_focus_pak_capacity_reviews
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_capacity_reviews
 		relative_position_id = HOK_KOR_pak_material_balance
 		x = 0
 		y = 1
@@ -11423,7 +11501,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend the completed communist economic policy with a rewarding domestic governance focus.
 	focus = {
 		id = HOK_KOR_pak_integrated_output_plan
-		icon = GFX_HOK_KOR_focus_pak_integrated_output_plan
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_integrated_output_plan
 		relative_position_id = HOK_KOR_pak_capacity_reviews
 		x = 0
 		y = 1
@@ -11446,7 +11525,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend communist domestic policy with technical diffusion and practical production administration.
 	focus = {
 		id = HOK_KOR_yeo_rural_service_survey
-		icon = GFX_HOK_KOR_focus_yeo_rural_service_survey
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_rural_service_survey
 		#20260922_kpopmodder: Branch governance and technical administration side by side after the economic policy capstone.
 		relative_position_id = HOK_KOR_yeo_cooperative_federation
 		x = 2
@@ -11467,7 +11547,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend communist domestic policy with technical diffusion and practical production administration.
 	focus = {
 		id = HOK_KOR_yeo_cooperative_advisers
-		icon = GFX_HOK_KOR_focus_yeo_cooperative_advisers
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_cooperative_advisers
 		relative_position_id = HOK_KOR_yeo_rural_service_survey
 		x = 0
 		y = 1
@@ -11487,7 +11568,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend communist domestic policy with technical diffusion and practical production administration.
 	focus = {
 		id = HOK_KOR_yeo_workshop_bulletins
-		icon = GFX_HOK_KOR_focus_yeo_workshop_bulletins
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_workshop_bulletins
 		relative_position_id = HOK_KOR_yeo_cooperative_advisers
 		x = 0
 		y = 1
@@ -11507,7 +11589,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend communist domestic policy with technical diffusion and practical production administration.
 	focus = {
 		id = HOK_KOR_yeo_joint_service_accounts
-		icon = GFX_HOK_KOR_focus_yeo_joint_service_accounts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_joint_service_accounts
 		relative_position_id = HOK_KOR_yeo_workshop_bulletins
 		x = 0
 		y = 1
@@ -11532,7 +11615,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend communist domestic policy with technical diffusion and practical production administration.
 	focus = {
 		id = HOK_KOR_yeo_technical_extension
-		icon = GFX_HOK_KOR_focus_yeo_technical_extension
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_yeo_technical_extension
 		relative_position_id = HOK_KOR_yeo_joint_service_accounts
 		x = 0
 		y = 1
@@ -11553,7 +11637,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend communist domestic policy with technical diffusion and practical production administration.
 	focus = {
 		id = HOK_KOR_pak_planning_secretariat
-		icon = GFX_HOK_KOR_focus_pak_planning_secretariat
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_planning_secretariat
 		#20260922_kpopmodder: Branch governance and technical administration side by side after the economic policy capstone.
 		relative_position_id = HOK_KOR_pak_heavy_industry_dispatch
 		x = 2
@@ -11575,7 +11660,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend communist domestic policy with technical diffusion and practical production administration.
 	focus = {
 		id = HOK_KOR_pak_provincial_plan_offices
-		icon = GFX_HOK_KOR_focus_pak_provincial_plan_offices
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_provincial_plan_offices
 		relative_position_id = HOK_KOR_pak_planning_secretariat
 		x = 0
 		y = 1
@@ -11595,7 +11681,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend communist domestic policy with technical diffusion and practical production administration.
 	focus = {
 		id = HOK_KOR_pak_technical_delegates
-		icon = GFX_HOK_KOR_focus_pak_technical_delegates
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_technical_delegates
 		relative_position_id = HOK_KOR_pak_provincial_plan_offices
 		x = 0
 		y = 1
@@ -11619,7 +11706,8 @@ focus_tree = {
 	#20260922_kpopmodder: Extend communist domestic policy with technical diffusion and practical production administration.
 	focus = {
 		id = HOK_KOR_pak_plan_review_sessions
-		icon = GFX_HOK_KOR_focus_pak_plan_review_sessions
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_pak_plan_review_sessions
 		relative_position_id = HOK_KOR_pak_technical_delegates
 		x = 0
 		y = 1
@@ -11640,7 +11728,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a compact procurement policy module while preserving existing orders and political routes.
 	focus = {
 		id = HOK_KOR_nrsc_procurement_board
-		icon = GFX_HOK_KOR_focus_nrsc_procurement_board
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_procurement_board
 		relative_position_id = KOR_taming_the_jaebeol
 		x = -5
 		y = 1
@@ -11660,7 +11749,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a compact procurement policy module while preserving existing orders and political routes.
 	focus = {
 		id = HOK_KOR_nrsc_contract_audits
-		icon = GFX_HOK_KOR_focus_nrsc_contract_audits
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_contract_audits
 		relative_position_id = HOK_KOR_nrsc_procurement_board
 		x = -2
 		y = 1
@@ -11680,7 +11770,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a compact procurement policy module while preserving existing orders and political routes.
 	focus = {
 		id = HOK_KOR_nrsc_delivery_schedules
-		icon = GFX_HOK_KOR_focus_nrsc_delivery_schedules
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_delivery_schedules
 		relative_position_id = HOK_KOR_nrsc_procurement_board
 		x = 2
 		y = 1
@@ -11703,7 +11794,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add a compact procurement policy module while preserving existing orders and political routes.
 	focus = {
 		id = HOK_KOR_nrsc_supply_contracts
-		icon = GFX_HOK_KOR_focus_nrsc_supply_contracts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_supply_contracts
 		relative_position_id = HOK_KOR_nrsc_procurement_board
 		x = 0
 		y = 2
@@ -11725,7 +11817,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add independent parallel staff policies while preserving existing military institutions and rewards.
 	focus = {
 		id = HOK_KOR_nrsc_staff_registry
-		icon = GFX_HOK_KOR_focus_nrsc_staff_registry
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_staff_registry
 		relative_position_id = KOR_prussia_in_the_far_east
 		x = 3
 		y = 1
@@ -11745,7 +11838,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add independent parallel staff policies while preserving existing military institutions and rewards.
 	focus = {
 		id = HOK_KOR_nrsc_operations_directorate
-		icon = GFX_HOK_KOR_focus_nrsc_operations_directorate
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_operations_directorate
 		relative_position_id = HOK_KOR_nrsc_staff_registry
 		x = -1
 		y = 1
@@ -11765,7 +11859,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add independent parallel staff policies while preserving existing military institutions and rewards.
 	focus = {
 		id = HOK_KOR_nrsc_field_report_system
-		icon = GFX_HOK_KOR_focus_nrsc_field_report_system
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_field_report_system
 		relative_position_id = HOK_KOR_nrsc_staff_registry
 		x = 1
 		y = 1
@@ -11786,7 +11881,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add independent parallel staff policies while preserving existing military institutions and rewards.
 	focus = {
 		id = HOK_KOR_nrsc_staff_regulations
-		icon = GFX_HOK_KOR_focus_nrsc_staff_regulations
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_staff_regulations
 		relative_position_id = HOK_KOR_nrsc_staff_registry
 		x = 0
 		y = 2
@@ -11808,7 +11904,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add an independent parallel manpower policy while preserving existing focus progression and layout.
 	focus = {
 		id = HOK_KOR_nrsc_manpower_register
-		icon = GFX_HOK_KOR_focus_nrsc_manpower_register
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_manpower_register
 		#20260922_kpopmodder: Separate the new mobilization branch from staff merge lines; retain the completed-coup gate.
 		relative_position_id = KOR_gathering_the_farright_in_the_military
 		x = 7
@@ -11830,7 +11927,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add an independent parallel manpower policy while preserving existing focus progression and layout.
 	focus = {
 		id = HOK_KOR_nrsc_reserve_rotations
-		icon = GFX_HOK_KOR_focus_nrsc_reserve_rotations
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_reserve_rotations
 		relative_position_id = HOK_KOR_nrsc_manpower_register
 		x = -1
 		y = 1
@@ -11850,7 +11948,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add an independent parallel manpower policy while preserving existing focus progression and layout.
 	focus = {
 		id = HOK_KOR_nrsc_skilled_worker_exemptions
-		icon = GFX_HOK_KOR_focus_nrsc_skilled_worker_exemptions
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_skilled_worker_exemptions
 		relative_position_id = HOK_KOR_nrsc_manpower_register
 		x = 1
 		y = 1
@@ -11871,7 +11970,8 @@ focus_tree = {
 	#20260922_kpopmodder: Add an independent parallel manpower policy while preserving existing focus progression and layout.
 	focus = {
 		id = HOK_KOR_nrsc_manpower_coordination
-		icon = GFX_HOK_KOR_focus_nrsc_manpower_coordination
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_manpower_coordination
 		relative_position_id = HOK_KOR_nrsc_manpower_register
 		#20260922_kpopmodder: Center the final merge in the upper three-row policy module.
 		x = 0
@@ -11897,7 +11997,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add occupation administration after staff regulations while requiring actual non-core control and preserving existing content.
 	focus = {
 		id = HOK_KOR_nrsc_military_administration
-		icon = GFX_HOK_KOR_focus_nrsc_military_administration
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_military_administration
 		relative_position_id = HOK_KOR_nrsc_staff_regulations
 		x = 2
 		y = 1
@@ -11917,7 +12018,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add occupation administration after staff regulations while requiring actual non-core control and preserving existing content.
 	focus = {
 		id = HOK_KOR_nrsc_civil_supply_offices
-		icon = GFX_HOK_KOR_focus_nrsc_civil_supply_offices
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_civil_supply_offices
 		relative_position_id = HOK_KOR_nrsc_military_administration
 		x = -1
 		y = 1
@@ -11936,7 +12038,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add occupation administration after staff regulations while requiring actual non-core control and preserving existing content.
 	focus = {
 		id = HOK_KOR_nrsc_claims_accounts
-		icon = GFX_HOK_KOR_focus_nrsc_claims_accounts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_claims_accounts
 		relative_position_id = HOK_KOR_nrsc_military_administration
 		x = 1
 		y = 1
@@ -11956,7 +12059,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add occupation administration after staff regulations while requiring actual non-core control and preserving existing content.
 	focus = {
 		id = HOK_KOR_nrsc_civil_administration_rules
-		icon = GFX_HOK_KOR_focus_nrsc_civil_administration_rules
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_civil_administration_rules
 		relative_position_id = HOK_KOR_nrsc_military_administration
 		x = 0
 		y = 2
@@ -11977,7 +12081,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add parallel interservice logistics near the political entry while retaining the completed military institution gate.
 	focus = {
 		id = HOK_KOR_nrsc_interservice_liaison
-		icon = GFX_HOK_KOR_focus_nrsc_interservice_liaison
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_interservice_liaison
 		relative_position_id = KOR_empowering_the_nrsc
 		x = -8
 		y = 1
@@ -11999,7 +12104,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add parallel interservice logistics near the political entry while retaining the completed military institution gate.
 	focus = {
 		id = HOK_KOR_nrsc_joint_logistics_board
-		icon = GFX_HOK_KOR_focus_nrsc_joint_logistics_board
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_joint_logistics_board
 		relative_position_id = HOK_KOR_nrsc_interservice_liaison
 		x = -1
 		y = 2
@@ -12018,7 +12124,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add parallel interservice logistics near the political entry while retaining the completed military institution gate.
 	focus = {
 		id = HOK_KOR_nrsc_joint_dispatch_records
-		icon = GFX_HOK_KOR_focus_nrsc_joint_dispatch_records
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_joint_dispatch_records
 		relative_position_id = HOK_KOR_nrsc_interservice_liaison
 		x = 1
 		y = 2
@@ -12039,7 +12146,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add parallel interservice logistics near the political entry while retaining the completed military institution gate.
 	focus = {
 		id = HOK_KOR_nrsc_service_supply_rules
-		icon = GFX_HOK_KOR_focus_nrsc_service_supply_rules
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_service_supply_rules
 		relative_position_id = HOK_KOR_nrsc_interservice_liaison
 		x = 0
 		y = 3
@@ -12060,7 +12168,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add post-coup reconstruction priorities with a genuine budget choice and peace-territory gates.
 	focus = {
 		id = HOK_KOR_nrsc_reconstruction_secretariat
-		icon = GFX_HOK_KOR_focus_nrsc_reconstruction_secretariat
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_reconstruction_secretariat
 		relative_position_id = KOR_empowering_the_nrsc
 		x = -4
 		y = 1
@@ -12079,7 +12188,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add post-coup reconstruction priorities with a genuine budget choice and peace-territory gates.
 	focus = {
 		id = HOK_KOR_nrsc_public_accounts
-		icon = GFX_HOK_KOR_focus_nrsc_public_accounts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_public_accounts
 		relative_position_id = HOK_KOR_nrsc_reconstruction_secretariat
 		x = -1
 		y = 1
@@ -12099,7 +12209,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add post-coup reconstruction priorities with a genuine budget choice and peace-territory gates.
 	focus = {
 		id = HOK_KOR_nrsc_construction_practice
-		icon = GFX_HOK_KOR_focus_nrsc_construction_practice
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_construction_practice
 		relative_position_id = HOK_KOR_nrsc_reconstruction_secretariat
 		x = 1
 		y = 1
@@ -12119,7 +12230,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add post-coup reconstruction priorities with a genuine budget choice and peace-territory gates.
 	focus = {
 		id = HOK_KOR_nrsc_reconstruction_budget
-		icon = GFX_HOK_KOR_focus_nrsc_reconstruction_budget
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_nrsc_reconstruction_budget
 		relative_position_id = HOK_KOR_nrsc_reconstruction_secretariat
 		x = 0
 		y = 2
@@ -12139,7 +12251,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_parliamentary_questions
-		icon = GFX_HOK_KOR_focus_cm_parliamentary_questions
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_parliamentary_questions
 		relative_position_id = KOR_confucian_democracy
 		x = 2
 		y = 1
@@ -12158,7 +12271,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_countersigned_orders
-		icon = GFX_HOK_KOR_focus_cm_countersigned_orders
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_countersigned_orders
 		relative_position_id = HOK_KOR_cm_parliamentary_questions
 		x = -1
 		y = 1
@@ -12177,7 +12291,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_ministerial_reports
-		icon = GFX_HOK_KOR_focus_cm_ministerial_reports
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_ministerial_reports
 		relative_position_id = HOK_KOR_cm_parliamentary_questions
 		x = 1
 		y = 1
@@ -12197,7 +12312,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_cabinet_confidence
-		icon = GFX_HOK_KOR_focus_cm_cabinet_confidence
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_cabinet_confidence
 		relative_position_id = HOK_KOR_cm_parliamentary_questions
 		x = 0
 		y = 2
@@ -12218,7 +12334,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_court_clerks
-		icon = GFX_HOK_KOR_focus_cm_court_clerks
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_court_clerks
 		relative_position_id = KOR_nomination_prime_minister
 		x = 8
 		y = 1
@@ -12238,7 +12355,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_public_legal_notices
-		icon = GFX_HOK_KOR_focus_cm_public_legal_notices
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_public_legal_notices
 		relative_position_id = HOK_KOR_cm_court_clerks
 		x = -1
 		y = 1
@@ -12258,7 +12376,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_rural_legal_aid
-		icon = GFX_HOK_KOR_focus_cm_rural_legal_aid
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_rural_legal_aid
 		relative_position_id = HOK_KOR_cm_court_clerks
 		x = 1
 		y = 1
@@ -12278,7 +12397,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_appeal_docket
-		icon = GFX_HOK_KOR_focus_cm_appeal_docket
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_appeal_docket
 		relative_position_id = HOK_KOR_cm_court_clerks
 		x = 0
 		y = 2
@@ -12299,7 +12419,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_public_patronage
-		icon = GFX_HOK_KOR_focus_cm_public_patronage
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_public_patronage
 		relative_position_id = KOR_nomination_prime_minister
 		x = 4
 		y = 1
@@ -12319,7 +12440,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_municipal_clinics
-		icon = GFX_HOK_KOR_focus_cm_municipal_clinics
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_municipal_clinics
 		relative_position_id = HOK_KOR_cm_public_patronage
 		x = -1
 		y = 1
@@ -12339,7 +12461,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_welfare_accounts
-		icon = GFX_HOK_KOR_focus_cm_welfare_accounts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_welfare_accounts
 		relative_position_id = HOK_KOR_cm_public_patronage
 		x = 1
 		y = 1
@@ -12359,7 +12482,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_allied_observers
-		icon = GFX_HOK_KOR_focus_cm_allied_observers
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_allied_observers
 		relative_position_id = KOR_joint_military_practice
 		x = 0
 		y = 1
@@ -12380,7 +12504,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_bilingual_manuals
-		icon = GFX_HOK_KOR_focus_cm_bilingual_manuals
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_bilingual_manuals
 		relative_position_id = HOK_KOR_cm_allied_observers
 		x = -1
 		y = 1
@@ -12400,7 +12525,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cm_liaison_rotation
-		icon = GFX_HOK_KOR_focus_cm_liaison_rotation
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cm_liaison_rotation
 		relative_position_id = HOK_KOR_cm_allied_observers
 		x = 1
 		y = 1
@@ -12419,7 +12545,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_bibyeonsa_dockets
-		icon = GFX_HOK_KOR_focus_am_bibyeonsa_dockets
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_bibyeonsa_dockets
 		relative_position_id = KOR_urihwangsilsaranghoe
 		x = 20
 		y = 1
@@ -12438,7 +12565,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_provincial_returns
-		icon = GFX_HOK_KOR_focus_am_provincial_returns
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_provincial_returns
 		relative_position_id = HOK_KOR_am_bibyeonsa_dockets
 		x = -1
 		y = 1
@@ -12457,7 +12585,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_inspector_itineraries
-		icon = GFX_HOK_KOR_focus_am_inspector_itineraries
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_inspector_itineraries
 		relative_position_id = HOK_KOR_am_bibyeonsa_dockets
 		x = 1
 		y = 1
@@ -12477,7 +12606,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_execution_registers
-		icon = GFX_HOK_KOR_focus_am_execution_registers
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_execution_registers
 		relative_position_id = HOK_KOR_am_bibyeonsa_dockets
 		x = 0
 		y = 2
@@ -12497,7 +12627,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_petition_calendar
-		icon = GFX_HOK_KOR_focus_am_petition_calendar
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_petition_calendar
 		relative_position_id = KOR_urihwangsilsaranghoe
 		x = 4
 		y = 1
@@ -12518,7 +12649,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_granary_ledgers
-		icon = GFX_HOK_KOR_focus_am_granary_ledgers
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_granary_ledgers
 		relative_position_id = HOK_KOR_am_petition_calendar
 		x = 0
 		y = 1
@@ -12538,7 +12670,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_relief_dispatches
-		icon = GFX_HOK_KOR_focus_am_relief_dispatches
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_relief_dispatches
 		relative_position_id = HOK_KOR_am_petition_calendar
 		x = 0
 		y = 2
@@ -12558,7 +12691,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_regimental_returns
-		icon = GFX_HOK_KOR_focus_am_regimental_returns
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_regimental_returns
 		relative_position_id = KOR_urihwangsilsaranghoe
 		x = 12
 		y = 1
@@ -12578,7 +12712,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_nco_examinations
-		icon = GFX_HOK_KOR_focus_am_nco_examinations
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_nco_examinations
 		relative_position_id = HOK_KOR_am_regimental_returns
 		x = -1
 		y = 1
@@ -12598,7 +12733,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_reserve_cadre
-		icon = GFX_HOK_KOR_focus_am_reserve_cadre
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_reserve_cadre
 		relative_position_id = HOK_KOR_am_regimental_returns
 		x = 1
 		y = 1
@@ -12619,7 +12755,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_mobilization_review
-		icon = GFX_HOK_KOR_focus_am_mobilization_review
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_mobilization_review
 		relative_position_id = HOK_KOR_am_regimental_returns
 		x = 0
 		y = 2
@@ -12640,7 +12777,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_technical_memorials
-		icon = GFX_HOK_KOR_focus_am_technical_memorials
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_technical_memorials
 		relative_position_id = KOR_urihwangsilsaranghoe
 		x = 8
 		y = 1
@@ -12660,7 +12798,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_civil_service_practicum
-		icon = GFX_HOK_KOR_focus_am_civil_service_practicum
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_civil_service_practicum
 		relative_position_id = HOK_KOR_am_technical_memorials
 		x = 0
 		y = 1
@@ -12681,7 +12820,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_am_merit_registers
-		icon = GFX_HOK_KOR_focus_am_merit_registers
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_am_merit_registers
 		relative_position_id = HOK_KOR_am_technical_memorials
 		x = 0
 		y = 2
@@ -12701,7 +12841,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_provincial_inventory
-		icon = GFX_HOK_KOR_focus_hw_provincial_inventory
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_provincial_inventory
 		#20261010_kpopmodder: Connect the supply branch to Hwan restoration and move its diamond beside the conquest sector.
 		#20260923_kpopmodder: Move the Hwan supply module clear of the royal exclusion line and adjacent focus plates.
 		relative_position_id = KOR_empire_of_hwan
@@ -12723,7 +12864,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_provision_accounts
-		icon = GFX_HOK_KOR_focus_hw_provision_accounts
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_provision_accounts
 		relative_position_id = HOK_KOR_hw_provincial_inventory
 		x = -1
 		y = 1
@@ -12742,7 +12884,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_inspection_circuits
-		icon = GFX_HOK_KOR_focus_hw_inspection_circuits
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_inspection_circuits
 		relative_position_id = HOK_KOR_hw_provincial_inventory
 		x = 1
 		y = 1
@@ -12762,7 +12905,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_supply_returns
-		icon = GFX_HOK_KOR_focus_hw_supply_returns
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_supply_returns
 		relative_position_id = HOK_KOR_hw_provincial_inventory
 		x = 0
 		y = 2
@@ -12782,7 +12926,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_dispatch_codes
-		icon = GFX_HOK_KOR_focus_hw_dispatch_codes
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_dispatch_codes
 		relative_position_id = KOR_urihwangsilsaranghoe
 		x = -6
 		y = 1
@@ -12802,7 +12947,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_courier_relays
-		icon = GFX_HOK_KOR_focus_hw_courier_relays
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_courier_relays
 		relative_position_id = HOK_KOR_hw_dispatch_codes
 		x = -1
 		y = 1
@@ -12822,7 +12968,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_signal_logs
-		icon = GFX_HOK_KOR_focus_hw_signal_logs
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_signal_logs
 		relative_position_id = HOK_KOR_hw_dispatch_codes
 		x = 1
 		y = 1
@@ -12843,7 +12990,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_relay_exercises
-		icon = GFX_HOK_KOR_focus_hw_relay_exercises
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_relay_exercises
 		relative_position_id = HOK_KOR_hw_dispatch_codes
 		x = 0
 		y = 2
@@ -12864,7 +13012,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_postwar_dockets
-		icon = GFX_HOK_KOR_focus_hw_postwar_dockets
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_postwar_dockets
 		relative_position_id = KOR_hwan_world_order
 		x = -2
 		y = 1
@@ -12883,7 +13032,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_reconstruction_priorities
-		icon = GFX_HOK_KOR_focus_hw_reconstruction_priorities
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_reconstruction_priorities
 		relative_position_id = HOK_KOR_hw_postwar_dockets
 		x = 0
 		y = 1
@@ -12903,7 +13053,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_civil_accountability
-		icon = GFX_HOK_KOR_focus_hw_civil_accountability
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_civil_accountability
 		relative_position_id = HOK_KOR_hw_postwar_dockets
 		x = 0
 		y = 2
@@ -12922,7 +13073,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_veteran_rolls
-		icon = GFX_HOK_KOR_focus_hw_veteran_rolls
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_veteran_rolls
 		relative_position_id = KOR_hwan_world_order
 		x = 2
 		y = 1
@@ -12942,7 +13094,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_demobilization_schedule
-		icon = GFX_HOK_KOR_focus_hw_demobilization_schedule
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_demobilization_schedule
 		relative_position_id = HOK_KOR_hw_veteran_rolls
 		x = 0
 		y = 1
@@ -12961,7 +13114,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_hw_peacetime_training
-		icon = GFX_HOK_KOR_focus_hw_peacetime_training
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_hw_peacetime_training
 		relative_position_id = HOK_KOR_hw_veteran_rolls
 		x = 0
 		y = 2
@@ -12980,7 +13134,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_county_dossiers
-		icon = GFX_HOK_KOR_focus_mc_county_dossiers
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_county_dossiers
 		relative_position_id = KOR_the_manchurian_project
 		x = 6
 		y = 1
@@ -12999,7 +13154,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_payroll_registers
-		icon = GFX_HOK_KOR_focus_mc_payroll_registers
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_payroll_registers
 		relative_position_id = HOK_KOR_mc_county_dossiers
 		x = -1
 		y = 1
@@ -13018,7 +13174,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_service_counters
-		icon = GFX_HOK_KOR_focus_mc_service_counters
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_service_counters
 		relative_position_id = HOK_KOR_mc_county_dossiers
 		x = 1
 		y = 1
@@ -13037,7 +13194,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_dispute_records
-		icon = GFX_HOK_KOR_focus_mc_dispute_records
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_dispute_records
 		relative_position_id = HOK_KOR_mc_county_dossiers
 		x = 0
 		y = 2
@@ -13058,7 +13216,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_service_calendar
-		icon = GFX_HOK_KOR_focus_mc_service_calendar
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_service_calendar
 		relative_position_id = HOK_KOR_mc_county_dossiers
 		x = 0
 		y = 3
@@ -13079,7 +13238,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_interpreter_desks
-		icon = GFX_HOK_KOR_focus_mc_interpreter_desks
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_interpreter_desks
 		relative_position_id = KOR_multiethnic_embrace
 		x = -4
 		y = 1
@@ -13098,7 +13258,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_residence_certificates
-		icon = GFX_HOK_KOR_focus_mc_residence_certificates
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_residence_certificates
 		relative_position_id = HOK_KOR_mc_interpreter_desks
 		x = -1
 		y = 1
@@ -13117,7 +13278,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_municipal_consultation
-		icon = GFX_HOK_KOR_focus_mc_municipal_consultation
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_municipal_consultation
 		relative_position_id = HOK_KOR_mc_interpreter_desks
 		x = 1
 		y = 1
@@ -13136,7 +13298,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_shared_service_manuals
-		icon = GFX_HOK_KOR_focus_mc_shared_service_manuals
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_shared_service_manuals
 		relative_position_id = HOK_KOR_mc_interpreter_desks
 		x = 0
 		y = 2
@@ -13157,7 +13320,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_community_mediation
-		icon = GFX_HOK_KOR_focus_mc_community_mediation
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_community_mediation
 		relative_position_id = HOK_KOR_mc_interpreter_desks
 		x = 0
 		y = 3
@@ -13178,7 +13342,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_workshop_inventory
-		icon = GFX_HOK_KOR_focus_mc_workshop_inventory
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_workshop_inventory
 		relative_position_id = KOR_resource_exploration_in_manchuria
 		x = 0
 		y = 1
@@ -13197,7 +13362,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_metallurgical_trials
-		icon = GFX_HOK_KOR_focus_mc_metallurgical_trials
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_metallurgical_trials
 		relative_position_id = HOK_KOR_mc_workshop_inventory
 		x = -1
 		y = 1
@@ -13218,7 +13384,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_material_recovery
-		icon = GFX_HOK_KOR_focus_mc_material_recovery
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_material_recovery
 		relative_position_id = HOK_KOR_mc_workshop_inventory
 		x = 1
 		y = 1
@@ -13237,7 +13404,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_foundry_batches
-		icon = GFX_HOK_KOR_focus_mc_foundry_batches
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_foundry_batches
 		relative_position_id = HOK_KOR_mc_workshop_inventory
 		x = 0
 		y = 2
@@ -13258,7 +13426,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_integrated_recovery
-		icon = GFX_HOK_KOR_focus_mc_integrated_recovery
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_integrated_recovery
 		relative_position_id = HOK_KOR_mc_workshop_inventory
 		x = 0
 		y = 3
@@ -13281,7 +13450,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_tenancy_records
-		icon = GFX_HOK_KOR_focus_mc_tenancy_records
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_tenancy_records
 		relative_position_id = KOR_rebuild_guknaeseong_as_new_city
 		x = 2
 		y = 1
@@ -13300,7 +13470,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_sanitation_rounds
-		icon = GFX_HOK_KOR_focus_mc_sanitation_rounds
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_sanitation_rounds
 		relative_position_id = HOK_KOR_mc_tenancy_records
 		x = -1
 		y = 1
@@ -13319,7 +13490,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_housing_repairs
-		icon = GFX_HOK_KOR_focus_mc_housing_repairs
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_housing_repairs
 		relative_position_id = HOK_KOR_mc_tenancy_records
 		x = 1
 		y = 1
@@ -13338,7 +13510,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_market_inspections
-		icon = GFX_HOK_KOR_focus_mc_market_inspections
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_market_inspections
 		relative_position_id = HOK_KOR_mc_tenancy_records
 		x = 0
 		y = 2
@@ -13359,7 +13532,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_mc_settled_municipality
-		icon = GFX_HOK_KOR_focus_mc_settled_municipality
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_mc_settled_municipality
 		relative_position_id = HOK_KOR_mc_tenancy_records
 		x = 0
 		y = 3
@@ -13380,7 +13554,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_export_invoices
-		icon = GFX_HOK_KOR_focus_cmn_export_invoices
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_export_invoices
 		relative_position_id = KOR_devalue_the_won
 		x = 17
 		y = 1
@@ -13400,7 +13575,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_commercial_arbitration
-		icon = GFX_HOK_KOR_focus_cmn_commercial_arbitration
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_commercial_arbitration
 		relative_position_id = HOK_KOR_cmn_export_invoices
 		x = -1
 		y = 2
@@ -13419,7 +13595,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_shipping_documents
-		icon = GFX_HOK_KOR_focus_cmn_shipping_documents
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_shipping_documents
 		relative_position_id = HOK_KOR_cmn_export_invoices
 		x = 1
 		y = 2
@@ -13438,7 +13615,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_market_sampling
-		icon = GFX_HOK_KOR_focus_cmn_market_sampling
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_market_sampling
 		relative_position_id = HOK_KOR_cmn_export_invoices
 		x = 0
 		y = 3
@@ -13459,7 +13637,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_export_settlement
-		icon = GFX_HOK_KOR_focus_cmn_export_settlement
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_export_settlement
 		relative_position_id = HOK_KOR_cmn_export_invoices
 		x = 0
 		y = 4
@@ -13478,7 +13657,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_ore_classification
-		icon = GFX_HOK_KOR_focus_cmn_ore_classification
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_ore_classification
 		relative_position_id = KOR_develop_unsan_gold_mine
 		x = 0
 		y = 2
@@ -13499,7 +13679,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_scrap_collection
-		icon = GFX_HOK_KOR_focus_cmn_scrap_collection
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_scrap_collection
 		relative_position_id = HOK_KOR_cmn_ore_classification
 		x = 0
 		y = 1
@@ -13518,7 +13699,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_coke_testing
-		icon = GFX_HOK_KOR_focus_cmn_coke_testing
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_coke_testing
 		relative_position_id = HOK_KOR_cmn_ore_classification
 		x = 2
 		y = 1
@@ -13537,7 +13719,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_foundry_exchange
-		icon = GFX_HOK_KOR_focus_cmn_foundry_exchange
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_foundry_exchange
 		relative_position_id = HOK_KOR_cmn_ore_classification
 		x = 1
 		y = 2
@@ -13557,7 +13740,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_closed_material_cycle
-		icon = GFX_HOK_KOR_focus_cmn_closed_material_cycle
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_closed_material_cycle
 		relative_position_id = HOK_KOR_cmn_ore_classification
 		x = 1
 		y = 3
@@ -13578,7 +13762,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_motor_driver_courses
-		icon = GFX_HOK_KOR_focus_cmn_motor_driver_courses
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_motor_driver_courses
 		relative_position_id = KOR_mobile_infantry
 		x = -2
 		y = 1
@@ -13597,7 +13782,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_mechanized_loading
-		icon = GFX_HOK_KOR_focus_cmn_mechanized_loading
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_mechanized_loading
 		relative_position_id = HOK_KOR_cmn_motor_driver_courses
 		x = -1
 		y = 1
@@ -13616,7 +13802,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_march_discipline
-		icon = GFX_HOK_KOR_focus_cmn_march_discipline
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_march_discipline
 		relative_position_id = HOK_KOR_cmn_motor_driver_courses
 		x = 1
 		y = 1
@@ -13636,7 +13823,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_mobile_unit_recovery
-		icon = GFX_HOK_KOR_focus_cmn_mobile_unit_recovery
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_mobile_unit_recovery
 		relative_position_id = HOK_KOR_cmn_motor_driver_courses
 		x = 0
 		y = 2
@@ -13656,7 +13844,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_emergency_turn_drills
-		icon = GFX_HOK_KOR_focus_cmn_emergency_turn_drills
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_emergency_turn_drills
 		relative_position_id = KOR_large_surface_fleet
 		x = -4
 		y = 1
@@ -13675,7 +13864,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_smoke_screen_procedures
-		icon = GFX_HOK_KOR_focus_cmn_smoke_screen_procedures
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_smoke_screen_procedures
 		relative_position_id = HOK_KOR_cmn_emergency_turn_drills
 		x = -1
 		y = 2
@@ -13694,7 +13884,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_rescue_station_drills
-		icon = GFX_HOK_KOR_focus_cmn_rescue_station_drills
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_rescue_station_drills
 		relative_position_id = HOK_KOR_cmn_emergency_turn_drills
 		x = 1
 		y = 2
@@ -13713,7 +13904,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_flight_weather_logs
-		icon = GFX_HOK_KOR_focus_cmn_flight_weather_logs
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_flight_weather_logs
 		relative_position_id = KOR_establishment_of_the_afoc
 		x = 2
 		y = 1
@@ -13733,7 +13925,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_instrument_approaches
-		icon = GFX_HOK_KOR_focus_cmn_instrument_approaches
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_instrument_approaches
 		relative_position_id = HOK_KOR_cmn_flight_weather_logs
 		x = -1
 		y = 1
@@ -13752,7 +13945,8 @@ focus_tree = {
 	#20260923_kpopmodder: Add a parallel follow-up policy with its original route and regional requirements preserved.
 	focus = {
 		id = HOK_KOR_cmn_adverse_weather_flying
-		icon = GFX_HOK_KOR_focus_cmn_adverse_weather_flying
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_cmn_adverse_weather_flying
 		relative_position_id = HOK_KOR_cmn_flight_weather_logs
 		x = 1
 		y = 1
@@ -13772,7 +13966,8 @@ focus_tree = {
 	#20261011_kpopmodder: Add a Korean civic and industrial policy while preserving inherited companies, orders, and political branches.
 	focus = {
 		id = HOK_KOR_civic_industrial_compact
-		icon = GFX_HOK_KOR_focus_civic_industrial_compact
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_industrial_compact
 		#20261012_kpopmodder: Place the compact at the former democratic cooperation entry and inherit its single route offset.
 		relative_position_id = KOR_democracy_advance_forward
 		#20261031_kpopmodder: Compact the democratic policy layout while preserving progression and rewards.
@@ -13800,7 +13995,8 @@ focus_tree = {
 	#20261011_kpopmodder: Add a Korean civic and industrial policy while preserving inherited companies, orders, and political branches.
 	focus = {
 		id = HOK_KOR_civic_chaebol_cooperation
-		icon = GFX_HOK_KOR_focus_civic_chaebol_cooperation
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_chaebol_cooperation
 		#20261012_kpopmodder: Keep the democratic policy and its company follow-ups clear of the Hong Beom-do fortification lane.
 		relative_position_id = HOK_KOR_civic_industrial_compact
 		x = 0
@@ -13832,7 +14028,8 @@ focus_tree = {
 	#20261011_kpopmodder: Add a Korean civic and industrial policy while preserving inherited companies, orders, and political branches.
 	focus = {
 		id = HOK_KOR_civic_nationalization
-		icon = GFX_HOK_KOR_focus_civic_nationalization
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_nationalization
 		#20261012_kpopmodder: Place public ownership between the cooperation and civic reform lanes.
 		relative_position_id = HOK_KOR_civic_industrial_compact
 		x = 2
@@ -13877,7 +14074,8 @@ focus_tree = {
 	#20261011_kpopmodder: Add a Korean civic and industrial policy while preserving inherited companies, orders, and political branches.
 	focus = {
 		id = HOK_KOR_civic_break_monopolies
-		icon = GFX_HOK_KOR_focus_civic_break_monopolies
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_break_monopolies
 		relative_position_id = HOK_KOR_civic_industrial_compact
 		x = 4
 		y = 1
@@ -13902,7 +14100,8 @@ focus_tree = {
 	#20261011_kpopmodder: Add a Korean civic and industrial policy while preserving inherited companies, orders, and political branches.
 	focus = {
 		id = HOK_KOR_civic_sunkyong_investment
-		icon = GFX_HOK_KOR_focus_civic_sunkyong_investment
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_sunkyong_investment
 		relative_position_id = HOK_KOR_civic_chaebol_cooperation
 		x = -1
 		y = 1
@@ -13925,7 +14124,8 @@ focus_tree = {
 	#20261011_kpopmodder: Add a Korean civic and industrial policy while preserving inherited companies, orders, and political branches.
 	focus = {
 		id = HOK_KOR_civic_samsung_electronics
-		icon = GFX_HOK_KOR_focus_civic_samsung_electronics
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_samsung_electronics
 		relative_position_id = HOK_KOR_civic_chaebol_cooperation
 		x = 1
 		y = 1
@@ -13948,7 +14148,8 @@ focus_tree = {
 	#20261011_kpopmodder: Add a Korean civic and industrial policy while preserving inherited companies, orders, and political branches.
 	focus = {
 		id = HOK_KOR_civic_goldstar_mass_production
-		icon = GFX_HOK_KOR_focus_civic_goldstar_mass_production
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_goldstar_mass_production
 		#20261012_kpopmodder: Use a separate company row below the two research-investment focuses.
 		relative_position_id = HOK_KOR_civic_chaebol_cooperation
 		x = 0
@@ -13971,7 +14172,8 @@ focus_tree = {
 	#20261011_kpopmodder: Add a Korean civic and industrial policy while preserving inherited companies, orders, and political branches.
 	focus = {
 		id = HOK_KOR_civic_labor_compact
-		icon = GFX_HOK_KOR_focus_civic_labor_compact
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_labor_compact
 		#20261012_kpopmodder: Leave space for the three-policy exclusions before the civic production reforms.
 		relative_position_id = HOK_KOR_civic_break_monopolies
 		x = 0
@@ -13994,7 +14196,8 @@ focus_tree = {
 	#20261011_kpopmodder: Add a Korean civic and industrial policy while preserving inherited companies, orders, and political branches.
 	focus = {
 		id = HOK_KOR_civic_mass_conscription
-		icon = GFX_HOK_KOR_focus_civic_mass_conscription
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_mass_conscription
 		relative_position_id = HOK_KOR_civic_labor_compact
 		x = -1
 		y = 1
@@ -14017,7 +14220,8 @@ focus_tree = {
 	#20261011_kpopmodder: Add a Korean civic and industrial policy while preserving inherited companies, orders, and political branches.
 	focus = {
 		id = HOK_KOR_civic_public_accountability
-		icon = GFX_HOK_KOR_focus_civic_public_accountability
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_public_accountability
 		relative_position_id = HOK_KOR_civic_labor_compact
 		x = 1
 		y = 1
@@ -14039,7 +14243,8 @@ focus_tree = {
 	#20261011_kpopmodder: Add a Korean civic and industrial policy while preserving inherited companies, orders, and political branches.
 	focus = {
 		id = HOK_KOR_civic_social_settlement
-		icon = GFX_HOK_KOR_focus_civic_social_settlement
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_social_settlement
 		#20261012_kpopmodder: Separate the two-parent settlement nameplate from both prerequisite connections.
 		relative_position_id = HOK_KOR_civic_labor_compact
 		x = 0
@@ -14064,7 +14269,8 @@ focus_tree = {
 	#20261011_kpopmodder: Add a Korean civic and industrial policy while preserving inherited companies, orders, and political branches.
 	focus = {
 		id = HOK_KOR_civic_public_procurement
-		icon = GFX_HOK_KOR_focus_civic_public_procurement
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_public_procurement
 		relative_position_id = HOK_KOR_civic_nationalization
 		x = 0
 		y = 2
@@ -14087,7 +14293,8 @@ focus_tree = {
 	#20261011_kpopmodder: Add a Korean civic and industrial policy while preserving inherited companies, orders, and political branches.
 	focus = {
 		id = HOK_KOR_civic_procurement_inspections
-		icon = GFX_HOK_KOR_focus_civic_procurement_inspections
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_ai_focus_civic_procurement_inspections
 		relative_position_id = HOK_KOR_civic_industrial_compact
 		x = 6
 		y = 2

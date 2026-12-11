@@ -3,7 +3,8 @@
 HOK_KOR_cmn_material_cycle_projects = {
 
 	HOK_KOR_cmn_emergency_material_cycle = {
-		icon = GFX_HOK_KOR_decision_cmn_emergency_material_cycle
+		#20261211_kpopmodder: Use isolated AI artwork and preserve shared legacy images.
+		icon = GFX_HOK_KOR_decision_ai_cmn_emergency_material_cycle
 		allowed = { original_tag = KOR }
 		visible = { has_completed_focus = HOK_KOR_cmn_closed_material_cycle }
 		available = {
